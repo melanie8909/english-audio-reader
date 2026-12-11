@@ -1,7 +1,1085 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T17:01:00-08:00",
+  "updatedAt": "2026-12-10T17:58:00-08:00",
   "episodes": [
+    {
+      "id": "20261130-bbc-tews-give-someone-a-break",
+      "createdAt": "2026-12-10T17:58:00-08:00",
+      "sourceLabel": "BBC Learning English · The English We Speak",
+      "title": "Give someone a break",
+      "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/tews/261130_tews_give_someone_a_break_download_.mp3",
+      "defaultAccent": "en-GB",
+      "tags": [
+        "BBC",
+        "The English We Speak",
+        "片語"
+      ],
+      "transcript": [
+        {
+          "id": "ep2-line-1",
+          "speaker": "Feifei",
+          "en": "Hello and welcome to The English We Speak, where we explain phrases and expressions used by fluent English speakers so that you can use them too. I'm Feifei.",
+          "zh": "哈囉，歡迎收聽《道地英語》（The English We Speak），我們在這裡講解流利英語母語者常用的片語和表達方式，讓你也能靈活運用。我是 Feifei。",
+          "highlights": [
+            "The English We Speak",
+            "so that"
+          ]
+        },
+        {
+          "id": "ep2-line-2",
+          "speaker": "Phil",
+          "en": "And I'm Phil.",
+          "zh": "我是 Phil。",
+          "highlights": []
+        },
+        {
+          "id": "ep2-line-3",
+          "speaker": "Feifei",
+          "en": "You're looking a bit unhappy.",
+          "zh": "你看起來有點不太開心耶。",
+          "highlights": [
+            "a bit"
+          ]
+        },
+        {
+          "id": "ep2-line-4",
+          "speaker": "Phil",
+          "en": "Yes, I've been trying to go to the gym five times every week, but I just can't do it. I'm too tired.",
+          "zh": "對啊，我一直試著每週去健身房五次，但我實在做不到，我太累了。",
+          "highlights": [
+            "go to the gym"
+          ]
+        },
+        {
+          "id": "ep2-line-5",
+          "speaker": "Feifei",
+          "en": "Five times is too many! You really should give yourself a break.",
+          "zh": "五次真的太多了！你真的應該放過自己、別給自己太大壓力。",
+          "highlights": [
+            "too many",
+            "give yourself a break"
+          ]
+        },
+        {
+          "id": "ep2-line-6",
+          "speaker": "Phil",
+          "en": "Give myself a break? Does that mean I should take a break from the gym?",
+          "zh": "Give myself a break？這意思是說我應該暫停去健身房、休息一下嗎？",
+          "highlights": [
+            "give myself a break",
+            "take a break"
+          ]
+        },
+        {
+          "id": "ep2-line-7",
+          "speaker": "Feifei",
+          "en": "It can do, but it has a more general meaning. 'Give yourself a break' can mean don't be so hard on yourself; don't criticise yourself so much.",
+          "zh": "可以這麼解釋，但它還有更廣泛的意思。「Give yourself a break」可以指不要對自己太嚴苛、不要一直苛責自己。",
+          "highlights": [
+            "Give yourself a break",
+            "hard on yourself"
+          ]
+        },
+        {
+          "id": "ep2-line-8",
+          "speaker": "Phil",
+          "en": "Yes, and we can have 'give him a break', 'give her a break', or 'give me a break'. It's all about who you want to stop being hard on.",
+          "zh": "沒錯，我們也可以說「give him a break」、「give her a break」或「give me a break」，完全取決於你想請對方別再對誰那麼嚴苛。",
+          "highlights": [
+            "give him a break",
+            "give her a break",
+            "give me a break",
+            "all about",
+            "being hard on"
+          ]
+        },
+        {
+          "id": "ep2-line-9",
+          "speaker": "Feifei",
+          "en": "Let's hear more people using the expression 'give someone a break'.",
+          "zh": "我們來聽聽更多使用「give someone a break」這個表達方式的例句吧。",
+          "highlights": [
+            "give someone a break"
+          ]
+        },
+        {
+          "id": "ep2-line-10",
+          "speaker": "例句 1",
+          "isExample": true,
+          "en": "My students are always stressed about learning new vocabulary, but I tell them to give themselves a break, because learning takes time.",
+          "zh": "「我的學生總是對背新單字感到很有壓力，但我都會告訴他們放輕鬆、別對自己太嚴格，因為學習本來就需要時間。」",
+          "highlights": [
+            "stressed about",
+            "give themselves a break",
+            "takes time"
+          ]
+        },
+        {
+          "id": "ep2-line-11",
+          "speaker": "例句 2",
+          "isExample": true,
+          "en": "I've been painting my room and paint just went everywhere! It went all over the window and I got so stressed out about it, but I just need to give myself a break and realise it's not going to be perfect.",
+          "zh": "「我一直在粉刷房間，結果油漆噴得到處都是！整個窗戶都沾到了，讓我壓力超大，但我只需要放過自己、體認到事情不可能十全十美。」",
+          "highlights": [
+            "all over",
+            "stressed out",
+            "give myself a break"
+          ]
+        },
+        {
+          "id": "ep2-line-12",
+          "speaker": "例句 3",
+          "isExample": true,
+          "en": "I know you're frustrated that she keeps cancelling, but give her a break. She's told me she's a bit stressed at the moment.",
+          "zh": "「我知道她一直取消約會讓你很沮喪，但就體諒她一下吧。她跟我說她最近壓力有點大。」",
+          "highlights": [
+            "give her a break",
+            "a bit",
+            "at the moment"
+          ]
+        },
+        {
+          "id": "ep2-line-13",
+          "speaker": "Feifei",
+          "en": "We've been learning the expression 'give someone a break', to mean not being hard on someone.",
+          "zh": "我們今天學了「give someone a break」這個說法，意思就是不要對某人太嚴苛。",
+          "highlights": [
+            "give someone a break",
+            "hard on"
+          ]
+        },
+        {
+          "id": "ep2-line-14",
+          "speaker": "Phil",
+          "en": "Of course, it's also an expression that can be used literally, to mean give someone some time off.",
+          "zh": "當然，這個說法也可以照字面意思使用，指給某人一點休假或喘息的時間。",
+          "highlights": [
+            "Of course",
+            "time off"
+          ]
+        },
+        {
+          "id": "ep2-line-15",
+          "speaker": "Feifei",
+          "en": "Yes. If you sometimes feel it's hard to make progress in English, you probably just need to give yourself a break. Don't be hard on yourself – just try something from BBC Learning English and see what you learn. See you next time!",
+          "zh": "沒錯。如果你有時候覺得英文很難進步，你或許只是需要放自己一馬、別逼自己太緊。不要對自己太嚴苛——就從 BBC Learning English 試點內容，看看你能學到什麼吧。下次見！",
+          "highlights": [
+            "make progress",
+            "give yourself a break",
+            "hard on yourself",
+            "See you next time"
+          ]
+        },
+        {
+          "id": "ep2-line-16",
+          "speaker": "Phil",
+          "en": "Bye!",
+          "zh": "掰掰！",
+          "highlights": []
+        }
+      ],
+      "keyExpressions": [
+        {
+          "phrase": "give someone a break",
+          "zh": "放過某人、體諒某人、別對某人太嚴苛",
+          "note": "常用於勸人寬容一點或別給自己太大壓力（如 give yourself / her / him a break）；字面上也可指給某人喘息休假的時間。"
+        },
+        {
+          "phrase": "be hard on someone / yourself",
+          "zh": "對某人（或自己）太嚴厲、苛責",
+          "note": "常以否定祈使句使用：Don't be so hard on yourself!（別對自己這麼嚴苛！）"
+        },
+        {
+          "phrase": "give someone some time off",
+          "zh": "給某人放假、給喘息時間",
+          "note": "time off 指休假、暫時停下工作或日常任務。"
+        },
+        {
+          "phrase": "make progress",
+          "zh": "取得進步、有所進展",
+          "note": "progress 為不可數名詞，搭配動詞 make 使用（不可加 a）。"
+        }
+      ],
+      "phraseDict": {
+        "the english we speak": {
+          "pos": "專有名詞",
+          "zh": "《道地英語》",
+          "note": "BBC Learning English 的經典英語片語教學節目。"
+        },
+        "give someone a break": {
+          "pos": "片語",
+          "ipa": "/ɡɪv ˈsʌm.wʌn ə breɪk/",
+          "zh": "放過某人；體諒某人；別對某人太嚴苛",
+          "note": "字面上也可指「給某人休息／喘息的時間」。"
+        },
+        "give yourself a break": {
+          "pos": "片語",
+          "ipa": "/ɡɪv jɔːˈself ə breɪk/",
+          "zh": "放過自己；別對自己太嚴苛；給自己喘口氣"
+        },
+        "give myself a break": {
+          "pos": "片語",
+          "ipa": "/ɡɪv maɪˈself ə breɪk/",
+          "zh": "放過我自己；別逼自己太緊"
+        },
+        "give themselves a break": {
+          "pos": "片語",
+          "zh": "放過他們自己；別給自己太大壓力"
+        },
+        "give him a break": {
+          "pos": "片語",
+          "zh": "饒了他吧；別對他太嚴苛；體諒他一下"
+        },
+        "give her a break": {
+          "pos": "片語",
+          "zh": "體諒她一下；別對她太苛責"
+        },
+        "give me a break": {
+          "pos": "慣用語",
+          "ipa": "/ɡɪv miː ə breɪk/",
+          "zh": "饒了我吧；別對我這麼嚴格；（口語）少來了／拜託別這樣"
+        },
+        "take a break": {
+          "pos": "動詞片語",
+          "ipa": "/teɪk ə breɪk/",
+          "zh": "休息一下；暫停一下"
+        },
+        "hard on": {
+          "pos": "片語",
+          "ipa": "/hɑːd ɒn/",
+          "zh": "對……嚴苛；對……太嚴厲"
+        },
+        "hard on yourself": {
+          "pos": "片語",
+          "zh": "對自己太嚴苛；過度苛責自己"
+        },
+        "being hard on": {
+          "pos": "片語",
+          "zh": "對……太嚴厲；苛責……"
+        },
+        "so that": {
+          "pos": "連接詞",
+          "ipa": "/səʊ ðæt/",
+          "zh": "以便；為了讓……"
+        },
+        "a bit": {
+          "pos": "副詞片語",
+          "ipa": "/ə bɪt/",
+          "zh": "有一點；稍微"
+        },
+        "go to the gym": {
+          "pos": "動詞片語",
+          "zh": "去健身房運動"
+        },
+        "too many": {
+          "pos": "片語",
+          "zh": "太多（接可數複數名詞）"
+        },
+        "all about": {
+          "pos": "片語",
+          "zh": "完全關乎於……；重點在於……"
+        },
+        "stressed about": {
+          "pos": "片語",
+          "zh": "對……感到壓力大／焦慮"
+        },
+        "stressed out": {
+          "pos": "形容詞片語",
+          "ipa": "/strest aʊt/",
+          "zh": "壓力爆表；精疲力竭；焦頭爛額"
+        },
+        "takes time": {
+          "pos": "動詞片語",
+          "zh": "需要時間；急不得"
+        },
+        "all over": {
+          "pos": "介系詞片語",
+          "ipa": "/ɔːl ˈəʊ.vər/",
+          "zh": "遍及；沾滿；到處都是"
+        },
+        "at the moment": {
+          "pos": "時間片語",
+          "ipa": "/æt ðə ˈməʊ.mənt/",
+          "zh": "目前；這陣子；此刻"
+        },
+        "of course": {
+          "pos": "副詞片語",
+          "ipa": "/əv kɔːs/",
+          "zh": "當然；自然"
+        },
+        "time off": {
+          "pos": "名詞片語",
+          "ipa": "/taɪm ɒf/",
+          "zh": "休假；空閒喘息的時間"
+        },
+        "make progress": {
+          "pos": "動詞片語",
+          "ipa": "/meɪk ˈprəʊ.ɡres/",
+          "zh": "取得進步；有進展"
+        },
+        "see you next time": {
+          "pos": "慣用語",
+          "zh": "下次見"
+        }
+      },
+      "wordDict": {
+        "a": {
+          "pos": "冠詞",
+          "ipa": "/ə/",
+          "zh": "一個；某個"
+        },
+        "about": {
+          "pos": "介系詞",
+          "ipa": "/əˈbaʊt/",
+          "zh": "關於；對於"
+        },
+        "all": {
+          "pos": "限定/副",
+          "ipa": "/ɔːl/",
+          "zh": "全部；完全地"
+        },
+        "also": {
+          "pos": "副詞",
+          "ipa": "/ˈɔːl.səʊ/",
+          "zh": "也；此外"
+        },
+        "always": {
+          "pos": "副詞",
+          "ipa": "/ˈɔːl.weɪz/",
+          "zh": "總是；一直"
+        },
+        "an": {
+          "pos": "冠詞",
+          "ipa": "/æn/",
+          "zh": "一個（用於母音開頭詞前）"
+        },
+        "and": {
+          "pos": "連接詞",
+          "ipa": "/ænd/",
+          "zh": "和；而且；並"
+        },
+        "are": {
+          "pos": "動詞",
+          "ipa": "/ɑːr/",
+          "zh": "是（be 動詞複數現在式）"
+        },
+        "at": {
+          "pos": "介系詞",
+          "ipa": "/æt/",
+          "zh": "在（某時刻／地點）"
+        },
+        "bbc": {
+          "pos": "專有名詞",
+          "ipa": "/ˌbiː.biːˈsiː/",
+          "zh": "英國廣播公司（BBC）"
+        },
+        "be": {
+          "pos": "動詞",
+          "ipa": "/biː/",
+          "zh": "是；成為；保持"
+        },
+        "because": {
+          "pos": "連接詞",
+          "ipa": "/bɪˈkɒz/",
+          "zh": "因為"
+        },
+        "been": {
+          "pos": "動詞",
+          "ipa": "/biːn/",
+          "zh": "一直在；曾經（be 的過去分詞）"
+        },
+        "being": {
+          "pos": "動詞",
+          "ipa": "/ˈbiː.ɪŋ/",
+          "zh": "處於……狀態（be 的動名詞／現在分詞）"
+        },
+        "bit": {
+          "pos": "名詞",
+          "ipa": "/bɪt/",
+          "zh": "一點點；少量（常與 a 連用）"
+        },
+        "break": {
+          "pos": "名詞",
+          "ipa": "/breɪk/",
+          "zh": "休息；喘息機會；寬容放過"
+        },
+        "but": {
+          "pos": "連接詞",
+          "ipa": "/bʌt/",
+          "zh": "但是；不過"
+        },
+        "by": {
+          "pos": "介系詞",
+          "ipa": "/baɪ/",
+          "zh": "被；由"
+        },
+        "bye": {
+          "pos": "感嘆詞",
+          "ipa": "/baɪ/",
+          "zh": "再見；掰掰"
+        },
+        "can": {
+          "pos": "助動詞",
+          "ipa": "/kæn/",
+          "zh": "可以；能夠"
+        },
+        "can't": {
+          "pos": "縮寫",
+          "ipa": "/kɑːnt/",
+          "zh": "不能；做不到（cannot 的縮寫）"
+        },
+        "cancel": {
+          "pos": "動詞",
+          "ipa": "/ˈkæn.səl/",
+          "zh": "取消"
+        },
+        "cancelling": {
+          "pos": "動詞",
+          "ipa": "/ˈkæn.səl.ɪŋ/",
+          "zh": "取消（cancel 的現在分詞／動名詞，英式拼法）"
+        },
+        "canceling": {
+          "pos": "動詞",
+          "ipa": "/ˈkæn.səl.ɪŋ/",
+          "zh": "取消（美式拼法）"
+        },
+        "course": {
+          "pos": "名詞",
+          "ipa": "/kɔːs/",
+          "zh": "當然（of course）；課程；過程"
+        },
+        "criticise": {
+          "pos": "動詞",
+          "ipa": "/ˈkrɪt.ɪ.saɪz/",
+          "zh": "批評；苛責；指責（英式拼法）"
+        },
+        "criticize": {
+          "pos": "動詞",
+          "ipa": "/ˈkrɪt.ɪ.saɪz/",
+          "zh": "批評；苛責；指責（美式拼法）"
+        },
+        "do": {
+          "pos": "動/助",
+          "ipa": "/duː/",
+          "zh": "做；做到；（代動詞）確實可以"
+        },
+        "does": {
+          "pos": "助動詞",
+          "ipa": "/dʌz/",
+          "zh": "（第三人稱單數助動詞）"
+        },
+        "don't": {
+          "pos": "縮寫",
+          "ipa": "/dəʊnt/",
+          "zh": "不要；不（do not 的縮寫）"
+        },
+        "english": {
+          "pos": "名詞",
+          "ipa": "/ˈɪŋ.ɡlɪʃ/",
+          "zh": "英語；英文"
+        },
+        "every": {
+          "pos": "限定詞",
+          "ipa": "/ˈev.ri/",
+          "zh": "每一個"
+        },
+        "everywhere": {
+          "pos": "副詞",
+          "ipa": "/ˈev.ri.weər/",
+          "zh": "到處；處處"
+        },
+        "explain": {
+          "pos": "動詞",
+          "ipa": "/ɪkˈspleɪn/",
+          "zh": "解釋；講解"
+        },
+        "expression": {
+          "pos": "名詞",
+          "ipa": "/ɪkˈspreʃ.ən/",
+          "zh": "表達方式；慣用語"
+        },
+        "expressions": {
+          "pos": "名詞",
+          "ipa": "/ɪkˈspreʃ.ənz/",
+          "zh": "表達方式；慣用語（複數）"
+        },
+        "feel": {
+          "pos": "動詞",
+          "ipa": "/fiːl/",
+          "zh": "覺得；感到"
+        },
+        "feifei": {
+          "pos": "人名",
+          "ipa": "/ˈfeɪ.feɪ/",
+          "zh": "Feifei（BBC 節目主持人名字）"
+        },
+        "five": {
+          "pos": "數詞",
+          "ipa": "/faɪv/",
+          "zh": "五"
+        },
+        "fluent": {
+          "pos": "形容詞",
+          "ipa": "/ˈfluː.ənt/",
+          "zh": "流利的；流暢的"
+        },
+        "from": {
+          "pos": "介系詞",
+          "ipa": "/frɒm/",
+          "zh": "從；來自；暫時離開"
+        },
+        "frustrated": {
+          "pos": "形容詞",
+          "ipa": "/frʌsˈtreɪ.tɪd/",
+          "zh": "感到沮喪的；挫敗的；懊惱的"
+        },
+        "general": {
+          "pos": "形容詞",
+          "ipa": "/ˈdʒen.ər.əl/",
+          "zh": "廣泛的；一般的；普遍的"
+        },
+        "give": {
+          "pos": "動詞",
+          "ipa": "/ɡɪv/",
+          "zh": "給；給予"
+        },
+        "go": {
+          "pos": "動詞",
+          "ipa": "/ɡəʊ/",
+          "zh": "去；前往"
+        },
+        "going": {
+          "pos": "動詞",
+          "ipa": "/ˈɡəʊ.ɪŋ/",
+          "zh": "將要（be going to）；正在去"
+        },
+        "got": {
+          "pos": "動詞",
+          "ipa": "/ɡɒt/",
+          "zh": "變得（get 的過去式）"
+        },
+        "gym": {
+          "pos": "名詞",
+          "ipa": "/dʒɪm/",
+          "zh": "健身房"
+        },
+        "hard": {
+          "pos": "形容詞",
+          "ipa": "/hɑːd/",
+          "zh": "嚴苛的；嚴厲的；困難的"
+        },
+        "has": {
+          "pos": "動詞",
+          "ipa": "/hæz/",
+          "zh": "擁有；具有（have 的第三人稱單數）"
+        },
+        "have": {
+          "pos": "動詞",
+          "ipa": "/hæv/",
+          "zh": "有；可以使用"
+        },
+        "hear": {
+          "pos": "動詞",
+          "ipa": "/hɪər/",
+          "zh": "聽；聽見"
+        },
+        "hello": {
+          "pos": "感嘆詞",
+          "ipa": "/heˈləʊ/",
+          "zh": "哈囉；你好"
+        },
+        "her": {
+          "pos": "代名詞",
+          "ipa": "/hɜːr/",
+          "zh": "她（受格）；她的"
+        },
+        "him": {
+          "pos": "代名詞",
+          "ipa": "/hɪm/",
+          "zh": "他（受格）"
+        },
+        "i": {
+          "pos": "代名詞",
+          "ipa": "/aɪ/",
+          "zh": "我"
+        },
+        "i'm": {
+          "pos": "縮寫",
+          "ipa": "/aɪm/",
+          "zh": "我是；我感到（I am 的縮寫）"
+        },
+        "i've": {
+          "pos": "縮寫",
+          "ipa": "/aɪv/",
+          "zh": "我一直；我已經（I have 的縮寫）"
+        },
+        "if": {
+          "pos": "連接詞",
+          "ipa": "/ɪf/",
+          "zh": "如果；假如"
+        },
+        "in": {
+          "pos": "介系詞",
+          "ipa": "/ɪn/",
+          "zh": "在……方面；在……裡"
+        },
+        "is": {
+          "pos": "動詞",
+          "ipa": "/ɪz/",
+          "zh": "是"
+        },
+        "it": {
+          "pos": "代名詞",
+          "ipa": "/ɪt/",
+          "zh": "它；這件事"
+        },
+        "it's": {
+          "pos": "縮寫",
+          "ipa": "/ɪts/",
+          "zh": "它是；這是（it is 的縮寫）"
+        },
+        "just": {
+          "pos": "副詞",
+          "ipa": "/dʒʌst/",
+          "zh": "就是；只是；簡直"
+        },
+        "keeps": {
+          "pos": "動詞",
+          "ipa": "/kiːps/",
+          "zh": "一直、持續不斷地做（keep 的第三人稱單數）"
+        },
+        "know": {
+          "pos": "動詞",
+          "ipa": "/nəʊ/",
+          "zh": "知道；了解"
+        },
+        "learn": {
+          "pos": "動詞",
+          "ipa": "/lɜːn/",
+          "zh": "學習；學到"
+        },
+        "learning": {
+          "pos": "名/動",
+          "ipa": "/ˈlɜː.nɪŋ/",
+          "zh": "學習；正在學習"
+        },
+        "let's": {
+          "pos": "縮寫",
+          "ipa": "/lets/",
+          "zh": "讓我們……吧（let us 的縮寫）"
+        },
+        "literally": {
+          "pos": "副詞",
+          "ipa": "/ˈlɪt.ər.əl.i/",
+          "zh": "照字面意思地；字面上"
+        },
+        "looking": {
+          "pos": "動詞",
+          "ipa": "/ˈlʊk.ɪŋ/",
+          "zh": "看起來（look 的現在分詞）"
+        },
+        "make": {
+          "pos": "動詞",
+          "ipa": "/meɪk/",
+          "zh": "取得（進展）；製造；使"
+        },
+        "many": {
+          "pos": "限定/代",
+          "ipa": "/ˈmen.i/",
+          "zh": "許多的（接可數名詞）"
+        },
+        "me": {
+          "pos": "代名詞",
+          "ipa": "/miː/",
+          "zh": "我（受格）"
+        },
+        "mean": {
+          "pos": "動詞",
+          "ipa": "/miːn/",
+          "zh": "意思是；意味著"
+        },
+        "meaning": {
+          "pos": "名詞",
+          "ipa": "/ˈmiː.nɪŋ/",
+          "zh": "意思；涵義"
+        },
+        "moment": {
+          "pos": "名詞",
+          "ipa": "/ˈməʊ.mənt/",
+          "zh": "時刻；目前（at the moment）"
+        },
+        "more": {
+          "pos": "限定/副",
+          "ipa": "/mɔːr/",
+          "zh": "更多的；更"
+        },
+        "much": {
+          "pos": "副/限定",
+          "ipa": "/mʌtʃ/",
+          "zh": "如此多；非常"
+        },
+        "my": {
+          "pos": "所有格",
+          "ipa": "/maɪ/",
+          "zh": "我的"
+        },
+        "myself": {
+          "pos": "反身代名詞",
+          "ipa": "/maɪˈself/",
+          "zh": "我自己"
+        },
+        "need": {
+          "pos": "動詞",
+          "ipa": "/niːd/",
+          "zh": "需要"
+        },
+        "new": {
+          "pos": "形容詞",
+          "ipa": "/njuː/",
+          "zh": "新的"
+        },
+        "next": {
+          "pos": "形容詞",
+          "ipa": "/nekst/",
+          "zh": "下一次的；下一個"
+        },
+        "not": {
+          "pos": "副詞",
+          "ipa": "/nɒt/",
+          "zh": "不；沒有"
+        },
+        "of": {
+          "pos": "介系詞",
+          "ipa": "/ɒv/",
+          "zh": "……的"
+        },
+        "off": {
+          "pos": "副/介",
+          "ipa": "/ɒf/",
+          "zh": "休假中的；離開（time off）"
+        },
+        "on": {
+          "pos": "介系詞",
+          "ipa": "/ɒn/",
+          "zh": "對（某人）；在……上"
+        },
+        "or": {
+          "pos": "連接詞",
+          "ipa": "/ɔːr/",
+          "zh": "或者；還是"
+        },
+        "out": {
+          "pos": "副詞",
+          "ipa": "/aʊt/",
+          "zh": "徹底地（stressed out）；向外"
+        },
+        "over": {
+          "pos": "介系詞",
+          "ipa": "/ˈəʊ.vər/",
+          "zh": "遍佈（all over）；在……上方"
+        },
+        "paint": {
+          "pos": "名詞",
+          "ipa": "/peɪnt/",
+          "zh": "油漆；顏料"
+        },
+        "painting": {
+          "pos": "動詞",
+          "ipa": "/ˈpeɪn.tɪŋ/",
+          "zh": "粉刷；油漆（paint 的現在分詞）"
+        },
+        "people": {
+          "pos": "名詞",
+          "ipa": "/ˈpiː.pəl/",
+          "zh": "人們"
+        },
+        "perfect": {
+          "pos": "形容詞",
+          "ipa": "/ˈpɜː.fekt/",
+          "zh": "完美的；十全十美的"
+        },
+        "phil": {
+          "pos": "人名",
+          "ipa": "/fɪl/",
+          "zh": "Phil（BBC 節目主持人名字）"
+        },
+        "phrases": {
+          "pos": "名詞",
+          "ipa": "/ˈfreɪ.zɪz/",
+          "zh": "片語；短語（複數）"
+        },
+        "probably": {
+          "pos": "副詞",
+          "ipa": "/ˈprɒb.ə.bli/",
+          "zh": "大概；或許；很可能"
+        },
+        "progress": {
+          "pos": "名詞",
+          "ipa": "/ˈprəʊ.ɡres/",
+          "zh": "進步；進展（不可數名詞）"
+        },
+        "realise": {
+          "pos": "動詞",
+          "ipa": "/ˈrɪə.laɪz/",
+          "zh": "體認到；意識到；明白（英式拼法）"
+        },
+        "realize": {
+          "pos": "動詞",
+          "ipa": "/ˈrɪə.laɪz/",
+          "zh": "體認到；意識到；明白（美式拼法）"
+        },
+        "really": {
+          "pos": "副詞",
+          "ipa": "/ˈrɪə.li/",
+          "zh": "真的；確實"
+        },
+        "room": {
+          "pos": "名詞",
+          "ipa": "/ruːm/",
+          "zh": "房間"
+        },
+        "see": {
+          "pos": "動詞",
+          "ipa": "/siː/",
+          "zh": "看見；看看；見面"
+        },
+        "she": {
+          "pos": "代名詞",
+          "ipa": "/ʃiː/",
+          "zh": "她"
+        },
+        "she's": {
+          "pos": "縮寫",
+          "ipa": "/ʃiːz/",
+          "zh": "她是／她已經（she is / she has 的縮寫）"
+        },
+        "should": {
+          "pos": "助動詞",
+          "ipa": "/ʃʊd/",
+          "zh": "應該"
+        },
+        "so": {
+          "pos": "副/連",
+          "ipa": "/səʊ/",
+          "zh": "如此；非常；以便"
+        },
+        "some": {
+          "pos": "限定詞",
+          "ipa": "/sʌm/",
+          "zh": "一些；一點"
+        },
+        "someone": {
+          "pos": "代名詞",
+          "ipa": "/ˈsʌm.wʌn/",
+          "zh": "某人"
+        },
+        "something": {
+          "pos": "代名詞",
+          "ipa": "/ˈsʌm.θɪŋ/",
+          "zh": "某件事；某樣東西"
+        },
+        "sometimes": {
+          "pos": "副詞",
+          "ipa": "/ˈsʌm.taɪmz/",
+          "zh": "有時候"
+        },
+        "speak": {
+          "pos": "動詞",
+          "ipa": "/spiːk/",
+          "zh": "說；講（語言）"
+        },
+        "speakers": {
+          "pos": "名詞",
+          "ipa": "/ˈspiː.kərz/",
+          "zh": "說話者；語言使用者（複數）"
+        },
+        "stop": {
+          "pos": "動詞",
+          "ipa": "/stɒp/",
+          "zh": "停止；不再"
+        },
+        "stressed": {
+          "pos": "形容詞",
+          "ipa": "/strest/",
+          "zh": "感到有壓力的；焦慮緊繃的"
+        },
+        "students": {
+          "pos": "名詞",
+          "ipa": "/ˈstjuː.dənts/",
+          "zh": "學生們（複數）"
+        },
+        "take": {
+          "pos": "動詞",
+          "ipa": "/teɪk/",
+          "zh": "採取；休息（take a break）；花費"
+        },
+        "takes": {
+          "pos": "動詞",
+          "ipa": "/teɪks/",
+          "zh": "需要、花費（時間，take 的第三人稱單數）"
+        },
+        "tell": {
+          "pos": "動詞",
+          "ipa": "/tel/",
+          "zh": "告訴；吩咐"
+        },
+        "that": {
+          "pos": "代/連/關代",
+          "ipa": "/ðæt/",
+          "zh": "那個；引導子句"
+        },
+        "the": {
+          "pos": "定冠詞",
+          "ipa": "/ðə/",
+          "zh": "這；那（特指）"
+        },
+        "them": {
+          "pos": "代名詞",
+          "ipa": "/ðem/",
+          "zh": "他們（受格）"
+        },
+        "themselves": {
+          "pos": "反身代名詞",
+          "ipa": "/ðəmˈselvz/",
+          "zh": "他們自己"
+        },
+        "time": {
+          "pos": "名詞",
+          "ipa": "/taɪm/",
+          "zh": "時間；次"
+        },
+        "times": {
+          "pos": "名詞",
+          "ipa": "/taɪmz/",
+          "zh": "次數（複數）"
+        },
+        "tired": {
+          "pos": "形容詞",
+          "ipa": "/ˈtaɪəd/",
+          "zh": "疲倦的；累的"
+        },
+        "to": {
+          "pos": "介/不定詞",
+          "ipa": "/tuː/",
+          "zh": "去；往；（不定詞標記）"
+        },
+        "told": {
+          "pos": "動詞",
+          "ipa": "/təʊld/",
+          "zh": "告訴了（tell 的過去式／過去分詞）"
+        },
+        "too": {
+          "pos": "副詞",
+          "ipa": "/tuː/",
+          "zh": "太；過於；也"
+        },
+        "try": {
+          "pos": "動詞",
+          "ipa": "/traɪ/",
+          "zh": "嘗試；試試看"
+        },
+        "trying": {
+          "pos": "動詞",
+          "ipa": "/ˈtraɪ.ɪŋ/",
+          "zh": "試著；努力嘗試（try 的現在分詞）"
+        },
+        "unhappy": {
+          "pos": "形容詞",
+          "ipa": "/ʌnˈhæp.i/",
+          "zh": "不開心的；難過的"
+        },
+        "use": {
+          "pos": "動詞",
+          "ipa": "/juːz/",
+          "zh": "使用；運用"
+        },
+        "used": {
+          "pos": "動詞",
+          "ipa": "/juːzd/",
+          "zh": "被使用（use 的過去分詞）"
+        },
+        "using": {
+          "pos": "動詞",
+          "ipa": "/ˈjuː.zɪŋ/",
+          "zh": "使用（use 的現在分詞）"
+        },
+        "vocabulary": {
+          "pos": "名詞",
+          "ipa": "/vəˈkæb.jə.lər.i/",
+          "zh": "單字；字彙"
+        },
+        "want": {
+          "pos": "動詞",
+          "ipa": "/wɒnt/",
+          "zh": "想要"
+        },
+        "we": {
+          "pos": "代名詞",
+          "ipa": "/wiː/",
+          "zh": "我們"
+        },
+        "we've": {
+          "pos": "縮寫",
+          "ipa": "/wiːv/",
+          "zh": "我們一直；我們已經（we have 的縮寫）"
+        },
+        "week": {
+          "pos": "名詞",
+          "ipa": "/wiːk/",
+          "zh": "星期；週"
+        },
+        "welcome": {
+          "pos": "感嘆/動",
+          "ipa": "/ˈwel.kəm/",
+          "zh": "歡迎"
+        },
+        "went": {
+          "pos": "動詞",
+          "ipa": "/went/",
+          "zh": "去了；濺到、擴散到（go 的過去式）"
+        },
+        "what": {
+          "pos": "疑問/關代",
+          "ipa": "/wɒt/",
+          "zh": "什麼；所……的東西"
+        },
+        "where": {
+          "pos": "關係副詞",
+          "ipa": "/weər/",
+          "zh": "在……的地方；在那裡"
+        },
+        "who": {
+          "pos": "疑問/關代",
+          "ipa": "/huː/",
+          "zh": "誰"
+        },
+        "window": {
+          "pos": "名詞",
+          "ipa": "/ˈwɪn.dəʊ/",
+          "zh": "窗戶"
+        },
+        "yes": {
+          "pos": "副詞",
+          "ipa": "/jes/",
+          "zh": "是的；沒錯"
+        },
+        "you": {
+          "pos": "代名詞",
+          "ipa": "/juː/",
+          "zh": "你；你們"
+        },
+        "you're": {
+          "pos": "縮寫",
+          "ipa": "/jʊər/",
+          "zh": "你是；你正感到（you are 的縮寫）"
+        },
+        "yourself": {
+          "pos": "反身代名詞",
+          "ipa": "/jɔːˈself/",
+          "zh": "你自己"
+        }
+      }
+    },
     {
       "id": "20261207-bbc-tews-itching-to",
       "createdAt": "2026-12-10T17:01:00-08:00",
