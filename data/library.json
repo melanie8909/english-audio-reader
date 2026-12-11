@@ -1,0 +1,2242 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-10T17:01:00-08:00",
+  "episodes": [
+    {
+      "id": "20261207-bbc-tews-itching-to",
+      "createdAt": "2026-12-10T17:01:00-08:00",
+      "sourceLabel": "BBC Learning English · The English We Speak",
+      "title": "Itching to (do something)",
+      "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/tews/261207_tews_itching_to_download.mp3",
+      "defaultAccent": "en-GB",
+      "tags": [
+        "BBC",
+        "The English We Speak",
+        "片語"
+      ],
+      "transcript": [
+        {
+          "id": "line-1",
+          "speaker": "Feifei",
+          "en": "Hello and welcome to The English We Speak, where we explain phrases and expressions used by fluent English speakers so that you can use them too. I'm Feifei.",
+          "zh": "哈囉，歡迎收聽《道地英語》（The English We Speak），我們在這裡講解流利英語母語者常用的片語和表達方式，讓你也能靈活運用。我是 Feifei。",
+          "highlights": [
+            "The English We Speak",
+            "so that"
+          ]
+        },
+        {
+          "id": "line-2",
+          "speaker": "Neil",
+          "en": "And I'm Neil.",
+          "zh": "我是 Neil。",
+          "highlights": []
+        },
+        {
+          "id": "line-3",
+          "speaker": "Feifei",
+          "en": "How are you, Neil?",
+          "zh": "你好嗎，Neil？",
+          "highlights": []
+        },
+        {
+          "id": "line-4",
+          "speaker": "Neil",
+          "en": "I'm very well, thank you, Feifei. I'm so excited about this weekend. My friends and I are going to the cinema, and I've been itching to go to the cinema for a while now. I haven't been for so long.",
+          "zh": "我很好，謝謝妳，Feifei。我對這個週末超興奮的。我和朋友們要去看電影，我已經迫不及待、心癢難耐地想去電影院好一陣子了，我真的太久沒去了。",
+          "highlights": [
+            "itching to",
+            "for a while now"
+          ]
+        },
+        {
+          "id": "line-5",
+          "speaker": "Feifei",
+          "en": "Oh, that will be fun! But Neil, isn't your itching uncomfortable?",
+          "zh": "喔，那一定很好玩！不過 Neil，你發癢不會覺得不舒服嗎？",
+          "highlights": []
+        },
+        {
+          "id": "line-6",
+          "speaker": "Neil",
+          "en": "Well, Feifei, it's not a physical itch. When we use the expression 'itching to do something', it metaphorically means we really want to do it.",
+          "zh": "這個嘛，Feifei，這不是身體上真的發癢。當我們用「itching to do something」這個說法時，它是一種比喻，意思是我們非常想做某件事。",
+          "highlights": [
+            "physical itch",
+            "itching to do something"
+          ]
+        },
+        {
+          "id": "line-7",
+          "speaker": "Feifei",
+          "en": "I see. So, it describes a figurative feeling rather than actually itching.",
+          "zh": "原來如此。所以它形容的是一種比喻性的感覺，而不是真的皮膚發癢。",
+          "highlights": [
+            "I see",
+            "rather than"
+          ]
+        },
+        {
+          "id": "line-8",
+          "speaker": "Neil",
+          "en": "Yes. And I can also say, 'I've had an itch to go to the cinema for a while', because I haven't been for so long.",
+          "zh": "沒錯。我也可以說「I've had an itch to go to the cinema for a while」（我一直很想去看電影一陣子了），因為我太久沒去了。",
+          "highlights": [
+            "had an itch to",
+            "for a while"
+          ]
+        },
+        {
+          "id": "line-9",
+          "speaker": "Feifei",
+          "en": "OK, let's hear some more examples of 'itching to do something'.",
+          "zh": "好，我們來聽聽更多「itching to do something」的例句。",
+          "highlights": [
+            "itching to do something"
+          ]
+        },
+        {
+          "id": "line-10",
+          "speaker": "例句 1",
+          "isExample": true,
+          "en": "Ugh, I've had the worst day. I am itching to get out of the office.",
+          "zh": "「唉，我今天過得糟透了。我迫不及待想離開辦公室。」",
+          "highlights": [
+            "itching to",
+            "get out of"
+          ]
+        },
+        {
+          "id": "line-11",
+          "speaker": "例句 2",
+          "isExample": true,
+          "en": "Ah, it's such a beautiful day! I'm just itching to get outside and enjoy it.",
+          "zh": "「啊，今天天氣真好！我簡直迫不及待想出去好好享受一下。」",
+          "highlights": [
+            "itching to",
+            "get outside"
+          ]
+        },
+        {
+          "id": "line-12",
+          "speaker": "例句 3",
+          "isExample": true,
+          "en": "My friend's just had a new baby and I'm itching to go and see her and meet the baby.",
+          "zh": "「我朋友剛生了寶寶，我迫不及待想去看她，並看看小寶寶。」",
+          "highlights": [
+            "itching to"
+          ]
+        },
+        {
+          "id": "line-13",
+          "speaker": "Feifei",
+          "en": "Neil, is there anything else we should know about this expression?",
+          "zh": "Neil，關於這個說法，還有什麼其他我們需要知道的嗎？",
+          "highlights": [
+            "anything else"
+          ]
+        },
+        {
+          "id": "line-14",
+          "speaker": "Neil",
+          "en": "Yes, just like a physical itch, you can metaphorically scratch a metaphorical itch. So if I say, 'I finally scratched my itch to go to the cinema', it means that I've finally done it. I finally fulfilled my desire.",
+          "zh": "有的，就像身體發癢可以抓癢一樣，你也可以用比喻的方式「止住內心的癢」。所以如果我說「I finally scratched my itch to go to the cinema」，意思就是我終於去做這件事了，我終於滿足了我的渴望。",
+          "highlights": [
+            "just like",
+            "scratch a metaphorical itch",
+            "scratched my itch"
+          ]
+        },
+        {
+          "id": "line-15",
+          "speaker": "Feifei",
+          "en": "Aha, so 'to scratch an itch' is to do the thing you really want to do.",
+          "zh": "啊哈，所以「to scratch an itch」就是去做你非常想做的事（一償宿願／過癮）。",
+          "highlights": [
+            "to scratch an itch"
+          ]
+        },
+        {
+          "id": "line-16",
+          "speaker": "Neil",
+          "en": "Also, take note that you use the present continuous tense with this expression, 'itching to do something', and it emphasises the desire to do it right now, at this moment. If you use present simple, you simply 'have an itch to do something', it's more general.",
+          "zh": "另外請注意，使用「itching to do something」這個說法時會搭配現在進行式，強調的是「就是現在、此刻」想做這件事的渴望。如果你用現在簡單式，也就是「have an itch to do something」，意思會比較廣泛、泛指一般情況。",
+          "highlights": [
+            "take note",
+            "present continuous tense",
+            "right now",
+            "at this moment",
+            "present simple",
+            "have an itch to do something"
+          ]
+        },
+        {
+          "id": "line-17",
+          "speaker": "Feifei",
+          "en": "Yes, we use the present continuous tense for things that are happening right now, and the present simple for things that are generally true.",
+          "zh": "沒錯，我們用現在進行式來描述正在發生的事，用現在簡單式來描述一般性的事實。",
+          "highlights": [
+            "present continuous tense",
+            "right now",
+            "present simple",
+            "generally true"
+          ]
+        },
+        {
+          "id": "line-18",
+          "speaker": "Neil",
+          "en": "Exactly. I hope our listeners have scratched their itch to learn this new expression.",
+          "zh": "完全正確。希望我們的聽眾已經滿足了渴望，學會這個新片語。",
+          "highlights": [
+            "scratched their itch"
+          ]
+        },
+        {
+          "id": "line-19",
+          "speaker": "Feifei",
+          "en": "I hope so too! Join us next time to learn more English phrases and expressions. Bye for now.",
+          "zh": "我也希望如此！下次再跟我們一起學習更多英文片語和表達方式吧。先掰掰囉。",
+          "highlights": [
+            "I hope so too",
+            "next time",
+            "Bye for now"
+          ]
+        },
+        {
+          "id": "line-20",
+          "speaker": "Neil",
+          "en": "Goodbye.",
+          "zh": "再見。",
+          "highlights": []
+        }
+      ],
+      "keyExpressions": [
+        {
+          "phrase": "be itching to do something",
+          "zh": "迫不及待／心癢難耐想做某事",
+          "note": "搭配現在進行式（如 I'm itching to...），強調「此刻當下」非常想做的渴望。"
+        },
+        {
+          "phrase": "have an itch to do something",
+          "zh": "有股衝動／一直很想做某事",
+          "note": "搭配現在簡單式（或完成式），語氣較泛指一般性的想法或渴望。"
+        },
+        {
+          "phrase": "scratch an itch",
+          "zh": "滿足渴望、一償宿願、過癮",
+          "note": "延伸自「抓癢止癢」，比喻終於完成心心念念想做的事。"
+        }
+      ],
+      "phraseDict": {
+        "the english we speak": {
+          "pos": "專有名詞",
+          "zh": "《道地英語》",
+          "note": "BBC Learning English 的經典英語片語教學節目。"
+        },
+        "itching to do something": {
+          "pos": "片語",
+          "ipa": "/ˈɪtʃ.ɪŋ tuː duː ˈsʌm.θɪŋ/",
+          "zh": "迫不及待想做某事；心癢難耐地想做某事",
+          "note": "常用進行式，強調此刻非常渴望立刻做某件事。"
+        },
+        "be itching to": {
+          "pos": "片語",
+          "ipa": "/biː ˈɪtʃ.ɪŋ tuː/",
+          "zh": "迫不及待想……；心癢難耐想……",
+          "note": "後接原形動詞，如：I'm itching to travel."
+        },
+        "itching to": {
+          "pos": "片語",
+          "ipa": "/ˈɪtʃ.ɪŋ tuː/",
+          "zh": "迫不及待想……；心癢難耐想……",
+          "note": "後接原形動詞，表達強烈的渴望。"
+        },
+        "have an itch to do something": {
+          "pos": "片語",
+          "ipa": "/hæv ən ɪtʃ tuː/",
+          "zh": "有股衝動想做某事；一直很想做某事",
+          "note": "使用現在簡單式，表示較廣泛、持續性的想法或渴望。"
+        },
+        "have an itch to": {
+          "pos": "片語",
+          "ipa": "/hæv ən ɪtʃ tuː/",
+          "zh": "有股衝動想……；很想……",
+          "note": "較一般性地表達想做某件事的念頭。"
+        },
+        "had an itch to": {
+          "pos": "片語",
+          "ipa": "/hæd ən ɪtʃ tuː/",
+          "zh": "一直有股衝動想……；一直很想……",
+          "note": "have an itch to 的過去／完成式用法。"
+        },
+        "to scratch an itch": {
+          "pos": "片語",
+          "ipa": "/tuː skrætʃ ən ɪtʃ/",
+          "zh": "滿足渴望；一償宿願；過癮",
+          "note": "比喻終於去做自己一直非常想做的事。"
+        },
+        "scratch an itch": {
+          "pos": "片語",
+          "ipa": "/skrætʃ ən ɪtʃ/",
+          "zh": "滿足渴望；一償宿願；過癮",
+          "note": "比喻滿足內心強烈的渴望或念頭。"
+        },
+        "scratch a metaphorical itch": {
+          "pos": "片語",
+          "zh": "止住比喻上的「癢」（滿足內心渴望）",
+          "note": "metaphorical 表示「比喻性的」。"
+        },
+        "scratched my itch": {
+          "pos": "片語",
+          "zh": "滿足了我的渴望；讓我過足了癮",
+          "note": "scratch one's itch 的過去式／完成式用法。"
+        },
+        "scratched their itch": {
+          "pos": "片語",
+          "zh": "滿足了他們的渴望；過足了癮",
+          "note": "scratch one's itch 的完成式用法。"
+        },
+        "physical itch": {
+          "pos": "名詞片語",
+          "ipa": "/ˈfɪz.ɪ.kəl ɪtʃ/",
+          "zh": "身體上的發癢；皮膚癢",
+          "note": "相對於心理或比喻上的渴望（metaphorical itch）。"
+        },
+        "metaphorical itch": {
+          "pos": "名詞片語",
+          "ipa": "/ˌmet.əˈfɒr.ɪ.kəl ɪtʃ/",
+          "zh": "比喻上的「癢」；內心強烈的渴望"
+        },
+        "for a while now": {
+          "pos": "片語",
+          "ipa": "/fɔːr ə waɪl naʊ/",
+          "zh": "已經好一陣子了",
+          "note": "常與現在完成（進行）式連用。"
+        },
+        "for a while": {
+          "pos": "片語",
+          "ipa": "/fɔːr ə waɪl/",
+          "zh": "好一陣子；一段時間"
+        },
+        "for so long": {
+          "pos": "片語",
+          "zh": "這麼久；好長一段時間"
+        },
+        "so that": {
+          "pos": "連接詞",
+          "ipa": "/səʊ ðæt/",
+          "zh": "以便；為了讓……"
+        },
+        "thank you": {
+          "pos": "慣用語",
+          "ipa": "/ˈθæŋk juː/",
+          "zh": "謝謝你"
+        },
+        "i see": {
+          "pos": "慣用語",
+          "ipa": "/aɪ siː/",
+          "zh": "我明白了；原來如此"
+        },
+        "rather than": {
+          "pos": "連接片語",
+          "ipa": "/ˈrɑː.ðər ðæn/",
+          "zh": "而不是；與其……不如……"
+        },
+        "get out of": {
+          "pos": "動詞片語",
+          "ipa": "/ɡet aʊt əv/",
+          "zh": "離開；走出；擺脫"
+        },
+        "get outside": {
+          "pos": "動詞片語",
+          "ipa": "/ɡet ˌaʊtˈsaɪd/",
+          "zh": "到戶外去；走到室外"
+        },
+        "anything else": {
+          "pos": "片語",
+          "ipa": "/ˈen.i.θɪŋ els/",
+          "zh": "其他任何事；還有別的嗎"
+        },
+        "just like": {
+          "pos": "片語",
+          "ipa": "/dʒʌst laɪk/",
+          "zh": "就像……一樣"
+        },
+        "take note": {
+          "pos": "動詞片語",
+          "ipa": "/teɪk nəʊt/",
+          "zh": "注意；留心；記住",
+          "note": "後常接 that 子句或 of + 名詞。"
+        },
+        "present continuous tense": {
+          "pos": "文法術語",
+          "ipa": "/ˈprez.ənt kənˈtɪn.ju.əs tens/",
+          "zh": "現在進行式",
+          "note": "結構為 be + V-ing，用於描述此刻正在發生或當下的強烈狀態。"
+        },
+        "present continuous": {
+          "pos": "文法術語",
+          "zh": "現在進行式"
+        },
+        "present simple": {
+          "pos": "文法術語",
+          "ipa": "/ˈprez.ənt ˈsɪm.pəl/",
+          "zh": "現在簡單式",
+          "note": "用於描述習慣、事實或普遍成立的情況。"
+        },
+        "right now": {
+          "pos": "副詞片語",
+          "ipa": "/raɪt naʊ/",
+          "zh": "現在；就在此刻；馬上"
+        },
+        "at this moment": {
+          "pos": "片語",
+          "ipa": "/æt ðɪs ˈməʊ.mənt/",
+          "zh": "在這一刻；此時此刻"
+        },
+        "generally true": {
+          "pos": "片語",
+          "zh": "一般性的事實；普遍成立的"
+        },
+        "i hope so too": {
+          "pos": "慣用語",
+          "zh": "我也希望如此"
+        },
+        "i hope so": {
+          "pos": "慣用語",
+          "zh": "我希望如此"
+        },
+        "next time": {
+          "pos": "片語",
+          "ipa": "/nekst taɪm/",
+          "zh": "下次；下一次"
+        },
+        "bye for now": {
+          "pos": "慣用語",
+          "ipa": "/baɪ fɔː naʊ/",
+          "zh": "先掰掰囉；回頭見",
+          "note": "親切自然的告別語，常用於節目或聊天結尾。"
+        },
+        "going to": {
+          "pos": "片語",
+          "zh": "打算去；將要"
+        },
+        "a while": {
+          "pos": "名詞片語",
+          "zh": "一會兒；一陣子"
+        },
+        "more examples": {
+          "pos": "名詞片語",
+          "zh": "更多例句"
+        }
+      },
+      "wordDict": {
+        "a": {
+          "pos": "冠詞",
+          "ipa": "/ə/",
+          "zh": "一個；某個"
+        },
+        "about": {
+          "pos": "介系詞",
+          "ipa": "/əˈbaʊt/",
+          "zh": "關於；大約；對於"
+        },
+        "actually": {
+          "pos": "副詞",
+          "ipa": "/ˈæk.tʃu.ə.li/",
+          "zh": "實際上；真正地；事實上"
+        },
+        "after": {
+          "pos": "介/連",
+          "ipa": "/ˈɑːf.tər/",
+          "zh": "在……之後"
+        },
+        "again": {
+          "pos": "副詞",
+          "ipa": "/əˈɡen/",
+          "zh": "再次；又"
+        },
+        "ah": {
+          "pos": "感嘆詞",
+          "ipa": "/ɑː/",
+          "zh": "啊（表示驚喜、讚嘆或領悟）"
+        },
+        "aha": {
+          "pos": "感嘆詞",
+          "ipa": "/ɑːˈhɑː/",
+          "zh": "啊哈（表示恍然大悟或發現）"
+        },
+        "all": {
+          "pos": "限定/代",
+          "ipa": "/ɔːl/",
+          "zh": "全部；所有的"
+        },
+        "also": {
+          "pos": "副詞",
+          "ipa": "/ˈɔːl.səʊ/",
+          "zh": "也；此外；同樣"
+        },
+        "always": {
+          "pos": "副詞",
+          "ipa": "/ˈɔːl.weɪz/",
+          "zh": "總是；一直"
+        },
+        "am": {
+          "pos": "動詞",
+          "ipa": "/æm/",
+          "zh": "是（be 動詞第一人稱單數現在式）"
+        },
+        "an": {
+          "pos": "冠詞",
+          "ipa": "/æn/",
+          "zh": "一個（用於母音開頭詞前）"
+        },
+        "and": {
+          "pos": "連接詞",
+          "ipa": "/ænd/",
+          "zh": "和；而且；與"
+        },
+        "another": {
+          "pos": "限定/代",
+          "ipa": "/əˈnʌð.ər/",
+          "zh": "另一個；又一個"
+        },
+        "any": {
+          "pos": "限定/代",
+          "ipa": "/ˈen.i/",
+          "zh": "任何；一些"
+        },
+        "anything": {
+          "pos": "代名詞",
+          "ipa": "/ˈen.i.θɪŋ/",
+          "zh": "任何事物；什麼都"
+        },
+        "are": {
+          "pos": "動詞",
+          "ipa": "/ɑːr/",
+          "zh": "是（be 動詞複數／第二人稱現在式）"
+        },
+        "around": {
+          "pos": "介/副",
+          "ipa": "/əˈraʊnd/",
+          "zh": "在周圍；大約"
+        },
+        "as": {
+          "pos": "介/連",
+          "ipa": "/æz/",
+          "zh": "作為；如同；當……時；因為"
+        },
+        "ask": {
+          "pos": "動詞",
+          "ipa": "/ɑːsk/",
+          "zh": "詢問；請求"
+        },
+        "at": {
+          "pos": "介系詞",
+          "ipa": "/æt/",
+          "zh": "在（某處／某時刻）"
+        },
+        "baby": {
+          "pos": "名詞",
+          "ipa": "/ˈbeɪ.bi/",
+          "zh": "嬰兒；寶寶"
+        },
+        "back": {
+          "pos": "副/名",
+          "ipa": "/bæk/",
+          "zh": "回來；向後；背部"
+        },
+        "bad": {
+          "pos": "形容詞",
+          "ipa": "/bæd/",
+          "zh": "壞的；糟糕的"
+        },
+        "be": {
+          "pos": "動詞",
+          "ipa": "/biː/",
+          "zh": "是；成為；存在"
+        },
+        "beautiful": {
+          "pos": "形容詞",
+          "ipa": "/ˈbjuː.tɪ.fəl/",
+          "zh": "美麗的；極好的（如好天氣）"
+        },
+        "because": {
+          "pos": "連接詞",
+          "ipa": "/bɪˈkɒz/",
+          "zh": "因為"
+        },
+        "become": {
+          "pos": "動詞",
+          "ipa": "/bɪˈkʌm/",
+          "zh": "變成；成為"
+        },
+        "been": {
+          "pos": "動詞",
+          "ipa": "/biːn/",
+          "zh": "是；去過（be 的過去分詞）"
+        },
+        "before": {
+          "pos": "介/連",
+          "ipa": "/bɪˈfɔːr/",
+          "zh": "在……之前"
+        },
+        "begin": {
+          "pos": "動詞",
+          "ipa": "/bɪˈɡɪn/",
+          "zh": "開始"
+        },
+        "best": {
+          "pos": "形容詞",
+          "ipa": "/best/",
+          "zh": "最好的"
+        },
+        "better": {
+          "pos": "形容詞",
+          "ipa": "/ˈbet.ər/",
+          "zh": "更好的"
+        },
+        "between": {
+          "pos": "介系詞",
+          "ipa": "/bɪˈtwiːn/",
+          "zh": "在……之間"
+        },
+        "big": {
+          "pos": "形容詞",
+          "ipa": "/bɪɡ/",
+          "zh": "大的；重要的"
+        },
+        "book": {
+          "pos": "名/動",
+          "ipa": "/bʊk/",
+          "zh": "書本；預訂"
+        },
+        "both": {
+          "pos": "限定/代",
+          "ipa": "/bəʊθ/",
+          "zh": "兩者都"
+        },
+        "bring": {
+          "pos": "動詞",
+          "ipa": "/brɪŋ/",
+          "zh": "帶來"
+        },
+        "build": {
+          "pos": "動詞",
+          "ipa": "/bɪld/",
+          "zh": "建造；建立"
+        },
+        "busy": {
+          "pos": "形容詞",
+          "ipa": "/ˈbɪz.i/",
+          "zh": "忙碌的"
+        },
+        "but": {
+          "pos": "連接詞",
+          "ipa": "/bʌt/",
+          "zh": "但是；不過"
+        },
+        "buy": {
+          "pos": "動詞",
+          "ipa": "/baɪ/",
+          "zh": "購買"
+        },
+        "by": {
+          "pos": "介系詞",
+          "ipa": "/baɪ/",
+          "zh": "被；由；透過；在……旁"
+        },
+        "bye": {
+          "pos": "感嘆詞",
+          "ipa": "/baɪ/",
+          "zh": "再見；掰掰"
+        },
+        "call": {
+          "pos": "動/名",
+          "ipa": "/kɔːl/",
+          "zh": "稱呼；打電話；呼叫"
+        },
+        "can": {
+          "pos": "助動詞",
+          "ipa": "/kæn/",
+          "zh": "能夠；可以"
+        },
+        "change": {
+          "pos": "動/名",
+          "ipa": "/tʃeɪndʒ/",
+          "zh": "改變；變化；零錢"
+        },
+        "cinema": {
+          "pos": "名詞",
+          "ipa": "/ˈsɪn.ə.mə/",
+          "zh": "電影院（英式英語常用；美式常說 movie theater）"
+        },
+        "city": {
+          "pos": "名詞",
+          "ipa": "/ˈsɪt.i/",
+          "zh": "城市"
+        },
+        "coffee": {
+          "pos": "名詞",
+          "ipa": "/ˈkɒf.i/",
+          "zh": "咖啡"
+        },
+        "come": {
+          "pos": "動詞",
+          "ipa": "/kʌm/",
+          "zh": "來；來到"
+        },
+        "continuous": {
+          "pos": "形容詞",
+          "ipa": "/kənˈtɪn.ju.əs/",
+          "zh": "連續的；持續的；（文法）進行式的"
+        },
+        "could": {
+          "pos": "助動詞",
+          "ipa": "/kʊd/",
+          "zh": "可以；能夠（can 的過去式或委婉用法）"
+        },
+        "country": {
+          "pos": "名詞",
+          "ipa": "/ˈkʌn.tri/",
+          "zh": "國家；鄉村"
+        },
+        "culture": {
+          "pos": "名詞",
+          "ipa": "/ˈkʌl.tʃər/",
+          "zh": "文化"
+        },
+        "curious": {
+          "pos": "形容詞",
+          "ipa": "/ˈkjʊə.ri.əs/",
+          "zh": "好奇的"
+        },
+        "daily": {
+          "pos": "形/副",
+          "ipa": "/ˈdeɪ.li/",
+          "zh": "每日的；日常的"
+        },
+        "day": {
+          "pos": "名詞",
+          "ipa": "/deɪ/",
+          "zh": "一天；白天；日子"
+        },
+        "describe": {
+          "pos": "動詞",
+          "ipa": "/dɪˈskraɪb/",
+          "zh": "形容；描述"
+        },
+        "describes": {
+          "pos": "動詞",
+          "ipa": "/dɪˈskraɪbz/",
+          "zh": "形容；描述（describe 的第三人稱單數）"
+        },
+        "desire": {
+          "pos": "名/動",
+          "ipa": "/dɪˈzaɪər/",
+          "zh": "渴望；慾望；強烈希望"
+        },
+        "different": {
+          "pos": "形容詞",
+          "ipa": "/ˈdɪf.ər.ənt/",
+          "zh": "不同的"
+        },
+        "discover": {
+          "pos": "動詞",
+          "ipa": "/dɪˈskʌv.ər/",
+          "zh": "發現；發掘"
+        },
+        "do": {
+          "pos": "動/助",
+          "ipa": "/duː/",
+          "zh": "做；執行"
+        },
+        "done": {
+          "pos": "動詞",
+          "ipa": "/dʌn/",
+          "zh": "完成；做了（do 的過去分詞）"
+        },
+        "down": {
+          "pos": "副/介",
+          "ipa": "/daʊn/",
+          "zh": "向下；沿著"
+        },
+        "dream": {
+          "pos": "名/動",
+          "ipa": "/driːm/",
+          "zh": "夢想；作夢"
+        },
+        "each": {
+          "pos": "限定/代",
+          "ipa": "/iːtʃ/",
+          "zh": "每一個"
+        },
+        "easy": {
+          "pos": "形容詞",
+          "ipa": "/ˈiː.zi/",
+          "zh": "容易的；輕鬆的"
+        },
+        "else": {
+          "pos": "副詞",
+          "ipa": "/els/",
+          "zh": "其他的；另外的"
+        },
+        "emphasise": {
+          "pos": "動詞",
+          "ipa": "/ˈem.fə.saɪz/",
+          "zh": "強調；著重（英式拼法，美式為 emphasize）"
+        },
+        "emphasises": {
+          "pos": "動詞",
+          "ipa": "/ˈem.fə.saɪ.zɪz/",
+          "zh": "強調；著重（emphasise 的第三人稱單數）"
+        },
+        "emphasize": {
+          "pos": "動詞",
+          "ipa": "/ˈem.fə.saɪz/",
+          "zh": "強調；著重"
+        },
+        "emphasizes": {
+          "pos": "動詞",
+          "ipa": "/ˈem.fə.saɪ.zɪz/",
+          "zh": "強調；著重"
+        },
+        "english": {
+          "pos": "名詞/形",
+          "ipa": "/ˈɪŋ.ɡlɪʃ/",
+          "zh": "英語；英文；英國的"
+        },
+        "enjoy": {
+          "pos": "動詞",
+          "ipa": "/ɪnˈdʒɔɪ/",
+          "zh": "享受；喜愛"
+        },
+        "enough": {
+          "pos": "限定/副",
+          "ipa": "/ɪˈnʌf/",
+          "zh": "足夠的；充分地"
+        },
+        "even": {
+          "pos": "副詞",
+          "ipa": "/ˈiː.vən/",
+          "zh": "甚至；連……都"
+        },
+        "evening": {
+          "pos": "名詞",
+          "ipa": "/ˈiːv.nɪŋ/",
+          "zh": "傍晚；晚上"
+        },
+        "every": {
+          "pos": "限定詞",
+          "ipa": "/ˈev.ri/",
+          "zh": "每一個；所有的"
+        },
+        "everyday": {
+          "pos": "形容詞",
+          "ipa": "/ˈev.ri.deɪ/",
+          "zh": "日常的；每天的"
+        },
+        "exactly": {
+          "pos": "副詞",
+          "ipa": "/ɪɡˈzækt.li/",
+          "zh": "完全正確；正是如此；精確地"
+        },
+        "example": {
+          "pos": "名詞",
+          "ipa": "/ɪɡˈzɑːm.pəl/",
+          "zh": "例子；例句；榜樣"
+        },
+        "examples": {
+          "pos": "名詞",
+          "ipa": "/ɪɡˈzɑːm.pəlz/",
+          "zh": "例子；例句（複數）"
+        },
+        "excited": {
+          "pos": "形容詞",
+          "ipa": "/ɪkˈsaɪ.tɪd/",
+          "zh": "興奮的；激動的"
+        },
+        "exciting": {
+          "pos": "形容詞",
+          "ipa": "/ɪkˈsaɪ.tɪŋ/",
+          "zh": "令人興奮的"
+        },
+        "experience": {
+          "pos": "名/動",
+          "ipa": "/ɪkˈspɪə.ri.əns/",
+          "zh": "經驗；體驗"
+        },
+        "explain": {
+          "pos": "動詞",
+          "ipa": "/ɪkˈspleɪn/",
+          "zh": "解釋；說明"
+        },
+        "explore": {
+          "pos": "動詞",
+          "ipa": "/ɪkˈsplɔːr/",
+          "zh": "探索；探險"
+        },
+        "expression": {
+          "pos": "名詞",
+          "ipa": "/ɪkˈspreʃ.ən/",
+          "zh": "表達方式；慣用語；表情"
+        },
+        "expressions": {
+          "pos": "名詞",
+          "ipa": "/ɪkˈspreʃ.ənz/",
+          "zh": "表達方式；慣用語（複數）"
+        },
+        "family": {
+          "pos": "名詞",
+          "ipa": "/ˈfæm.əl.i/",
+          "zh": "家庭；家人"
+        },
+        "feel": {
+          "pos": "動詞",
+          "ipa": "/fiːl/",
+          "zh": "感覺；覺得"
+        },
+        "feeling": {
+          "pos": "名詞",
+          "ipa": "/ˈfiː.lɪŋ/",
+          "zh": "感覺；感受；情感"
+        },
+        "feifei": {
+          "pos": "人名",
+          "ipa": "/ˈfeɪ.feɪ/",
+          "zh": "Feifei（BBC 節目主持人名字）"
+        },
+        "figurative": {
+          "pos": "形容詞",
+          "ipa": "/ˈfɪɡ.ə.rə.tɪv/",
+          "zh": "比喻性的；象徵的（非字面意義的）"
+        },
+        "film": {
+          "pos": "名詞",
+          "ipa": "/fɪlm/",
+          "zh": "電影；影片"
+        },
+        "finally": {
+          "pos": "副詞",
+          "ipa": "/ˈfaɪ.nəl.i/",
+          "zh": "終於；最後"
+        },
+        "find": {
+          "pos": "動詞",
+          "ipa": "/faɪnd/",
+          "zh": "找到；發現"
+        },
+        "first": {
+          "pos": "序數/副",
+          "ipa": "/fɜːst/",
+          "zh": "第一；首先"
+        },
+        "fluent": {
+          "pos": "形容詞",
+          "ipa": "/ˈfluː.ənt/",
+          "zh": "流利的；流暢的"
+        },
+        "focus": {
+          "pos": "動/名",
+          "ipa": "/ˈfəʊ.kəs/",
+          "zh": "專注；焦點"
+        },
+        "for": {
+          "pos": "介系詞",
+          "ipa": "/fɔːr/",
+          "zh": "為了；持續（一段時間）；對於"
+        },
+        "fresh": {
+          "pos": "形容詞",
+          "ipa": "/freʃ/",
+          "zh": "新鮮的；清新的"
+        },
+        "friend": {
+          "pos": "名詞",
+          "ipa": "/frend/",
+          "zh": "朋友"
+        },
+        "friend's": {
+          "pos": "名詞+縮寫",
+          "ipa": "/frendz/",
+          "zh": "朋友已經（friend has）／朋友是（friend is）／朋友的"
+        },
+        "friends": {
+          "pos": "名詞",
+          "ipa": "/frendz/",
+          "zh": "朋友們（複數）"
+        },
+        "from": {
+          "pos": "介系詞",
+          "ipa": "/frɒm/",
+          "zh": "從；來自"
+        },
+        "fulfill": {
+          "pos": "動詞",
+          "ipa": "/fʊlˈfɪl/",
+          "zh": "實現；滿足；履行"
+        },
+        "fulfil": {
+          "pos": "動詞",
+          "ipa": "/fʊlˈfɪl/",
+          "zh": "實現；滿足；履行（英式拼法）"
+        },
+        "fulfilled": {
+          "pos": "動詞/形",
+          "ipa": "/fʊlˈfɪld/",
+          "zh": "實現了；滿足了（願望、渴望）"
+        },
+        "fun": {
+          "pos": "名/形",
+          "ipa": "/fʌn/",
+          "zh": "樂趣；好玩的事；有趣的"
+        },
+        "future": {
+          "pos": "名詞",
+          "ipa": "/ˈfjuː.tʃər/",
+          "zh": "未來；將來"
+        },
+        "general": {
+          "pos": "形容詞",
+          "ipa": "/ˈdʒen.ər.əl/",
+          "zh": "一般的；普遍的；大體上的"
+        },
+        "generally": {
+          "pos": "副詞",
+          "ipa": "/ˈdʒen.ər.əl.i/",
+          "zh": "一般來說；通常；普遍地"
+        },
+        "get": {
+          "pos": "動詞",
+          "ipa": "/ɡet/",
+          "zh": "得到；到達；變得"
+        },
+        "give": {
+          "pos": "動詞",
+          "ipa": "/ɡɪv/",
+          "zh": "給予；提供"
+        },
+        "go": {
+          "pos": "動詞",
+          "ipa": "/ɡəʊ/",
+          "zh": "去；前往"
+        },
+        "going": {
+          "pos": "動詞",
+          "ipa": "/ˈɡəʊ.ɪŋ/",
+          "zh": "正在去；將要（go 的現在分詞）"
+        },
+        "good": {
+          "pos": "形容詞",
+          "ipa": "/ɡʊd/",
+          "zh": "好的；愉快的"
+        },
+        "goodbye": {
+          "pos": "感嘆詞",
+          "ipa": "/ɡʊdˈbaɪ/",
+          "zh": "再見；告別"
+        },
+        "great": {
+          "pos": "形容詞",
+          "ipa": "/ɡreɪt/",
+          "zh": "極好的；偉大的"
+        },
+        "habit": {
+          "pos": "名詞",
+          "ipa": "/ˈhæb.ɪt/",
+          "zh": "習慣"
+        },
+        "had": {
+          "pos": "動詞",
+          "ipa": "/hæd/",
+          "zh": "有；經歷了（have 的過去式／過去分詞）"
+        },
+        "happen": {
+          "pos": "動詞",
+          "ipa": "/ˈhæp.ən/",
+          "zh": "發生"
+        },
+        "happening": {
+          "pos": "動詞",
+          "ipa": "/ˈhæp.ən.ɪŋ/",
+          "zh": "正在發生（happen 的現在分詞）"
+        },
+        "happy": {
+          "pos": "形容詞",
+          "ipa": "/ˈhæp.i/",
+          "zh": "快樂的；開心的"
+        },
+        "have": {
+          "pos": "動/助",
+          "ipa": "/hæv/",
+          "zh": "擁有；經歷；（完成式助動詞）已經"
+        },
+        "haven't": {
+          "pos": "縮寫",
+          "ipa": "/ˈhæv.ənt/",
+          "zh": "還沒；沒有（have not 的縮寫）"
+        },
+        "he": {
+          "pos": "代名詞",
+          "ipa": "/hiː/",
+          "zh": "他"
+        },
+        "hear": {
+          "pos": "動詞",
+          "ipa": "/hɪər/",
+          "zh": "聽見；聽聽"
+        },
+        "hello": {
+          "pos": "感嘆詞",
+          "ipa": "/heˈləʊ/",
+          "zh": "哈囉；你好"
+        },
+        "help": {
+          "pos": "動/名",
+          "ipa": "/help/",
+          "zh": "幫助；協助"
+        },
+        "her": {
+          "pos": "代/所有格",
+          "ipa": "/hɜːr/",
+          "zh": "她（受格）；她的"
+        },
+        "here": {
+          "pos": "副詞",
+          "ipa": "/hɪər/",
+          "zh": "在這裡"
+        },
+        "home": {
+          "pos": "名/副",
+          "ipa": "/həʊm/",
+          "zh": "家；回家"
+        },
+        "hope": {
+          "pos": "動/名",
+          "ipa": "/həʊp/",
+          "zh": "希望；期望"
+        },
+        "how": {
+          "pos": "疑問副詞",
+          "ipa": "/haʊ/",
+          "zh": "如何；怎麼樣；多麼"
+        },
+        "i": {
+          "pos": "代名詞",
+          "ipa": "/aɪ/",
+          "zh": "我"
+        },
+        "i'm": {
+          "pos": "縮寫",
+          "ipa": "/aɪm/",
+          "zh": "我是；我正在（I am 的縮寫）"
+        },
+        "i've": {
+          "pos": "縮寫",
+          "ipa": "/aɪv/",
+          "zh": "我已經（I have 的縮寫）"
+        },
+        "idea": {
+          "pos": "名詞",
+          "ipa": "/aɪˈdɪə/",
+          "zh": "想法；點子；概念"
+        },
+        "idiom": {
+          "pos": "名詞",
+          "ipa": "/ˈɪd.i.əm/",
+          "zh": "習語；慣用語；成語"
+        },
+        "if": {
+          "pos": "連接詞",
+          "ipa": "/ɪf/",
+          "zh": "如果；假如；是否"
+        },
+        "important": {
+          "pos": "形容詞",
+          "ipa": "/ɪmˈpɔː.tənt/",
+          "zh": "重要的"
+        },
+        "in": {
+          "pos": "介系詞",
+          "ipa": "/ɪn/",
+          "zh": "在……裡面；在（某時間）"
+        },
+        "interesting": {
+          "pos": "形容詞",
+          "ipa": "/ˈɪn.trə.stɪŋ/",
+          "zh": "有趣的；引人入勝的"
+        },
+        "into": {
+          "pos": "介系詞",
+          "ipa": "/ˈɪn.tuː/",
+          "zh": "進入；變成"
+        },
+        "is": {
+          "pos": "動詞",
+          "ipa": "/ɪz/",
+          "zh": "是（be 動詞第三人稱單數現在式）"
+        },
+        "isn't": {
+          "pos": "縮寫",
+          "ipa": "/ˈɪz.ənt/",
+          "zh": "不是；難道不……嗎（is not 的縮寫）"
+        },
+        "it": {
+          "pos": "代名詞",
+          "ipa": "/ɪt/",
+          "zh": "它；這件事"
+        },
+        "it's": {
+          "pos": "縮寫",
+          "ipa": "/ɪts/",
+          "zh": "它是；這是（it is / it has 的縮寫）"
+        },
+        "itch": {
+          "pos": "名/動",
+          "ipa": "/ɪtʃ/",
+          "zh": "發癢；癢感；（比喻）強烈的渴望／衝動"
+        },
+        "itching": {
+          "pos": "動詞/名",
+          "ipa": "/ˈɪtʃ.ɪŋ/",
+          "zh": "發癢；（比喻）心癢難耐、迫不及待想做某事"
+        },
+        "job": {
+          "pos": "名詞",
+          "ipa": "/dʒɒb/",
+          "zh": "工作；職業"
+        },
+        "join": {
+          "pos": "動詞",
+          "ipa": "/dʒɔɪn/",
+          "zh": "加入；參加；與……一起"
+        },
+        "journey": {
+          "pos": "名詞",
+          "ipa": "/ˈdʒɜː.ni/",
+          "zh": "旅程；旅行"
+        },
+        "just": {
+          "pos": "副詞",
+          "ipa": "/dʒʌst/",
+          "zh": "只是；剛剛；簡直；正好"
+        },
+        "keep": {
+          "pos": "動詞",
+          "ipa": "/kiːp/",
+          "zh": "保持；繼續"
+        },
+        "know": {
+          "pos": "動詞",
+          "ipa": "/nəʊ/",
+          "zh": "知道；了解；認識"
+        },
+        "language": {
+          "pos": "名詞",
+          "ipa": "/ˈlæŋ.ɡwɪdʒ/",
+          "zh": "語言"
+        },
+        "last": {
+          "pos": "形/動",
+          "ipa": "/lɑːst/",
+          "zh": "最後的；上一個；持續"
+        },
+        "learn": {
+          "pos": "動詞",
+          "ipa": "/lɜːn/",
+          "zh": "學習；學會"
+        },
+        "learning": {
+          "pos": "名詞/動",
+          "ipa": "/ˈlɜː.nɪŋ/",
+          "zh": "學習；學問"
+        },
+        "leave": {
+          "pos": "動詞",
+          "ipa": "/liːv/",
+          "zh": "離開；留下"
+        },
+        "let's": {
+          "pos": "縮寫",
+          "ipa": "/lets/",
+          "zh": "讓我們……吧（let us 的縮寫）"
+        },
+        "life": {
+          "pos": "名詞",
+          "ipa": "/laɪf/",
+          "zh": "生活；生命"
+        },
+        "like": {
+          "pos": "介/動",
+          "ipa": "/laɪk/",
+          "zh": "像……一樣；喜歡"
+        },
+        "listen": {
+          "pos": "動詞",
+          "ipa": "/ˈlɪs.ən/",
+          "zh": "聆聽；傾聽"
+        },
+        "listener": {
+          "pos": "名詞",
+          "ipa": "/ˈlɪs.ən.ər/",
+          "zh": "聽眾；聆聽者"
+        },
+        "listeners": {
+          "pos": "名詞",
+          "ipa": "/ˈlɪs.ən.ərz/",
+          "zh": "聽眾們（複數）"
+        },
+        "little": {
+          "pos": "形/副",
+          "ipa": "/ˈlɪt.əl/",
+          "zh": "小的；一點點"
+        },
+        "live": {
+          "pos": "動詞",
+          "ipa": "/lɪv/",
+          "zh": "居住；生活"
+        },
+        "local": {
+          "pos": "形容詞",
+          "ipa": "/ˈləʊ.kəl/",
+          "zh": "當地的；本地的"
+        },
+        "long": {
+          "pos": "形/副",
+          "ipa": "/lɒŋ/",
+          "zh": "長的；長久地"
+        },
+        "look": {
+          "pos": "動/名",
+          "ipa": "/lʊk/",
+          "zh": "看；看起來"
+        },
+        "love": {
+          "pos": "動/名",
+          "ipa": "/lʌv/",
+          "zh": "熱愛；喜歡；愛"
+        },
+        "make": {
+          "pos": "動詞",
+          "ipa": "/meɪk/",
+          "zh": "製作；使……；造成"
+        },
+        "many": {
+          "pos": "限定/代",
+          "ipa": "/ˈmen.i/",
+          "zh": "許多的"
+        },
+        "may": {
+          "pos": "助動詞",
+          "ipa": "/meɪ/",
+          "zh": "可能；可以"
+        },
+        "mean": {
+          "pos": "動詞",
+          "ipa": "/miːn/",
+          "zh": "意思是；意味著；打算"
+        },
+        "meaning": {
+          "pos": "名詞",
+          "ipa": "/ˈmiː.nɪŋ/",
+          "zh": "意義；意思"
+        },
+        "means": {
+          "pos": "動詞",
+          "ipa": "/miːnz/",
+          "zh": "意思是；意味著（mean 的第三人稱單數）"
+        },
+        "meet": {
+          "pos": "動詞",
+          "ipa": "/miːt/",
+          "zh": "見面；認識；初次見到"
+        },
+        "memory": {
+          "pos": "名詞",
+          "ipa": "/ˈmem.ər.i/",
+          "zh": "記憶；回憶"
+        },
+        "metaphorical": {
+          "pos": "形容詞",
+          "ipa": "/ˌmet.əˈfɒr.ɪ.kəl/",
+          "zh": "比喻性的；隱喻的"
+        },
+        "metaphorically": {
+          "pos": "副詞",
+          "ipa": "/ˌmet.əˈfɒr.ɪ.kəl.i/",
+          "zh": "比喻地；以隱喻的方式"
+        },
+        "mind": {
+          "pos": "名/動",
+          "ipa": "/maɪnd/",
+          "zh": "頭腦；心智；介意"
+        },
+        "moment": {
+          "pos": "名詞",
+          "ipa": "/ˈməʊ.mənt/",
+          "zh": "片刻；時刻；瞬間"
+        },
+        "more": {
+          "pos": "限定/副",
+          "ipa": "/mɔːr/",
+          "zh": "更多的；更加"
+        },
+        "morning": {
+          "pos": "名詞",
+          "ipa": "/ˈmɔː.nɪŋ/",
+          "zh": "早晨；上午"
+        },
+        "most": {
+          "pos": "限定/副",
+          "ipa": "/məʊst/",
+          "zh": "大多數；最"
+        },
+        "movie": {
+          "pos": "名詞",
+          "ipa": "/ˈmuː.vi/",
+          "zh": "電影"
+        },
+        "much": {
+          "pos": "限定/副",
+          "ipa": "/mʌtʃ/",
+          "zh": "許多；非常"
+        },
+        "music": {
+          "pos": "名詞",
+          "ipa": "/ˈmjuː.zɪk/",
+          "zh": "音樂"
+        },
+        "my": {
+          "pos": "所有格",
+          "ipa": "/maɪ/",
+          "zh": "我的"
+        },
+        "natural": {
+          "pos": "形容詞",
+          "ipa": "/ˈnætʃ.ər.əl/",
+          "zh": "自然的；地道的"
+        },
+        "need": {
+          "pos": "動/名",
+          "ipa": "/niːd/",
+          "zh": "需要；需求"
+        },
+        "neil": {
+          "pos": "人名",
+          "ipa": "/niːl/",
+          "zh": "Neil（BBC 節目主持人名字）"
+        },
+        "never": {
+          "pos": "副詞",
+          "ipa": "/ˈnev.ər/",
+          "zh": "從不；決不"
+        },
+        "new": {
+          "pos": "形容詞",
+          "ipa": "/njuː/",
+          "zh": "新的；剛出生的"
+        },
+        "news": {
+          "pos": "名詞",
+          "ipa": "/njuːz/",
+          "zh": "新聞；消息"
+        },
+        "next": {
+          "pos": "形/副",
+          "ipa": "/nekst/",
+          "zh": "下一個的；接下來"
+        },
+        "nice": {
+          "pos": "形容詞",
+          "ipa": "/naɪs/",
+          "zh": "美好的；親切的"
+        },
+        "night": {
+          "pos": "名詞",
+          "ipa": "/naɪt/",
+          "zh": "夜晚；晚上"
+        },
+        "no": {
+          "pos": "副/限定",
+          "ipa": "/nəʊ/",
+          "zh": "不；沒有"
+        },
+        "not": {
+          "pos": "副詞",
+          "ipa": "/nɒt/",
+          "zh": "不；沒有"
+        },
+        "note": {
+          "pos": "名/動",
+          "ipa": "/nəʊt/",
+          "zh": "注意；筆記；備註"
+        },
+        "now": {
+          "pos": "副詞",
+          "ipa": "/naʊ/",
+          "zh": "現在；目前"
+        },
+        "of": {
+          "pos": "介系詞",
+          "ipa": "/ɒv/",
+          "zh": "……的；關於"
+        },
+        "office": {
+          "pos": "名詞",
+          "ipa": "/ˈɒf.ɪs/",
+          "zh": "辦公室"
+        },
+        "often": {
+          "pos": "副詞",
+          "ipa": "/ˈɒf.ən/",
+          "zh": "經常；時常"
+        },
+        "oh": {
+          "pos": "感嘆詞",
+          "ipa": "/əʊ/",
+          "zh": "喔；哦（表示驚訝、理解等）"
+        },
+        "ok": {
+          "pos": "感嘆/形",
+          "ipa": "/ˌəʊˈkeɪ/",
+          "zh": "好的；行；沒問題"
+        },
+        "on": {
+          "pos": "介系詞",
+          "ipa": "/ɒn/",
+          "zh": "在……上面；關於"
+        },
+        "one": {
+          "pos": "數/代",
+          "ipa": "/wʌn/",
+          "zh": "一；一個"
+        },
+        "only": {
+          "pos": "副/形",
+          "ipa": "/ˈəʊn.li/",
+          "zh": "只有；僅僅"
+        },
+        "open": {
+          "pos": "動/形",
+          "ipa": "/ˈəʊ.pən/",
+          "zh": "打開；開放的"
+        },
+        "or": {
+          "pos": "連接詞",
+          "ipa": "/ɔːr/",
+          "zh": "或者；還是"
+        },
+        "other": {
+          "pos": "形/代",
+          "ipa": "/ˈʌð.ər/",
+          "zh": "其他的；另一個"
+        },
+        "our": {
+          "pos": "所有格",
+          "ipa": "/aʊər/",
+          "zh": "我們的"
+        },
+        "out": {
+          "pos": "副/介",
+          "ipa": "/aʊt/",
+          "zh": "向外；出去；在外面"
+        },
+        "outside": {
+          "pos": "副/介/名",
+          "ipa": "/ˌaʊtˈsaɪd/",
+          "zh": "在外面；到戶外；外部"
+        },
+        "over": {
+          "pos": "介/副",
+          "ipa": "/ˈəʊ.vər/",
+          "zh": "在……上方；結束；超過"
+        },
+        "park": {
+          "pos": "名/動",
+          "ipa": "/pɑːk/",
+          "zh": "公園；停車"
+        },
+        "part": {
+          "pos": "名詞",
+          "ipa": "/pɑːt/",
+          "zh": "部分；角色"
+        },
+        "people": {
+          "pos": "名詞",
+          "ipa": "/ˈpiː.pəl/",
+          "zh": "人們；民眾"
+        },
+        "perfect": {
+          "pos": "形容詞",
+          "ipa": "/ˈpɜː.fekt/",
+          "zh": "完美的"
+        },
+        "phrase": {
+          "pos": "名詞",
+          "ipa": "/freɪz/",
+          "zh": "片語；短語；措辭"
+        },
+        "phrases": {
+          "pos": "名詞",
+          "ipa": "/ˈfreɪ.zɪz/",
+          "zh": "片語；短語（複數）"
+        },
+        "physical": {
+          "pos": "形容詞",
+          "ipa": "/ˈfɪz.ɪ.kəl/",
+          "zh": "身體的；生理上的；物質的"
+        },
+        "place": {
+          "pos": "名詞",
+          "ipa": "/pleɪs/",
+          "zh": "地方；地點"
+        },
+        "plan": {
+          "pos": "名/動",
+          "ipa": "/plæn/",
+          "zh": "計畫；打算"
+        },
+        "play": {
+          "pos": "動/名",
+          "ipa": "/pleɪ/",
+          "zh": "玩耍；播放；戲劇"
+        },
+        "practice": {
+          "pos": "名/動",
+          "ipa": "/ˈpræk.tɪs/",
+          "zh": "練習；實踐"
+        },
+        "present": {
+          "pos": "形/名",
+          "ipa": "/ˈprez.ənt/",
+          "zh": "現在的；（文法）現在式；禮物"
+        },
+        "project": {
+          "pos": "名詞",
+          "ipa": "/ˈprɒdʒ.ekt/",
+          "zh": "專案；計畫"
+        },
+        "question": {
+          "pos": "名詞",
+          "ipa": "/ˈkwes.tʃən/",
+          "zh": "問題；疑問"
+        },
+        "quick": {
+          "pos": "形容詞",
+          "ipa": "/kwɪk/",
+          "zh": "快速的；迅速的"
+        },
+        "quiet": {
+          "pos": "形容詞",
+          "ipa": "/ˈkwaɪ.ət/",
+          "zh": "安靜的"
+        },
+        "rather": {
+          "pos": "副詞",
+          "ipa": "/ˈrɑː.ðər/",
+          "zh": "相當；寧願；與其（常與 than 連用）"
+        },
+        "read": {
+          "pos": "動詞",
+          "ipa": "/riːd/",
+          "zh": "閱讀；朗讀"
+        },
+        "reading": {
+          "pos": "名詞/動",
+          "ipa": "/ˈriː.dɪŋ/",
+          "zh": "閱讀；讀物"
+        },
+        "ready": {
+          "pos": "形容詞",
+          "ipa": "/ˈred.i/",
+          "zh": "準備好的"
+        },
+        "real": {
+          "pos": "形容詞",
+          "ipa": "/rɪəl/",
+          "zh": "真實的；真正的"
+        },
+        "really": {
+          "pos": "副詞",
+          "ipa": "/ˈrɪə.li/",
+          "zh": "非常；真的；確實"
+        },
+        "relax": {
+          "pos": "動詞",
+          "ipa": "/rɪˈlæks/",
+          "zh": "放鬆；休息"
+        },
+        "remember": {
+          "pos": "動詞",
+          "ipa": "/rɪˈmem.bər/",
+          "zh": "記得；記住"
+        },
+        "right": {
+          "pos": "副/形/名",
+          "ipa": "/raɪt/",
+          "zh": "正好；立刻；正確的；右邊"
+        },
+        "routine": {
+          "pos": "名詞",
+          "ipa": "/ruːˈtiːn/",
+          "zh": "日常慣例；例行公事"
+        },
+        "same": {
+          "pos": "形容詞",
+          "ipa": "/seɪm/",
+          "zh": "相同的；一樣的"
+        },
+        "say": {
+          "pos": "動詞",
+          "ipa": "/seɪ/",
+          "zh": "說；表達"
+        },
+        "scratch": {
+          "pos": "動/名",
+          "ipa": "/skrætʃ/",
+          "zh": "抓癢；刮擦；（比喻）滿足渴望"
+        },
+        "scratched": {
+          "pos": "動詞",
+          "ipa": "/skrætʃt/",
+          "zh": "抓了癢；滿足了渴望（scratch 的過去式／過去分詞）"
+        },
+        "season": {
+          "pos": "名詞",
+          "ipa": "/ˈsiː.zən/",
+          "zh": "季節"
+        },
+        "see": {
+          "pos": "動詞",
+          "ipa": "/siː/",
+          "zh": "看見；探望；明白"
+        },
+        "sentence": {
+          "pos": "名詞",
+          "ipa": "/ˈsen.təns/",
+          "zh": "句子"
+        },
+        "share": {
+          "pos": "動詞",
+          "ipa": "/ʃeər/",
+          "zh": "分享；共用"
+        },
+        "she": {
+          "pos": "代名詞",
+          "ipa": "/ʃiː/",
+          "zh": "她"
+        },
+        "should": {
+          "pos": "助動詞",
+          "ipa": "/ʃʊd/",
+          "zh": "應該；應當"
+        },
+        "show": {
+          "pos": "動/名",
+          "ipa": "/ʃəʊ/",
+          "zh": "展示；顯示；節目"
+        },
+        "simple": {
+          "pos": "形容詞",
+          "ipa": "/ˈsɪm.pəl/",
+          "zh": "簡單的；（文法）簡單式的"
+        },
+        "simply": {
+          "pos": "副詞",
+          "ipa": "/ˈsɪm.pli/",
+          "zh": "單純地；只是；簡單地"
+        },
+        "since": {
+          "pos": "介/連",
+          "ipa": "/sɪns/",
+          "zh": "自從；因為"
+        },
+        "small": {
+          "pos": "形容詞",
+          "ipa": "/smɔːl/",
+          "zh": "小的"
+        },
+        "so": {
+          "pos": "副/連",
+          "ipa": "/səʊ/",
+          "zh": "如此；非常；所以；這樣"
+        },
+        "some": {
+          "pos": "限定/代",
+          "ipa": "/sʌm/",
+          "zh": "一些；某些"
+        },
+        "something": {
+          "pos": "代名詞",
+          "ipa": "/ˈsʌm.θɪŋ/",
+          "zh": "某事物；某件事"
+        },
+        "sometimes": {
+          "pos": "副詞",
+          "ipa": "/ˈsʌm.taɪmz/",
+          "zh": "有時候"
+        },
+        "soon": {
+          "pos": "副詞",
+          "ipa": "/suːn/",
+          "zh": "很快；不久"
+        },
+        "sound": {
+          "pos": "名/動",
+          "ipa": "/saʊnd/",
+          "zh": "聲音；聽起來"
+        },
+        "speak": {
+          "pos": "動詞",
+          "ipa": "/spiːk/",
+          "zh": "說話；講（某語言）"
+        },
+        "speaker": {
+          "pos": "名詞",
+          "ipa": "/ˈspiː.kər/",
+          "zh": "說話者；演講者；使用者"
+        },
+        "speakers": {
+          "pos": "名詞",
+          "ipa": "/ˈspiː.kərz/",
+          "zh": "說話者；使用者（如英語使用者，複數）"
+        },
+        "special": {
+          "pos": "形容詞",
+          "ipa": "/ˈspeʃ.əl/",
+          "zh": "特別的；專門的"
+        },
+        "spend": {
+          "pos": "動詞",
+          "ipa": "/spend/",
+          "zh": "花費（時間、金錢）；度過"
+        },
+        "spring": {
+          "pos": "名詞",
+          "ipa": "/sprɪŋ/",
+          "zh": "春天；泉水"
+        },
+        "start": {
+          "pos": "動/名",
+          "ipa": "/stɑːt/",
+          "zh": "開始；出發"
+        },
+        "still": {
+          "pos": "副詞",
+          "ipa": "/stɪl/",
+          "zh": "仍然；還是"
+        },
+        "story": {
+          "pos": "名詞",
+          "ipa": "/ˈstɔː.ri/",
+          "zh": "故事；報導"
+        },
+        "street": {
+          "pos": "名詞",
+          "ipa": "/striːt/",
+          "zh": "街道"
+        },
+        "study": {
+          "pos": "動/名",
+          "ipa": "/ˈstʌd.i/",
+          "zh": "學習；研究"
+        },
+        "such": {
+          "pos": "限定詞",
+          "ipa": "/sʌtʃ/",
+          "zh": "如此的；這樣的"
+        },
+        "summer": {
+          "pos": "名詞",
+          "ipa": "/ˈsʌm.ər/",
+          "zh": "夏天"
+        },
+        "sunshine": {
+          "pos": "名詞",
+          "ipa": "/ˈsʌn.ʃaɪn/",
+          "zh": "陽光"
+        },
+        "take": {
+          "pos": "動詞",
+          "ipa": "/teɪk/",
+          "zh": "拿；採取；花費（時間）"
+        },
+        "talk": {
+          "pos": "動/名",
+          "ipa": "/tɔːk/",
+          "zh": "談話；聊天"
+        },
+        "tense": {
+          "pos": "名詞/形",
+          "ipa": "/tens/",
+          "zh": "（文法）時態；緊張的"
+        },
+        "than": {
+          "pos": "連接詞",
+          "ipa": "/ðæn/",
+          "zh": "比；與其"
+        },
+        "thank": {
+          "pos": "動詞",
+          "ipa": "/θæŋk/",
+          "zh": "感謝；謝謝"
+        },
+        "that": {
+          "pos": "代/連/限定",
+          "ipa": "/ðæt/",
+          "zh": "那個；那件事；（引導子句）"
+        },
+        "the": {
+          "pos": "定冠詞",
+          "ipa": "/ðə/",
+          "zh": "這；那（特指）"
+        },
+        "their": {
+          "pos": "所有格",
+          "ipa": "/ðeər/",
+          "zh": "他們的；她們的；它們的"
+        },
+        "them": {
+          "pos": "代名詞",
+          "ipa": "/ðem/",
+          "zh": "他們；它們（受格）"
+        },
+        "then": {
+          "pos": "副詞",
+          "ipa": "/ðen/",
+          "zh": "然後；那時"
+        },
+        "there": {
+          "pos": "副/代",
+          "ipa": "/ðeər/",
+          "zh": "那裡；（there is/are）有"
+        },
+        "these": {
+          "pos": "限定/代",
+          "ipa": "/ðiːz/",
+          "zh": "這些"
+        },
+        "they": {
+          "pos": "代名詞",
+          "ipa": "/ðeɪ/",
+          "zh": "他們；它們"
+        },
+        "thing": {
+          "pos": "名詞",
+          "ipa": "/θɪŋ/",
+          "zh": "事情；東西"
+        },
+        "things": {
+          "pos": "名詞",
+          "ipa": "/θɪŋz/",
+          "zh": "事情；事物（複數）"
+        },
+        "think": {
+          "pos": "動詞",
+          "ipa": "/θɪŋk/",
+          "zh": "想；認為；思考"
+        },
+        "this": {
+          "pos": "限定/代",
+          "ipa": "/ðɪs/",
+          "zh": "這個；這"
+        },
+        "through": {
+          "pos": "介系詞",
+          "ipa": "/θruː/",
+          "zh": "穿過；透過"
+        },
+        "time": {
+          "pos": "名詞",
+          "ipa": "/taɪm/",
+          "zh": "時間；次數；時代"
+        },
+        "to": {
+          "pos": "介/不定詞",
+          "ipa": "/tuː/",
+          "zh": "往；到；去；（不定詞標記）"
+        },
+        "today": {
+          "pos": "副/名",
+          "ipa": "/təˈdeɪ/",
+          "zh": "今天"
+        },
+        "together": {
+          "pos": "副詞",
+          "ipa": "/təˈɡeð.ər/",
+          "zh": "一起；共同"
+        },
+        "tomorrow": {
+          "pos": "副/名",
+          "ipa": "/təˈmɒr.əʊ/",
+          "zh": "明天"
+        },
+        "too": {
+          "pos": "副詞",
+          "ipa": "/tuː/",
+          "zh": "也；太；過於"
+        },
+        "travel": {
+          "pos": "動/名",
+          "ipa": "/ˈtræv.əl/",
+          "zh": "旅行；旅遊"
+        },
+        "trip": {
+          "pos": "名詞",
+          "ipa": "/trɪp/",
+          "zh": "旅行；短程出遊"
+        },
+        "true": {
+          "pos": "形容詞",
+          "ipa": "/truː/",
+          "zh": "真實的；正確的；成立的"
+        },
+        "try": {
+          "pos": "動詞",
+          "ipa": "/traɪ/",
+          "zh": "嘗試；努力"
+        },
+        "ugh": {
+          "pos": "感嘆詞",
+          "ipa": "/ʌɡ/",
+          "zh": "唉；呃（表示厭煩、無奈或噁心）"
+        },
+        "uncomfortable": {
+          "pos": "形容詞",
+          "ipa": "/ʌnˈkʌmf.tə.bəl/",
+          "zh": "不舒服的；令人難受的；尷尬的"
+        },
+        "understand": {
+          "pos": "動詞",
+          "ipa": "/ˌʌn.dəˈstænd/",
+          "zh": "理解；明白"
+        },
+        "until": {
+          "pos": "介/連",
+          "ipa": "/ənˈtɪl/",
+          "zh": "直到……為止"
+        },
+        "up": {
+          "pos": "副/介",
+          "ipa": "/ʌp/",
+          "zh": "向上；起來；完全地"
+        },
+        "us": {
+          "pos": "代名詞",
+          "ipa": "/ʌs/",
+          "zh": "我們（受格）"
+        },
+        "use": {
+          "pos": "動/名",
+          "ipa": "/juːz/",
+          "zh": "使用；運用；用途"
+        },
+        "used": {
+          "pos": "動詞/形",
+          "ipa": "/juːzd/",
+          "zh": "被使用的；使用過的；過去常常"
+        },
+        "useful": {
+          "pos": "形容詞",
+          "ipa": "/ˈjuːs.fəl/",
+          "zh": "有用的；實用的"
+        },
+        "vacation": {
+          "pos": "名詞",
+          "ipa": "/veɪˈkeɪ.ʃən/",
+          "zh": "假期；度假"
+        },
+        "very": {
+          "pos": "副詞",
+          "ipa": "/ˈver.i/",
+          "zh": "非常；很"
+        },
+        "visit": {
+          "pos": "動/名",
+          "ipa": "/ˈvɪz.ɪt/",
+          "zh": "拜訪；參觀"
+        },
+        "vocabulary": {
+          "pos": "名詞",
+          "ipa": "/vəˈkæb.jə.lər.i/",
+          "zh": "字彙；單字量"
+        },
+        "wait": {
+          "pos": "動詞",
+          "ipa": "/weɪt/",
+          "zh": "等待"
+        },
+        "walk": {
+          "pos": "動/名",
+          "ipa": "/wɔːk/",
+          "zh": "散步；走路"
+        },
+        "want": {
+          "pos": "動詞",
+          "ipa": "/wɒnt/",
+          "zh": "想要；希望"
+        },
+        "warm": {
+          "pos": "形容詞",
+          "ipa": "/wɔːm/",
+          "zh": "溫暖的"
+        },
+        "watch": {
+          "pos": "動詞",
+          "ipa": "/wɒtʃ/",
+          "zh": "觀看；注意"
+        },
+        "way": {
+          "pos": "名詞",
+          "ipa": "/weɪ/",
+          "zh": "方式；道路；方向"
+        },
+        "we": {
+          "pos": "代名詞",
+          "ipa": "/wiː/",
+          "zh": "我們"
+        },
+        "weather": {
+          "pos": "名詞",
+          "ipa": "/ˈweð.ər/",
+          "zh": "天氣"
+        },
+        "week": {
+          "pos": "名詞",
+          "ipa": "/wiːk/",
+          "zh": "星期；週"
+        },
+        "weekend": {
+          "pos": "名詞",
+          "ipa": "/ˌwiːkˈend/",
+          "zh": "週末"
+        },
+        "welcome": {
+          "pos": "感嘆/動/形",
+          "ipa": "/ˈwel.kəm/",
+          "zh": "歡迎；受歡迎的"
+        },
+        "well": {
+          "pos": "副/形/感嘆",
+          "ipa": "/wel/",
+          "zh": "很好地；健康的；（語氣詞）這個嘛、嗯"
+        },
+        "what": {
+          "pos": "疑問詞",
+          "ipa": "/wɒt/",
+          "zh": "什麼"
+        },
+        "when": {
+          "pos": "連/疑問詞",
+          "ipa": "/wen/",
+          "zh": "當……的時候；何時"
+        },
+        "where": {
+          "pos": "連/疑問詞",
+          "ipa": "/weər/",
+          "zh": "在……的地方；哪裡"
+        },
+        "which": {
+          "pos": "關代/疑問",
+          "ipa": "/wɪtʃ/",
+          "zh": "哪一個；……的那個"
+        },
+        "while": {
+          "pos": "名/連",
+          "ipa": "/waɪl/",
+          "zh": "一陣子；一段時間；當……時"
+        },
+        "who": {
+          "pos": "疑問/關代",
+          "ipa": "/huː/",
+          "zh": "誰"
+        },
+        "why": {
+          "pos": "疑問副詞",
+          "ipa": "/waɪ/",
+          "zh": "為什麼"
+        },
+        "will": {
+          "pos": "助動詞",
+          "ipa": "/wɪl/",
+          "zh": "將會；一定會"
+        },
+        "winter": {
+          "pos": "名詞",
+          "ipa": "/ˈwɪn.tər/",
+          "zh": "冬天"
+        },
+        "with": {
+          "pos": "介系詞",
+          "ipa": "/wɪð/",
+          "zh": "與；用；伴隨著"
+        },
+        "without": {
+          "pos": "介系詞",
+          "ipa": "/wɪˈðaʊt/",
+          "zh": "沒有；缺乏"
+        },
+        "wonderful": {
+          "pos": "形容詞",
+          "ipa": "/ˈwʌn.də.fəl/",
+          "zh": "極好的；精彩的"
+        },
+        "word": {
+          "pos": "名詞",
+          "ipa": "/wɜːd/",
+          "zh": "單字；詞語；話語"
+        },
+        "work": {
+          "pos": "動/名",
+          "ipa": "/wɜːk/",
+          "zh": "工作；運作"
+        },
+        "world": {
+          "pos": "名詞",
+          "ipa": "/wɜːld/",
+          "zh": "世界"
+        },
+        "worst": {
+          "pos": "形容詞",
+          "ipa": "/wɜːst/",
+          "zh": "最糟糕的；最壞的（bad 的最高級）"
+        },
+        "would": {
+          "pos": "助動詞",
+          "ipa": "/wʊd/",
+          "zh": "會；願意（will 的過去式或委婉語氣）"
+        },
+        "write": {
+          "pos": "動詞",
+          "ipa": "/raɪt/",
+          "zh": "寫；書寫"
+        },
+        "year": {
+          "pos": "名詞",
+          "ipa": "/jɪər/",
+          "zh": "年；歲"
+        },
+        "yes": {
+          "pos": "副詞",
+          "ipa": "/jes/",
+          "zh": "是的；沒錯"
+        },
+        "yet": {
+          "pos": "副/連",
+          "ipa": "/jet/",
+          "zh": "還；尚未；然而"
+        },
+        "you": {
+          "pos": "代名詞",
+          "ipa": "/juː/",
+          "zh": "你；你們"
+        },
+        "your": {
+          "pos": "所有格",
+          "ipa": "/jɔːr/",
+          "zh": "你的；你們的"
+        }
+      }
+    }
+  ]
+}
