@@ -1,6 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T07:55:00.000Z",
-  "vocab": [],
+  "updatedAt": "2026-12-14T08:16:31.028Z",
+  "vocab": [
+    {
+      "word": "criticise",
+      "ipa": "/ˈkrɪt.ɪ.saɪz/",
+      "zh": "批評；苛責；指責（英式拼法）",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    }
+  ],
   "deleted": {}
 }
