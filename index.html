@@ -855,6 +855,123 @@
     .mono {
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
     }
+
+    /* Cloud Sync Bar & Modal */
+    .sync-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 10px;
+      border-radius: var(--radius-lg);
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-subtle);
+      font-size: 12px;
+    }
+
+    .sync-status-wrap {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      min-width: 0;
+    }
+
+    .sync-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      flex-shrink: 0;
+      background: var(--placeholder);
+    }
+
+    .sync-dot.synced {
+      background: #10b981;
+    }
+
+    .sync-dot.syncing {
+      background: #f59e0b;
+    }
+
+    .sync-dot.error {
+      background: var(--error);
+    }
+
+    .sync-status-text {
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(0, 0, 0, 0.52);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-card {
+      width: min(480px, 100%);
+      max-height: calc(100vh - 32px);
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-xl);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .step-list {
+      margin: 0;
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 12.5px;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    .step-list strong, .step-list code {
+      color: var(--fg);
+    }
+
+    .step-list code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-subtle);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 11.5px;
+    }
+
+    .sync-link {
+      color: var(--primary);
+      text-decoration: underline;
+      font-weight: 500;
+    }
+
+    .sync-msg {
+      border-radius: var(--radius-lg);
+      padding: 9px 11px;
+      font-size: 12px;
+      line-height: 1.5;
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      color: var(--fg);
+    }
+
+    .sync-msg.error {
+      border-color: color-mix(in srgb, var(--error) 45%, var(--border));
+      color: var(--error);
+    }
   </style>
 </head>
 <body>
@@ -1051,6 +1168,18 @@
             </div>
           </div>
 
+          <!-- Cloud Sync Status Bar -->
+          <div class="sync-bar">
+            <div class="sync-status-wrap">
+              <span id="sync-dot" class="sync-dot" aria-hidden="true"></span>
+              <span id="sync-status-text" class="sync-status-text">僅存此裝置</span>
+            </div>
+            <div style="display: flex; gap: 4px; flex-shrink: 0;">
+              <button id="btn-sync-quick" type="button" class="mini-btn hidden" title="立即雙向同步雲端生字本">同步</button>
+              <button id="btn-sync-open" type="button" class="mini-btn" title="設定跨裝置雲端同步">雲端同步</button>
+            </div>
+          </div>
+
           <div id="vocab-list" class="vocab-list">
             <p class="muted" style="font-size: 12px; text-align: center; padding: 14px 0; margin: 0;">
               劃字查詢後點擊「收藏」，即可將單字或片語存到這裡跨集複習。
@@ -1106,6 +1235,48 @@
     </div>
   </div>
 
+  <!-- Cloud Sync Setup Modal -->
+  <div id="sync-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="sync-modal-title">
+    <div class="modal-card">
+      <div class="section-head">
+        <div>
+          <h2 id="sync-modal-title" class="section-title" style="font-size: 16px;">跨裝置生字本雲端同步</h2>
+          <p class="section-sub">同步至你的 GitHub 檔案 <code class="mono">melanie8909/english-audio-reader/data/vocab.json</code></p>
+        </div>
+        <button id="sync-modal-close" type="button" class="mini-icon-btn" aria-label="關閉視窗">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <ol class="step-list">
+        <li>前往 <a class="sync-link" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">GitHub 建立 Fine-grained Token</a>（登入你的 <code>melanie8909</code> 帳號）。</li>
+        <li>在 <strong>Repository access</strong> 選擇 <strong>Only select repositories</strong>，只勾選 <code>english-audio-reader</code>。</li>
+        <li>展開 <strong>Permissions → Repository permissions</strong>，將 <strong>Contents</strong> 改為 <strong>Read and write</strong>，按下產生並複製 Token。</li>
+        <li>將同一組 Token 貼到你的<strong>電腦與手機</strong>瀏覽器，兩邊收藏與移除的單字就會即時雙向同步！</li>
+      </ol>
+
+      <div style="display: flex; flex-direction: column; gap: 6px;">
+        <label for="sync-token-input" style="font-size: 12px; font-weight: 500;">GitHub Personal Access Token</label>
+        <div style="display: flex; gap: 8px;">
+          <input id="sync-token-input" type="password" class="input-field" autocomplete="off" spellcheck="false"
+            placeholder="貼上 github_pat_... 或 ghp_..." />
+          <button id="btn-toggle-token-vis" type="button" class="mini-btn" style="flex-shrink: 0;">顯示</button>
+        </div>
+        <span class="muted" style="font-size: 11.5px;">安全說明：Token 僅儲存在你這台裝置的瀏覽器本機，不會上傳或公開；僅用於讀寫你專屬的 <code>data/vocab.json</code>。</span>
+      </div>
+
+      <div id="sync-modal-msg" class="sync-msg hidden"></div>
+
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-top: 4px;">
+        <button id="btn-sync-connect" type="button" class="btn-primary">儲存並立即同步</button>
+        <button id="btn-sync-now" type="button" class="btn-secondary hidden">立即雙向同步</button>
+        <button id="btn-sync-disconnect" type="button" class="mini-btn danger hidden" style="margin-left: auto;">中斷此裝置同步</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast -->
   <div id="toast" role="status" aria-live="polite"></div>
 
@@ -1115,8 +1286,14 @@
       "This weekend, the weather is finally sunny and warm. She plans to leave work early, get outside, and enjoy the fresh air in the local park. Sometimes, a simple walk in the sunshine is the best way to scratch an itch for adventure.";
 
     const VOCAB_STORAGE_KEY = 'interactive_reader_vocab_v1';
+    const VOCAB_DELETED_KEY = 'interactive_reader_vocab_deleted_v1';
+    const GH_TOKEN_KEY = 'interactive_reader_gh_token_v1';
     const IMPORTED_EPISODES_KEY = 'interactive_reader_imported_episodes_v1';
     const THEME_STORAGE_KEY = 'interactive_reader_theme_v1';
+
+    const GH_OWNER = 'melanie8909';
+    const GH_REPO = 'english-audio-reader';
+    const GH_VOCAB_PATH = 'data/vocab.json';
 
     const state = {
       mode: 'transcript',
@@ -1132,6 +1309,13 @@
       playAllIndex: -1,
       currentPopoverItem: null,
       vocab: [],
+      vocabDeleted: {},
+      ghToken: '',
+      syncStatus: 'local',
+      lastSyncedAt: 0,
+      syncError: '',
+      isSyncing: false,
+      syncTimer: null,
       voices: [],
       searchQuery: ''
     };
@@ -1184,6 +1368,18 @@
       vocabList: document.getElementById('vocab-list'),
       btnCopyVocab: document.getElementById('btn-copy-vocab'),
       btnClearVocab: document.getElementById('btn-clear-vocab'),
+      syncDot: document.getElementById('sync-dot'),
+      syncStatusText: document.getElementById('sync-status-text'),
+      btnSyncQuick: document.getElementById('btn-sync-quick'),
+      btnSyncOpen: document.getElementById('btn-sync-open'),
+      syncModal: document.getElementById('sync-modal'),
+      syncModalClose: document.getElementById('sync-modal-close'),
+      syncTokenInput: document.getElementById('sync-token-input'),
+      btnToggleTokenVis: document.getElementById('btn-toggle-token-vis'),
+      syncModalMsg: document.getElementById('sync-modal-msg'),
+      btnSyncConnect: document.getElementById('btn-sync-connect'),
+      btnSyncNow: document.getElementById('btn-sync-now'),
+      btnSyncDisconnect: document.getElementById('btn-sync-disconnect'),
       popover: document.getElementById('selection-popover'),
       popWord: document.getElementById('pop-word'),
       popPos: document.getElementById('pop-pos'),
@@ -1301,18 +1497,340 @@
       try { localStorage.setItem(IMPORTED_EPISODES_KEY, JSON.stringify(list)); } catch (_) {}
     }
 
+    function encodeBase64Utf8(str) {
+      const bytes = new TextEncoder().encode(str);
+      let binary = '';
+      for (let i = 0; i < bytes.length; i++) binary += String.fromCharCode(bytes[i]);
+      return btoa(binary);
+    }
+
+    function decodeBase64Utf8(b64) {
+      const clean = String(b64 || '').replace(/\s+/g, '');
+      const binary = atob(clean);
+      const bytes = new Uint8Array(binary.length);
+      for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+      return new TextDecoder().decode(bytes);
+    }
+
+    function parseTs(iso) {
+      if (!iso) return 0;
+      const t = new Date(iso).getTime();
+      return Number.isNaN(t) ? 0 : t;
+    }
+
     function loadSavedVocab() {
       try {
         const raw = localStorage.getItem(VOCAB_STORAGE_KEY);
         if (raw) {
           const parsed = JSON.parse(raw);
-          if (Array.isArray(parsed)) state.vocab = parsed;
+          if (Array.isArray(parsed)) {
+            state.vocab = parsed.filter(v => v && v.word).map(v => ({
+              word: v.word,
+              ipa: v.ipa || '',
+              zh: v.zh || '',
+              updatedAt: v.updatedAt || '2026-01-01T00:00:00.000Z'
+            }));
+          }
         }
+        const rawDel = localStorage.getItem(VOCAB_DELETED_KEY);
+        if (rawDel) {
+          const parsedDel = JSON.parse(rawDel);
+          if (parsedDel && typeof parsedDel === 'object' && !Array.isArray(parsedDel)) {
+            state.vocabDeleted = parsedDel;
+          }
+        }
+        state.ghToken = (localStorage.getItem(GH_TOKEN_KEY) || '').trim();
+        if (state.ghToken) state.syncStatus = 'synced';
       } catch (_) {}
     }
 
     function persistVocab() {
-      try { localStorage.setItem(VOCAB_STORAGE_KEY, JSON.stringify(state.vocab)); } catch (_) {}
+      try {
+        localStorage.setItem(VOCAB_STORAGE_KEY, JSON.stringify(state.vocab));
+        localStorage.setItem(VOCAB_DELETED_KEY, JSON.stringify(state.vocabDeleted));
+        return true;
+      } catch (_) {
+        showToast('目前瀏覽器限制本機儲存，建議開啟「雲端同步」或匯出 JSON 備份');
+        return false;
+      }
+    }
+
+    function mergeVocabState(localVocab, localDeleted, remoteVocab, remoteDeleted) {
+      const liveMap = new Map();
+      const delMap = new Map();
+
+      const ingestVocab = (list) => {
+        for (const item of (list || [])) {
+          if (!item || !item.word) continue;
+          const key = item.word.toLowerCase();
+          const ts = parseTs(item.updatedAt) || 1;
+          const prev = liveMap.get(key);
+          if (!prev || ts >= prev._ts) {
+            liveMap.set(key, {
+              word: item.word,
+              ipa: item.ipa || prev?.ipa || '',
+              zh: item.zh || prev?.zh || '',
+              updatedAt: item.updatedAt || new Date(ts).toISOString(),
+              _ts: ts
+            });
+          }
+        }
+      };
+
+      const ingestDeleted = (obj) => {
+        for (const [k, iso] of Object.entries(obj || {})) {
+          const key = k.toLowerCase();
+          const ts = parseTs(iso);
+          if (ts > (delMap.get(key) || 0)) delMap.set(key, ts);
+        }
+      };
+
+      ingestVocab(remoteVocab);
+      ingestVocab(localVocab);
+      ingestDeleted(remoteDeleted);
+      ingestDeleted(localDeleted);
+
+      const allKeys = new Set([...liveMap.keys(), ...delMap.keys()]);
+      const mergedVocab = [];
+      const mergedDeleted = {};
+
+      for (const key of allKeys) {
+        const live = liveMap.get(key);
+        const delTs = delMap.get(key) || 0;
+        if (live && live._ts >= delTs) {
+          mergedVocab.push({
+            word: live.word,
+            ipa: live.ipa,
+            zh: live.zh,
+            updatedAt: live.updatedAt
+          });
+        } else if (delTs > 0) {
+          mergedDeleted[key] = new Date(delTs).toISOString();
+        }
+      }
+
+      mergedVocab.sort((a, b) => parseTs(b.updatedAt) - parseTs(a.updatedAt));
+      return { vocab: mergedVocab, deleted: mergedDeleted };
+    }
+
+    function vocabStateSignature(vocab, deleted) {
+      const vNorm = [...(vocab || [])]
+        .map(v => `${v.word.toLowerCase()}|${v.ipa || ''}|${v.zh || ''}|${v.updatedAt || ''}`)
+        .sort();
+      const dNorm = Object.entries(deleted || {})
+        .map(([k, v]) => `${k.toLowerCase()}|${v}`)
+        .sort();
+      return JSON.stringify({ v: vNorm, d: dNorm });
+    }
+
+    function formatClock(ts) {
+      if (!ts) return '';
+      const d = new Date(ts);
+      return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
+    }
+
+    function updateSyncUI() {
+      const hasToken = Boolean(state.ghToken);
+      el.syncDot.className = 'sync-dot';
+      if (state.isSyncing) {
+        el.syncDot.classList.add('syncing');
+        el.syncStatusText.textContent = '雲端同步中…';
+      } else if (state.syncStatus === 'error') {
+        el.syncDot.classList.add('error');
+        el.syncStatusText.textContent = '同步失敗（點設定查看）';
+      } else if (hasToken) {
+        el.syncDot.classList.add('synced');
+        el.syncStatusText.textContent = state.lastSyncedAt
+          ? `已連線雲端 · ${formatClock(state.lastSyncedAt)}`
+          : '已連線雲端同步';
+      } else {
+        el.syncStatusText.textContent = '僅存此裝置（可設定雲端同步）';
+      }
+
+      el.btnSyncQuick.classList.toggle('hidden', !hasToken);
+      el.btnSyncOpen.textContent = hasToken ? '設定' : '雲端同步';
+      el.btnSyncNow.classList.toggle('hidden', !hasToken);
+      el.btnSyncDisconnect.classList.toggle('hidden', !hasToken);
+    }
+
+    function showSyncModalMsg(text, isError = false) {
+      if (!text) {
+        el.syncModalMsg.classList.add('hidden');
+        el.syncModalMsg.textContent = '';
+        return;
+      }
+      el.syncModalMsg.textContent = text;
+      el.syncModalMsg.classList.toggle('error', isError);
+      el.syncModalMsg.classList.remove('hidden');
+    }
+
+    function openSyncModal() {
+      el.syncTokenInput.value = state.ghToken || '';
+      el.syncTokenInput.type = 'password';
+      el.btnToggleTokenVis.textContent = '顯示';
+      if (state.syncError) {
+        showSyncModalMsg(state.syncError, true);
+      } else if (state.ghToken && state.lastSyncedAt) {
+        showSyncModalMsg(`已連線雲端同步，上次同步時間：${formatClock(state.lastSyncedAt)}（共 ${state.vocab.length} 筆生字）`, false);
+      } else {
+        showSyncModalMsg('');
+      }
+      updateSyncUI();
+      el.syncModal.classList.remove('hidden');
+    }
+
+    function closeSyncModal() {
+      el.syncModal.classList.add('hidden');
+    }
+
+    async function fetchCloudVocab(useApi) {
+      if (useApi && state.ghToken) {
+        const apiUrl = `https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/contents/${GH_VOCAB_PATH}?ref=main&t=${Date.now()}`;
+        const res = await fetch(apiUrl, {
+          cache: 'no-store',
+          headers: {
+            'Accept': 'application/vnd.github+json',
+            'Authorization': `Bearer ${state.ghToken}`
+          }
+        });
+        if (res.status === 404) {
+          return { sha: null, vocab: [], deleted: {} };
+        }
+        if (res.status === 401) {
+          throw new Error('Token 無效或已過期，請重新產生 Fine-grained Token。');
+        }
+        if (res.status === 403) {
+          throw new Error('Token 權限不足，請確認已授權 english-audio-reader 的 Contents: Read and write。');
+        }
+        if (!res.ok) {
+          throw new Error(`讀取雲端生字本失敗（HTTP ${res.status}）`);
+        }
+        const meta = await res.json();
+        const decoded = JSON.parse(decodeBase64Utf8(meta.content || ''));
+        return {
+          sha: meta.sha || null,
+          vocab: Array.isArray(decoded.vocab) ? decoded.vocab : [],
+          deleted: (decoded.deleted && typeof decoded.deleted === 'object') ? decoded.deleted : {}
+        };
+      }
+
+      // Public read-only fallback when no token is configured on this device
+      const res = await fetch(`./${GH_VOCAB_PATH}?t=${Date.now()}`, { cache: 'no-cache' });
+      if (!res.ok) return { sha: null, vocab: [], deleted: {} };
+      const data = await res.json();
+      return {
+        sha: null,
+        vocab: Array.isArray(data.vocab) ? data.vocab : [],
+        deleted: (data.deleted && typeof data.deleted === 'object') ? data.deleted : {}
+      };
+    }
+
+    async function pushCloudVocab(vocab, deleted, sha) {
+      const apiUrl = `https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/contents/${GH_VOCAB_PATH}`;
+      const payloadObj = {
+        version: 1,
+        updatedAt: new Date().toISOString(),
+        vocab,
+        deleted
+      };
+      const body = {
+        message: `Sync vocabulary (${vocab.length} items)`,
+        content: encodeBase64Utf8(JSON.stringify(payloadObj, null, 2) + '\n'),
+        branch: 'main'
+      };
+      if (sha) body.sha = sha;
+
+      const res = await fetch(apiUrl, {
+        method: 'PUT',
+        headers: {
+          'Accept': 'application/vnd.github+json',
+          'Authorization': `Bearer ${state.ghToken}`,
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(body)
+      });
+
+      if (res.status === 409) {
+        const err = new Error('CONFLICT');
+        err.code = 409;
+        throw err;
+      }
+      if (res.status === 401) {
+        throw new Error('Token 無效或已過期，請重新產生。');
+      }
+      if (res.status === 403 || res.status === 404) {
+        throw new Error('無法寫入 data/vocab.json：請確認 Token 已勾選 english-audio-reader 並開啟 Contents: Read and write。');
+      }
+      if (!res.ok) {
+        throw new Error(`寫入雲端失敗（HTTP ${res.status}）`);
+      }
+      return true;
+    }
+
+    async function syncVocabWithCloud({ pushIfDirty = true, manual = false, retry = true } = {}) {
+      if (state.isSyncing) return false;
+      const hasToken = Boolean(state.ghToken);
+      state.isSyncing = true;
+      state.syncError = '';
+      updateSyncUI();
+
+      try {
+        const remote = await fetchCloudVocab(hasToken);
+        const merged = mergeVocabState(state.vocab, state.vocabDeleted, remote.vocab, remote.deleted);
+
+        const localChanged = vocabStateSignature(state.vocab, state.vocabDeleted) !== vocabStateSignature(merged.vocab, merged.deleted);
+        const remoteChanged = vocabStateSignature(remote.vocab, remote.deleted) !== vocabStateSignature(merged.vocab, merged.deleted);
+
+        if (localChanged) {
+          state.vocab = merged.vocab;
+          state.vocabDeleted = merged.deleted;
+          persistVocab();
+          renderVocabList();
+          if (state.currentPopoverItem) updateSaveButtonUI(state.currentPopoverItem.word);
+        }
+
+        if (hasToken && pushIfDirty && (remoteChanged || !remote.sha)) {
+          await pushCloudVocab(merged.vocab, merged.deleted, remote.sha);
+        }
+
+        state.syncStatus = hasToken ? 'synced' : 'local';
+        if (hasToken) state.lastSyncedAt = Date.now();
+        state.isSyncing = false;
+        updateSyncUI();
+
+        if (manual) {
+          const msg = `同步成功！目前雲端與本機共有 ${state.vocab.length} 筆生字。`;
+          showSyncModalMsg(msg, false);
+          showToast(msg);
+        }
+        return true;
+      } catch (err) {
+        state.isSyncing = false;
+        if (err && err.code === 409 && retry) {
+          return syncVocabWithCloud({ pushIfDirty, manual, retry: false });
+        }
+        if (hasToken) {
+          state.syncStatus = 'error';
+          state.syncError = err?.message || '雲端同步失敗，請稍後再試。';
+          updateSyncUI();
+          if (manual) {
+            showSyncModalMsg(state.syncError, true);
+            showToast(state.syncError);
+          }
+        } else {
+          state.syncStatus = 'local';
+          updateSyncUI();
+        }
+        return false;
+      }
+    }
+
+    function scheduleCloudSync() {
+      if (!state.ghToken) return;
+      clearTimeout(state.syncTimer);
+      state.syncTimer = setTimeout(() => {
+        syncVocabWithCloud({ pushIfDirty: true, manual: false });
+      }, 450);
     }
 
     // =========================================================================
@@ -1861,7 +2379,8 @@
         version: 1,
         exportedAt: new Date().toISOString(),
         episodes: state.episodes.map(({ _origin, ...rest }) => rest),
-        vocab: state.vocab
+        vocab: state.vocab,
+        deleted: state.vocabDeleted
       };
       const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
       const url = URL.createObjectURL(blob);
@@ -1916,17 +2435,26 @@
           }
 
           let addedVocab = 0;
+          const nowIso = new Date().toISOString();
           const vocabSet = new Set(state.vocab.map(v => v.word.toLowerCase()));
           for (const v of incomingVocab) {
             if (v && v.word && !vocabSet.has(v.word.toLowerCase())) {
-              state.vocab.push({ word: v.word, ipa: v.ipa || '', zh: v.zh || '' });
-              vocabSet.add(v.word.toLowerCase());
+              const key = v.word.toLowerCase();
+              delete state.vocabDeleted[key];
+              state.vocab.unshift({
+                word: v.word,
+                ipa: v.ipa || '',
+                zh: v.zh || '',
+                updatedAt: v.updatedAt || nowIso
+              });
+              vocabSet.add(key);
               addedVocab += 1;
             }
           }
           if (addedVocab > 0) {
             persistVocab();
             renderVocabList();
+            scheduleCloudSync();
           }
 
           showToast(`匯入完成：新增 ${addedEpisodes} 集音檔、${addedVocab} 筆生字`);
@@ -2076,19 +2604,29 @@
 
     function toggleSaveVocab(item) {
       if (!item || !item.word) return;
-      const idx = state.vocab.findIndex(v => v.word.toLowerCase() === item.word.toLowerCase());
+      const nowIso = new Date().toISOString();
+      const key = item.word.toLowerCase();
+      const idx = state.vocab.findIndex(v => v.word.toLowerCase() === key);
       if (idx >= 0) {
         state.vocab.splice(idx, 1);
+        state.vocabDeleted[key] = nowIso;
         showToast(`已從生字本移除「${item.word}」`);
       } else {
-        state.vocab.unshift({ word: item.word, ipa: item.ipa || '', zh: item.zh || '（無釋義）' });
-        showToast(`已收藏「${item.word}」`);
+        delete state.vocabDeleted[key];
+        state.vocab.unshift({
+          word: item.word,
+          ipa: item.ipa || '',
+          zh: item.zh || '（無釋義）',
+          updatedAt: nowIso
+        });
+        showToast(state.ghToken ? `已收藏「${item.word}」，同步至雲端中…` : `已收藏「${item.word}」`);
       }
       persistVocab();
       renderVocabList();
       if (state.currentPopoverItem && state.currentPopoverItem.word === item.word) {
         updateSaveButtonUI(item.word);
       }
+      scheduleCloudSync();
     }
 
     // =========================================================================
@@ -2097,6 +2635,7 @@
     function handleSelectionTrigger(event) {
       if (el.popover.contains(event.target)) return;
       if (event.target.closest('input, textarea, select, button, audio')) return;
+      if (!el.syncModal.classList.contains('hidden')) return;
 
       setTimeout(() => {
         const selection = window.getSelection();
@@ -2195,9 +2734,14 @@
         const idx = Number(vocabRemoveBtn.getAttribute('data-vocab-remove'));
         if (state.vocab[idx]) {
           const removed = state.vocab.splice(idx, 1)[0];
+          state.vocabDeleted[removed.word.toLowerCase()] = new Date().toISOString();
           persistVocab();
           renderVocabList();
+          if (state.currentPopoverItem && state.currentPopoverItem.word.toLowerCase() === removed.word.toLowerCase()) {
+            updateSaveButtonUI(removed.word);
+          }
           showToast(`已移除「${removed.word}」`);
+          scheduleCloudSync();
         }
         return;
       }
@@ -2209,7 +2753,10 @@
     });
 
     document.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape') hidePopover();
+      if (event.key === 'Escape') {
+        hidePopover();
+        closeSyncModal();
+      }
     });
 
     el.btnTheme.addEventListener('click', () => {
@@ -2344,10 +2891,69 @@
 
     el.btnClearVocab.addEventListener('click', () => {
       if (!state.vocab.length) return;
+      const nowIso = new Date().toISOString();
+      for (const item of state.vocab) {
+        if (item?.word) state.vocabDeleted[item.word.toLowerCase()] = nowIso;
+      }
       state.vocab = [];
       persistVocab();
       renderVocabList();
       showToast('已清空生字本');
+      scheduleCloudSync();
+    });
+
+    // Cloud Sync Modal Controls
+    el.btnSyncOpen.addEventListener('click', openSyncModal);
+    el.btnSyncQuick.addEventListener('click', () => syncVocabWithCloud({ pushIfDirty: true, manual: true }));
+    el.syncModalClose.addEventListener('click', closeSyncModal);
+    el.syncModal.addEventListener('click', (e) => {
+      if (e.target === el.syncModal) closeSyncModal();
+    });
+
+    el.btnToggleTokenVis.addEventListener('click', () => {
+      const hidden = el.syncTokenInput.type === 'password';
+      el.syncTokenInput.type = hidden ? 'text' : 'password';
+      el.btnToggleTokenVis.textContent = hidden ? '隱藏' : '顯示';
+    });
+
+    el.btnSyncConnect.addEventListener('click', async () => {
+      const token = el.syncTokenInput.value.trim();
+      if (!token) {
+        showSyncModalMsg('請先貼上 GitHub Fine-grained Token。', true);
+        return;
+      }
+      state.ghToken = token;
+      try { localStorage.setItem(GH_TOKEN_KEY, token); } catch (_) {}
+      showSyncModalMsg('連線驗證並同步中…', false);
+      const ok = await syncVocabWithCloud({ pushIfDirty: true, manual: true });
+      if (!ok) {
+        // Keep token in input so user can inspect/fix permissions
+        updateSyncUI();
+      }
+    });
+
+    el.btnSyncNow.addEventListener('click', () => {
+      syncVocabWithCloud({ pushIfDirty: true, manual: true });
+    });
+
+    el.btnSyncDisconnect.addEventListener('click', () => {
+      state.ghToken = '';
+      state.syncStatus = 'local';
+      state.syncError = '';
+      state.lastSyncedAt = 0;
+      try { localStorage.removeItem(GH_TOKEN_KEY); } catch (_) {}
+      el.syncTokenInput.value = '';
+      updateSyncUI();
+      showSyncModalMsg('已中斷此裝置的雲端同步（已儲存的生字仍保留在本機與雲端）。', false);
+      showToast('已中斷此裝置雲端同步');
+    });
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible' && state.ghToken && !state.isSyncing) {
+        if (Date.now() - state.lastSyncedAt > 15000) {
+          syncVocabWithCloud({ pushIfDirty: true, manual: false });
+        }
+      }
     });
 
     window.addEventListener('hashchange', () => {
@@ -2360,9 +2966,11 @@
     // Init
     initTheme();
     loadSavedVocab();
+    updateSyncUI();
     loadVoices();
     if ('speechSynthesis' in window) window.speechSynthesis.onvoiceschanged = loadVoices;
     loadLibraryData();
+    syncVocabWithCloud({ pushIfDirty: Boolean(state.ghToken), manual: false });
   </script>
 </body>
 </html>
