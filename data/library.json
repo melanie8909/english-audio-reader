@@ -1,7 +1,1321 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T17:58:00-08:00",
+  "updatedAt": "2026-12-15T01:30:00-08:00",
   "episodes": [
+    {
+      "id": "20261214-bbc-tews-up-there",
+      "createdAt": "2026-12-15T01:30:00-08:00",
+      "sourceLabel": "BBC Learning English · The English We Speak",
+      "title": "Up there",
+      "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/tews/261214_tews_up_there_download.mp3",
+      "defaultAccent": "en-GB",
+      "tags": [
+        "BBC",
+        "The English We Speak",
+        "片語"
+      ],
+      "transcript": [
+        {
+          "id": "ep3-line-1",
+          "speaker": "Feifei",
+          "en": "Hello and welcome to The English We Speak, where we explain phrases and expressions used by fluent English speakers so that you can use them too. I'm Feifei.",
+          "zh": "哈囉，歡迎收聽《道地英語》（The English We Speak），我們在這裡講解流利英語母語者常用的片語和表達方式，讓你也能靈活運用。我是 Feifei。",
+          "highlights": [
+            "The English We Speak",
+            "so that"
+          ]
+        },
+        {
+          "id": "ep3-line-2",
+          "speaker": "Neil",
+          "en": "And I'm Neil.",
+          "zh": "我是 Neil。",
+          "highlights": []
+        },
+        {
+          "id": "ep3-line-3",
+          "speaker": "Feifei",
+          "en": "You seem very excited today. Oh, you went to the cinema at the weekend, didn't you?",
+          "zh": "你今天看起來好興奮喔！喔，你週末去看電影了，對吧？",
+          "highlights": [
+            "at the weekend"
+          ]
+        },
+        {
+          "id": "ep3-line-4",
+          "speaker": "Neil",
+          "en": "I did. I've been waiting for the new Spider-Man film to come out and finally went to see it with my friends yesterday. I have to say, Feifei, it's up there with my top ten favourite films.",
+          "zh": "沒錯！我一直期待新的《蜘蛛人》電影上映，昨天終於和朋友去看了。我必須說，Feifei，這部片絕對名列我心目中最愛電影前十名！",
+          "highlights": [
+            "come out",
+            "have to say",
+            "up there with",
+            "top ten"
+          ]
+        },
+        {
+          "id": "ep3-line-5",
+          "speaker": "Feifei",
+          "en": "So, when you say something is 'up there' with your favourite things, you mean it's one of the best?",
+          "zh": "所以，當你說某個東西跟你最喜歡的事物「up there」時，意思是它是最頂尖、最棒的之一囉？",
+          "highlights": [
+            "up there",
+            "one of the best"
+          ]
+        },
+        {
+          "id": "ep3-line-6",
+          "speaker": "Neil",
+          "en": "Exactly. If something is 'up there' with a group of things, it means you think it's at the same high level as them. So, if I say the new Spider-Man movie is up there with my top ten favourite films, I think it's one of the best.",
+          "zh": "完全正確。如果某件事物和一群事物「up there」，意思是你在心裡認為它跟它們屬於同一個高水準。所以當我說新的《蜘蛛人》電影和我的十大愛片「up there」，就是指我覺得它是最棒的之一。",
+          "highlights": [
+            "up there",
+            "high level",
+            "up there with",
+            "one of the best"
+          ]
+        },
+        {
+          "id": "ep3-line-7",
+          "speaker": "Feifei",
+          "en": "And it doesn't have to be films, does it?",
+          "zh": "而且不一定要用在電影上，對吧？",
+          "highlights": [
+            "doesn't have to"
+          ]
+        },
+        {
+          "id": "ep3-line-8",
+          "speaker": "Neil",
+          "en": "Not at all. You can use it for anything you think is particularly good or impressive. I use this expression a lot for places that I've travelled to, restaurants I've eaten in, and new album releases.",
+          "zh": "一點也不局限！你可以把它用在任何你覺得特別棒或令人印象深刻的事物上。我常把這個說法用在去過的旅遊地點、吃過的餐廳，以及新發行的專輯上。",
+          "highlights": [
+            "Not at all",
+            "a lot"
+          ]
+        },
+        {
+          "id": "ep3-line-9",
+          "speaker": "Feifei",
+          "en": "I see. Let's hear some more examples of 'up there'.",
+          "zh": "原來如此。我們來聽聽更多「up there」的例句吧。",
+          "highlights": [
+            "I see",
+            "up there"
+          ]
+        },
+        {
+          "id": "ep3-line-10",
+          "speaker": "例句 1",
+          "isExample": true,
+          "en": "It's not the best book I've ever read, but it's definitely up there.",
+          "zh": "「這不是我讀過最棒的書，但絕對名列前茅。」",
+          "highlights": [
+            "up there"
+          ]
+        },
+        {
+          "id": "ep3-line-11",
+          "speaker": "例句 2",
+          "isExample": true,
+          "en": "That week I spent in the Caribbean – it must be up there with the best experiences in my life.",
+          "zh": "「我在加勒比海度過的那一週——絕對堪稱我人生中最棒的體驗之一。」",
+          "highlights": [
+            "up there with"
+          ]
+        },
+        {
+          "id": "ep3-line-12",
+          "speaker": "例句 3",
+          "isExample": true,
+          "en": "I love that actor. I think he's up there with my favourites.",
+          "zh": "「我超愛那位演員，我覺得他完全排得進我最喜歡的演員之列。」",
+          "highlights": [
+            "up there with"
+          ]
+        },
+        {
+          "id": "ep3-line-13",
+          "speaker": "Feifei",
+          "en": "So, can we say something is 'up there' without saying what it's being compared with?",
+          "zh": "所以，我們可以只說某件事物「up there」，而不用講出它是跟什麼比較的嗎？",
+          "highlights": [
+            "up there",
+            "compared with"
+          ]
+        },
+        {
+          "id": "ep3-line-14",
+          "speaker": "Neil",
+          "en": "Yes, if the comparison is clear from the conversation, you can simply say something is 'up there'. For example, if we're talking about the greatest footballers in the world at the moment, I might say, \"England's Harry Kane is definitely up there.\"",
+          "zh": "可以，如果從對話脈絡中已經很清楚比較對象是什麼，你直接說某人或某事「up there」就行了。舉例來說，如果我們正在聊目前世界上最偉大的足球員，我可能會說：「英格蘭的 Harry Kane 絕對榜上有名。」",
+          "highlights": [
+            "up there",
+            "For example",
+            "at the moment"
+          ]
+        },
+        {
+          "id": "ep3-line-15",
+          "speaker": "Feifei",
+          "en": "I'd agree with that. And is 'up there' always positive, or can we say 'down there' to mean negative?",
+          "zh": "我完全同意。那「up there」一定都是正面的嗎？還是我們可以說「down there」來表達負面意思？",
+          "highlights": [
+            "agree with",
+            "up there",
+            "down there"
+          ]
+        },
+        {
+          "id": "ep3-line-16",
+          "speaker": "Neil",
+          "en": "'Up there' is usually positive, but there's a related expression, 'up there with the worst', which is negative. So, for example, if I said, \"That burger is up there with the worst meals I've ever had,\" it means I really hated that burger. I wouldn't say the burger is 'down there' – it makes sense, but it's not something we say.",
+          "zh": "「Up there」通常是正面的，不過有一個相關用法「up there with the worst」就是負面的。比方說，如果我說「那個漢堡簡直堪稱我吃過最難吃的餐點之一」，意思是我超討厭那個漢堡。我不會說那個漢堡「down there」——聽起來雖然合理，但英文母語者並不這麼說。",
+          "highlights": [
+            "up there with the worst",
+            "For example",
+            "makes sense"
+          ]
+        },
+        {
+          "id": "ep3-line-17",
+          "speaker": "Feifei",
+          "en": "Yes, so 'up there' suggests something has reached a high good position or a high bad position, whether that's among the best or sometimes among the worst.",
+          "zh": "沒錯，所以「up there」暗示某件事物達到了極高的水準——無論是站在「最棒」的頂端，或是有時候站在「最糟」的頂端。",
+          "highlights": [
+            "up there",
+            "among the best",
+            "among the worst"
+          ]
+        },
+        {
+          "id": "ep3-line-18",
+          "speaker": "Neil",
+          "en": "Exactly.",
+          "zh": "完全正確。",
+          "highlights": []
+        },
+        {
+          "id": "ep3-line-19",
+          "speaker": "Feifei",
+          "en": "Well, this expression is now up there with one of my favourites. I'm going to use it often! But that's it for this programme. Join us next time for more English phrases and expressions. Goodbye.",
+          "zh": "這個片語現在也名列我最喜歡的表達之一了，我以後一定會常用！不過本集節目就到這邊，下次再跟我們一起學習更多英文片語和表達方式。再見！",
+          "highlights": [
+            "up there with",
+            "that's it",
+            "next time"
+          ]
+        },
+        {
+          "id": "ep3-line-20",
+          "speaker": "Neil",
+          "en": "Goodbye.",
+          "zh": "再見。",
+          "highlights": []
+        }
+      ],
+      "keyExpressions": [
+        {
+          "phrase": "be up there (with ...)",
+          "zh": "名列前茅、堪稱頂尖、與……並駕齊驅",
+          "note": "表示某人或某事物達到與頂尖群體相同的高水準；上下文清楚時可直接簡稱 \"It's definitely up there.\""
+        },
+        {
+          "phrase": "up there with the worst",
+          "zh": "堪稱最糟之一、爛到名列前茅",
+          "note": "負面語境仍用 up there（不可說 down there），表達某事物糟糕程度達到極致。"
+        },
+        {
+          "phrase": "come out",
+          "zh": "（電影、書籍、專輯等）上映、出版、發行",
+          "note": "如：waiting for the new Spider-Man film to come out（期待新《蜘蛛人》電影上映）。"
+        },
+        {
+          "phrase": "make sense",
+          "zh": "有道理、合理、說得通",
+          "note": "常用來評論說法或邏輯是否合理，如：It makes sense, but it's not something we say."
+        }
+      ],
+      "phraseDict": {
+        "the english we speak": {
+          "pos": "專有名詞",
+          "zh": "《道地英語》",
+          "note": "BBC Learning English 的經典英語片語教學節目。"
+        },
+        "up there": {
+          "pos": "片語",
+          "ipa": "/ʌp ðeər/",
+          "zh": "名列前茅；堪稱頂尖；榜上有名",
+          "note": "當比較對象在對話中已明確時，可直接單獨使用。"
+        },
+        "up there with": {
+          "pos": "片語",
+          "ipa": "/ʌp ðeər wɪð/",
+          "zh": "與……並駕齊驅；和……同屬頂尖之列",
+          "note": "後接比較群體，如 up there with my top ten favourite films。"
+        },
+        "up there with the worst": {
+          "pos": "片語",
+          "zh": "堪稱最糟之一；爛到名列前茅",
+          "note": "負面評價仍使用 up there，英文不習慣說 down there。"
+        },
+        "down there": {
+          "pos": "片語",
+          "zh": "（字面）在下面；英文不用來當 up there 的反義評價詞"
+        },
+        "so that": {
+          "pos": "連接詞",
+          "ipa": "/səʊ ðæt/",
+          "zh": "以便；為了讓……"
+        },
+        "at the weekend": {
+          "pos": "時間片語",
+          "ipa": "/æt ðə ˌwiːkˈend/",
+          "zh": "在週末（英式用法；美式常說 on the weekend）"
+        },
+        "come out": {
+          "pos": "動詞片語",
+          "ipa": "/kʌm aʊt/",
+          "zh": "（電影、專輯、書籍）上映、發行、出版"
+        },
+        "have to say": {
+          "pos": "慣用語",
+          "zh": "我必須說；老實說"
+        },
+        "top ten": {
+          "pos": "名詞片語",
+          "ipa": "/tɒp ten/",
+          "zh": "前十名；十大"
+        },
+        "one of the best": {
+          "pos": "片語",
+          "zh": "最棒的之一；頂尖之作"
+        },
+        "high level": {
+          "pos": "名詞片語",
+          "zh": "高水準；高層次"
+        },
+        "doesn't have to": {
+          "pos": "片語",
+          "zh": "不一定非得……；不需要……"
+        },
+        "not at all": {
+          "pos": "慣用語",
+          "ipa": "/nɒt æt ɔːl/",
+          "zh": "一點也不；完全不是；別客氣"
+        },
+        "a lot": {
+          "pos": "副詞片語",
+          "ipa": "/ə lɒt/",
+          "zh": "經常；很常；非常多"
+        },
+        "i see": {
+          "pos": "慣用語",
+          "ipa": "/aɪ siː/",
+          "zh": "原來如此；我明白了"
+        },
+        "compared with": {
+          "pos": "片語",
+          "ipa": "/kəmˈpeəd wɪð/",
+          "zh": "與……相比"
+        },
+        "for example": {
+          "pos": "片語",
+          "ipa": "/fɔːr ɪɡˈzɑːm.pəl/",
+          "zh": "例如；舉例來說"
+        },
+        "at the moment": {
+          "pos": "時間片語",
+          "ipa": "/æt ðə ˈməʊ.mənt/",
+          "zh": "目前；此刻；現階段"
+        },
+        "agree with": {
+          "pos": "動詞片語",
+          "ipa": "/əˈɡriː wɪð/",
+          "zh": "同意（某人／某看法）"
+        },
+        "makes sense": {
+          "pos": "動詞片語",
+          "ipa": "/meɪks sens/",
+          "zh": "合理；說得通；有道理"
+        },
+        "among the best": {
+          "pos": "片語",
+          "zh": "名列最棒之中"
+        },
+        "among the worst": {
+          "pos": "片語",
+          "zh": "名列最糟之中"
+        },
+        "that's it": {
+          "pos": "慣用語",
+          "ipa": "/ðæts ɪt/",
+          "zh": "就到這裡；結束了；就是這樣"
+        },
+        "next time": {
+          "pos": "片語",
+          "ipa": "/nekst taɪm/",
+          "zh": "下次；下一次"
+        }
+      },
+      "wordDict": {
+        "a": {
+          "pos": "冠詞",
+          "ipa": "/ə/",
+          "zh": "一個；某個"
+        },
+        "about": {
+          "pos": "介系詞",
+          "ipa": "/əˈbaʊt/",
+          "zh": "關於；談論"
+        },
+        "actor": {
+          "pos": "名詞",
+          "ipa": "/ˈæk.tər/",
+          "zh": "演員"
+        },
+        "agree": {
+          "pos": "動詞",
+          "ipa": "/əˈɡriː/",
+          "zh": "同意；贊同"
+        },
+        "album": {
+          "pos": "名詞",
+          "ipa": "/ˈæl.bəm/",
+          "zh": "音樂專輯；相簿"
+        },
+        "all": {
+          "pos": "副/代",
+          "ipa": "/ɔːl/",
+          "zh": "全部；完全（not at all）"
+        },
+        "always": {
+          "pos": "副詞",
+          "ipa": "/ˈɔːl.weɪz/",
+          "zh": "總是；永遠"
+        },
+        "among": {
+          "pos": "介系詞",
+          "ipa": "/əˈmʌŋ/",
+          "zh": "在……之中（三者以上）"
+        },
+        "an": {
+          "pos": "冠詞",
+          "ipa": "/æn/",
+          "zh": "一個（用於母音開頭詞前）"
+        },
+        "and": {
+          "pos": "連接詞",
+          "ipa": "/ænd/",
+          "zh": "和；而且；與"
+        },
+        "anything": {
+          "pos": "代名詞",
+          "ipa": "/ˈen.i.θɪŋ/",
+          "zh": "任何事物"
+        },
+        "as": {
+          "pos": "介/連",
+          "ipa": "/æz/",
+          "zh": "如同；和……一樣"
+        },
+        "at": {
+          "pos": "介系詞",
+          "ipa": "/æt/",
+          "zh": "在（某時刻／水準）"
+        },
+        "bad": {
+          "pos": "形容詞",
+          "ipa": "/bæd/",
+          "zh": "壞的；糟糕的"
+        },
+        "be": {
+          "pos": "動詞",
+          "ipa": "/biː/",
+          "zh": "是；成為"
+        },
+        "been": {
+          "pos": "動詞",
+          "ipa": "/biːn/",
+          "zh": "一直；曾經（be 的過去分詞）"
+        },
+        "being": {
+          "pos": "動詞",
+          "ipa": "/ˈbiː.ɪŋ/",
+          "zh": "正在被（進行被動式助動詞）"
+        },
+        "best": {
+          "pos": "形容詞",
+          "ipa": "/best/",
+          "zh": "最好的；最棒的"
+        },
+        "book": {
+          "pos": "名詞",
+          "ipa": "/bʊk/",
+          "zh": "書；書籍"
+        },
+        "burger": {
+          "pos": "名詞",
+          "ipa": "/ˈbɜː.ɡər/",
+          "zh": "漢堡"
+        },
+        "but": {
+          "pos": "連接詞",
+          "ipa": "/bʌt/",
+          "zh": "但是；不過"
+        },
+        "by": {
+          "pos": "介系詞",
+          "ipa": "/baɪ/",
+          "zh": "被；由"
+        },
+        "can": {
+          "pos": "助動詞",
+          "ipa": "/kæn/",
+          "zh": "可以；能夠"
+        },
+        "caribbean": {
+          "pos": "專有名詞",
+          "ipa": "/ˌkær.ɪˈbiː.ən/",
+          "zh": "加勒比海（地區）"
+        },
+        "cinema": {
+          "pos": "名詞",
+          "ipa": "/ˈsɪn.ə.mə/",
+          "zh": "電影院（英式常用）"
+        },
+        "clear": {
+          "pos": "形容詞",
+          "ipa": "/klɪər/",
+          "zh": "清楚的；明確的"
+        },
+        "come": {
+          "pos": "動詞",
+          "ipa": "/kʌm/",
+          "zh": "來；（come out）上映、發行"
+        },
+        "compared": {
+          "pos": "動詞",
+          "ipa": "/kəmˈpeəd/",
+          "zh": "被比較（compare 的過去分詞）"
+        },
+        "comparison": {
+          "pos": "名詞",
+          "ipa": "/kəmˈpær.ɪ.sən/",
+          "zh": "比較；對照"
+        },
+        "conversation": {
+          "pos": "名詞",
+          "ipa": "/ˌkɒn.vəˈseɪ.ʃən/",
+          "zh": "對話；交談"
+        },
+        "definitely": {
+          "pos": "副詞",
+          "ipa": "/ˈdef.ɪ.nət.li/",
+          "zh": "絕對；肯定；無疑地"
+        },
+        "did": {
+          "pos": "助/動",
+          "ipa": "/dɪd/",
+          "zh": "是的、確實去了（do 的過去式）"
+        },
+        "didn't": {
+          "pos": "縮寫",
+          "ipa": "/ˈdɪd.ənt/",
+          "zh": "不是嗎／沒有（did not 的縮寫）"
+        },
+        "does": {
+          "pos": "助動詞",
+          "ipa": "/dʌz/",
+          "zh": "（第三人稱單數助動詞）"
+        },
+        "doesn't": {
+          "pos": "縮寫",
+          "ipa": "/ˈdʌz.ənt/",
+          "zh": "不（does not 的縮寫）"
+        },
+        "down": {
+          "pos": "副詞",
+          "ipa": "/daʊn/",
+          "zh": "向下；在下面"
+        },
+        "eaten": {
+          "pos": "動詞",
+          "ipa": "/ˈiː.tən/",
+          "zh": "吃過（eat 的過去分詞）"
+        },
+        "england's": {
+          "pos": "專有名詞所有格",
+          "ipa": "/ˈɪŋ.ɡləndz/",
+          "zh": "英格蘭的"
+        },
+        "english": {
+          "pos": "名詞",
+          "ipa": "/ˈɪŋ.ɡlɪʃ/",
+          "zh": "英語；英文"
+        },
+        "ever": {
+          "pos": "副詞",
+          "ipa": "/ˈev.ər/",
+          "zh": "曾經；有史以來"
+        },
+        "exactly": {
+          "pos": "副詞",
+          "ipa": "/ɪɡˈzækt.li/",
+          "zh": "完全正確；正是如此"
+        },
+        "example": {
+          "pos": "名詞",
+          "ipa": "/ɪɡˈzɑːm.pəl/",
+          "zh": "例子；範例"
+        },
+        "examples": {
+          "pos": "名詞",
+          "ipa": "/ɪɡˈzɑːm.pəlz/",
+          "zh": "例子；例句（複數）"
+        },
+        "excited": {
+          "pos": "形容詞",
+          "ipa": "/ɪkˈsaɪ.tɪd/",
+          "zh": "興奮的；激動的"
+        },
+        "experiences": {
+          "pos": "名詞",
+          "ipa": "/ɪkˈspɪə.ri.ən.sɪz/",
+          "zh": "體驗；經歷（複數）"
+        },
+        "explain": {
+          "pos": "動詞",
+          "ipa": "/ɪkˈspleɪn/",
+          "zh": "解釋；講解"
+        },
+        "expression": {
+          "pos": "名詞",
+          "ipa": "/ɪkˈspreʃ.ən/",
+          "zh": "表達方式；片語"
+        },
+        "expressions": {
+          "pos": "名詞",
+          "ipa": "/ɪkˈspreʃ.ənz/",
+          "zh": "表達方式；片語（複數）"
+        },
+        "favourite": {
+          "pos": "形容詞",
+          "ipa": "/ˈfeɪ.vər.ɪt/",
+          "zh": "最喜歡的（英式拼法，美式為 favorite）"
+        },
+        "favorite": {
+          "pos": "形容詞",
+          "ipa": "/ˈfeɪ.vər.ɪt/",
+          "zh": "最喜歡的（美式拼法）"
+        },
+        "favourites": {
+          "pos": "名詞",
+          "ipa": "/ˈfeɪ.vər.ɪts/",
+          "zh": "最喜歡的人或事物（複數，英式拼法）"
+        },
+        "favorites": {
+          "pos": "名詞",
+          "ipa": "/ˈfeɪ.vər.ɪts/",
+          "zh": "最喜歡的人或事物（複數，美式拼法）"
+        },
+        "feifei": {
+          "pos": "人名",
+          "ipa": "/ˈfeɪ.feɪ/",
+          "zh": "Feifei（BBC 節目主持人名字）"
+        },
+        "film": {
+          "pos": "名詞",
+          "ipa": "/fɪlm/",
+          "zh": "電影；影片"
+        },
+        "films": {
+          "pos": "名詞",
+          "ipa": "/fɪlmz/",
+          "zh": "電影（複數）"
+        },
+        "finally": {
+          "pos": "副詞",
+          "ipa": "/ˈfaɪ.nəl.i/",
+          "zh": "終於；最後"
+        },
+        "fluent": {
+          "pos": "形容詞",
+          "ipa": "/ˈfluː.ənt/",
+          "zh": "流利的；流暢的"
+        },
+        "footballers": {
+          "pos": "名詞",
+          "ipa": "/ˈfʊt.bɔː.lərz/",
+          "zh": "足球員（英式用法，複數）"
+        },
+        "for": {
+          "pos": "介系詞",
+          "ipa": "/fɔːr/",
+          "zh": "為了；對於；等待（wait for）"
+        },
+        "friends": {
+          "pos": "名詞",
+          "ipa": "/frendz/",
+          "zh": "朋友們（複數）"
+        },
+        "from": {
+          "pos": "介系詞",
+          "ipa": "/frɒm/",
+          "zh": "從；根據"
+        },
+        "going": {
+          "pos": "動詞",
+          "ipa": "/ˈɡəʊ.ɪŋ/",
+          "zh": "打算、將要（be going to）"
+        },
+        "good": {
+          "pos": "形容詞",
+          "ipa": "/ɡʊd/",
+          "zh": "好的；優秀的"
+        },
+        "goodbye": {
+          "pos": "感嘆詞",
+          "ipa": "/ɡʊdˈbaɪ/",
+          "zh": "再見"
+        },
+        "greatest": {
+          "pos": "形容詞",
+          "ipa": "/ˈɡreɪ.tɪst/",
+          "zh": "最偉大的（great 的最高級）"
+        },
+        "group": {
+          "pos": "名詞",
+          "ipa": "/ɡruːp/",
+          "zh": "一群；一組"
+        },
+        "had": {
+          "pos": "動詞",
+          "ipa": "/hæd/",
+          "zh": "吃過；經歷過（have 的過去分詞）"
+        },
+        "harry": {
+          "pos": "人名",
+          "ipa": "/ˈhær.i/",
+          "zh": "Harry（英格蘭足球明星 Harry Kane 之名）"
+        },
+        "has": {
+          "pos": "助動詞",
+          "ipa": "/hæz/",
+          "zh": "已經（完成式助動詞）"
+        },
+        "hated": {
+          "pos": "動詞",
+          "ipa": "/ˈheɪ.tɪd/",
+          "zh": "討厭、痛恨（hate 的過去式）"
+        },
+        "have": {
+          "pos": "動/助",
+          "ipa": "/hæv/",
+          "zh": "必須（have to）；擁有"
+        },
+        "he's": {
+          "pos": "縮寫",
+          "ipa": "/hiːz/",
+          "zh": "他是（he is 的縮寫）"
+        },
+        "hear": {
+          "pos": "動詞",
+          "ipa": "/hɪər/",
+          "zh": "聽聽；聽見"
+        },
+        "hello": {
+          "pos": "感嘆詞",
+          "ipa": "/heˈləʊ/",
+          "zh": "哈囉；你好"
+        },
+        "high": {
+          "pos": "形容詞",
+          "ipa": "/haɪ/",
+          "zh": "高的；極高的"
+        },
+        "i": {
+          "pos": "代名詞",
+          "ipa": "/aɪ/",
+          "zh": "我"
+        },
+        "i'd": {
+          "pos": "縮寫",
+          "ipa": "/aɪd/",
+          "zh": "我會（I would 的縮寫）"
+        },
+        "i'm": {
+          "pos": "縮寫",
+          "ipa": "/aɪm/",
+          "zh": "我是；我打算（I am 的縮寫）"
+        },
+        "i've": {
+          "pos": "縮寫",
+          "ipa": "/aɪv/",
+          "zh": "我已經；我一直（I have 的縮寫）"
+        },
+        "if": {
+          "pos": "連接詞",
+          "ipa": "/ɪf/",
+          "zh": "如果；假如"
+        },
+        "impressive": {
+          "pos": "形容詞",
+          "ipa": "/ɪmˈpres.ɪv/",
+          "zh": "令人印象深刻的；出色的"
+        },
+        "in": {
+          "pos": "介系詞",
+          "ipa": "/ɪn/",
+          "zh": "在……裡面；在……之中"
+        },
+        "is": {
+          "pos": "動詞",
+          "ipa": "/ɪz/",
+          "zh": "是"
+        },
+        "it": {
+          "pos": "代名詞",
+          "ipa": "/ɪt/",
+          "zh": "它；這件事"
+        },
+        "it's": {
+          "pos": "縮寫",
+          "ipa": "/ɪts/",
+          "zh": "它是；這是（it is 的縮寫）"
+        },
+        "join": {
+          "pos": "動詞",
+          "ipa": "/dʒɔɪn/",
+          "zh": "加入；收聽"
+        },
+        "kane": {
+          "pos": "人名",
+          "ipa": "/keɪn/",
+          "zh": "Kane（英格蘭國家隊隊長 Harry Kane 之姓）"
+        },
+        "let's": {
+          "pos": "縮寫",
+          "ipa": "/lets/",
+          "zh": "讓我們……吧（let us 的縮寫）"
+        },
+        "level": {
+          "pos": "名詞",
+          "ipa": "/ˈlev.əl/",
+          "zh": "水準；層級；程度"
+        },
+        "life": {
+          "pos": "名詞",
+          "ipa": "/laɪf/",
+          "zh": "人生；生活"
+        },
+        "lot": {
+          "pos": "名詞",
+          "ipa": "/lɒt/",
+          "zh": "許多；經常（a lot）"
+        },
+        "love": {
+          "pos": "動詞",
+          "ipa": "/lʌv/",
+          "zh": "熱愛；超喜歡"
+        },
+        "makes": {
+          "pos": "動詞",
+          "ipa": "/meɪks/",
+          "zh": "構成、說得通（makes sense）"
+        },
+        "man": {
+          "pos": "名詞",
+          "ipa": "/mæn/",
+          "zh": "人；男子（Spider-Man 中的 Man）"
+        },
+        "mean": {
+          "pos": "動詞",
+          "ipa": "/miːn/",
+          "zh": "意思是；表達"
+        },
+        "means": {
+          "pos": "動詞",
+          "ipa": "/miːnz/",
+          "zh": "意思是；意味著（mean 的第三人稱單數）"
+        },
+        "meals": {
+          "pos": "名詞",
+          "ipa": "/miːlz/",
+          "zh": "餐點；一頓飯（複數）"
+        },
+        "might": {
+          "pos": "助動詞",
+          "ipa": "/maɪt/",
+          "zh": "可能會；也許會"
+        },
+        "moment": {
+          "pos": "名詞",
+          "ipa": "/ˈməʊ.mənt/",
+          "zh": "時刻；目前（at the moment）"
+        },
+        "more": {
+          "pos": "限定/副",
+          "ipa": "/mɔːr/",
+          "zh": "更多的"
+        },
+        "movie": {
+          "pos": "名詞",
+          "ipa": "/ˈmuː.vi/",
+          "zh": "電影"
+        },
+        "must": {
+          "pos": "助動詞",
+          "ipa": "/mʌst/",
+          "zh": "一定；肯定"
+        },
+        "my": {
+          "pos": "所有格",
+          "ipa": "/maɪ/",
+          "zh": "我的"
+        },
+        "negative": {
+          "pos": "形容詞",
+          "ipa": "/ˈneɡ.ə.tɪv/",
+          "zh": "負面的；消極的"
+        },
+        "neil": {
+          "pos": "人名",
+          "ipa": "/niːl/",
+          "zh": "Neil（BBC 節目主持人名字）"
+        },
+        "new": {
+          "pos": "形容詞",
+          "ipa": "/njuː/",
+          "zh": "新的"
+        },
+        "next": {
+          "pos": "形容詞",
+          "ipa": "/nekst/",
+          "zh": "下一次的；下一個"
+        },
+        "not": {
+          "pos": "副詞",
+          "ipa": "/nɒt/",
+          "zh": "不；不是"
+        },
+        "now": {
+          "pos": "副詞",
+          "ipa": "/naʊ/",
+          "zh": "現在"
+        },
+        "of": {
+          "pos": "介系詞",
+          "ipa": "/ɒv/",
+          "zh": "……的；……之中"
+        },
+        "often": {
+          "pos": "副詞",
+          "ipa": "/ˈɒf.ən/",
+          "zh": "經常；常常"
+        },
+        "oh": {
+          "pos": "感嘆詞",
+          "ipa": "/əʊ/",
+          "zh": "喔；哦"
+        },
+        "one": {
+          "pos": "數/代",
+          "ipa": "/wʌn/",
+          "zh": "其中之一；一個"
+        },
+        "or": {
+          "pos": "連接詞",
+          "ipa": "/ɔːr/",
+          "zh": "或者；還是"
+        },
+        "out": {
+          "pos": "副詞",
+          "ipa": "/aʊt/",
+          "zh": "公開、發行（come out）"
+        },
+        "particularly": {
+          "pos": "副詞",
+          "ipa": "/pəˈtɪk.jə.lə.li/",
+          "zh": "特別地；尤其"
+        },
+        "phrases": {
+          "pos": "名詞",
+          "ipa": "/ˈfreɪ.zɪz/",
+          "zh": "片語；短語（複數）"
+        },
+        "places": {
+          "pos": "名詞",
+          "ipa": "/ˈpleɪ.sɪz/",
+          "zh": "地方；旅遊地點（複數）"
+        },
+        "position": {
+          "pos": "名詞",
+          "ipa": "/pəˈzɪʃ.ən/",
+          "zh": "位置；排名；地位"
+        },
+        "positive": {
+          "pos": "形容詞",
+          "ipa": "/ˈpɒz.ə.tɪv/",
+          "zh": "正面的；積極的"
+        },
+        "programme": {
+          "pos": "名詞",
+          "ipa": "/ˈprəʊ.ɡræm/",
+          "zh": "節目（英式拼法，美式為 program）"
+        },
+        "program": {
+          "pos": "名詞",
+          "ipa": "/ˈprəʊ.ɡræm/",
+          "zh": "節目（美式拼法）"
+        },
+        "reached": {
+          "pos": "動詞",
+          "ipa": "/riːtʃt/",
+          "zh": "達到；抵達（reach 的過去分詞）"
+        },
+        "read": {
+          "pos": "動詞",
+          "ipa": "/red/",
+          "zh": "讀過（read 的過去分詞，讀作 /red/）"
+        },
+        "really": {
+          "pos": "副詞",
+          "ipa": "/ˈrɪə.li/",
+          "zh": "非常；真的"
+        },
+        "related": {
+          "pos": "形容詞",
+          "ipa": "/rɪˈleɪ.tɪd/",
+          "zh": "相關的；有關聯的"
+        },
+        "releases": {
+          "pos": "名詞",
+          "ipa": "/rɪˈliː.sɪz/",
+          "zh": "發行作品；新發行的專輯／電影（複數）"
+        },
+        "restaurants": {
+          "pos": "名詞",
+          "ipa": "/ˈres.trɒnts/",
+          "zh": "餐廳（複數）"
+        },
+        "said": {
+          "pos": "動詞",
+          "ipa": "/sed/",
+          "zh": "說了（say 的過去式）"
+        },
+        "same": {
+          "pos": "形容詞",
+          "ipa": "/seɪm/",
+          "zh": "相同的；一樣的"
+        },
+        "say": {
+          "pos": "動詞",
+          "ipa": "/seɪ/",
+          "zh": "說；表達"
+        },
+        "saying": {
+          "pos": "動詞",
+          "ipa": "/ˈseɪ.ɪŋ/",
+          "zh": "說出（say 的動名詞／現在分詞）"
+        },
+        "see": {
+          "pos": "動詞",
+          "ipa": "/siː/",
+          "zh": "看（電影）；明白（I see）"
+        },
+        "seem": {
+          "pos": "動詞",
+          "ipa": "/siːm/",
+          "zh": "似乎；看起來"
+        },
+        "sense": {
+          "pos": "名詞",
+          "ipa": "/sens/",
+          "zh": "道理、意義（makes sense）"
+        },
+        "simply": {
+          "pos": "副詞",
+          "ipa": "/ˈsɪm.pli/",
+          "zh": "只要；直接；單純地"
+        },
+        "so": {
+          "pos": "副/連",
+          "ipa": "/səʊ/",
+          "zh": "所以；因此；以便"
+        },
+        "some": {
+          "pos": "限定詞",
+          "ipa": "/sʌm/",
+          "zh": "一些"
+        },
+        "something": {
+          "pos": "代名詞",
+          "ipa": "/ˈsʌm.θɪŋ/",
+          "zh": "某事物；某個說法"
+        },
+        "sometimes": {
+          "pos": "副詞",
+          "ipa": "/ˈsʌm.taɪmz/",
+          "zh": "有時候"
+        },
+        "speak": {
+          "pos": "動詞",
+          "ipa": "/spiːk/",
+          "zh": "說；講（語言）"
+        },
+        "speakers": {
+          "pos": "名詞",
+          "ipa": "/ˈspiː.kərz/",
+          "zh": "說話者；使用者（複數）"
+        },
+        "spent": {
+          "pos": "動詞",
+          "ipa": "/spent/",
+          "zh": "度過、花費時間（spend 的過去式）"
+        },
+        "spider": {
+          "pos": "名詞",
+          "ipa": "/ˈspaɪ.dər/",
+          "zh": "蜘蛛（Spider-Man《蜘蛛人》）"
+        },
+        "suggests": {
+          "pos": "動詞",
+          "ipa": "/səˈdʒests/",
+          "zh": "暗示；表示（suggest 的第三人稱單數）"
+        },
+        "talking": {
+          "pos": "動詞",
+          "ipa": "/ˈtɔː.kɪŋ/",
+          "zh": "正在談論（talk 的現在分詞）"
+        },
+        "ten": {
+          "pos": "數詞",
+          "ipa": "/ten/",
+          "zh": "十"
+        },
+        "that": {
+          "pos": "代/連/限定",
+          "ipa": "/ðæt/",
+          "zh": "那個；引導子句"
+        },
+        "that's": {
+          "pos": "縮寫",
+          "ipa": "/ðæts/",
+          "zh": "那是；就是（that is 的縮寫）"
+        },
+        "the": {
+          "pos": "定冠詞",
+          "ipa": "/ðə/",
+          "zh": "這；那（特指）"
+        },
+        "them": {
+          "pos": "代名詞",
+          "ipa": "/ðem/",
+          "zh": "它們；他們（受格）"
+        },
+        "there": {
+          "pos": "副詞",
+          "ipa": "/ðeər/",
+          "zh": "那裡（up there）"
+        },
+        "there's": {
+          "pos": "縮寫",
+          "ipa": "/ðeəz/",
+          "zh": "有（there is 的縮寫）"
+        },
+        "things": {
+          "pos": "名詞",
+          "ipa": "/θɪŋz/",
+          "zh": "事物；東西（複數）"
+        },
+        "think": {
+          "pos": "動詞",
+          "ipa": "/θɪŋk/",
+          "zh": "認為；覺得"
+        },
+        "this": {
+          "pos": "限定詞",
+          "ipa": "/ðɪs/",
+          "zh": "這個"
+        },
+        "time": {
+          "pos": "名詞",
+          "ipa": "/taɪm/",
+          "zh": "次；時間"
+        },
+        "to": {
+          "pos": "介/不定詞",
+          "ipa": "/tuː/",
+          "zh": "去；往；（不定詞標記）"
+        },
+        "today": {
+          "pos": "副詞",
+          "ipa": "/təˈdeɪ/",
+          "zh": "今天"
+        },
+        "too": {
+          "pos": "副詞",
+          "ipa": "/tuː/",
+          "zh": "也"
+        },
+        "top": {
+          "pos": "形容詞",
+          "ipa": "/tɒp/",
+          "zh": "頂尖的；前幾名的（top ten）"
+        },
+        "travelled": {
+          "pos": "動詞",
+          "ipa": "/ˈtræv.əld/",
+          "zh": "旅遊過（travel 的過去分詞，英式拼法）"
+        },
+        "traveled": {
+          "pos": "動詞",
+          "ipa": "/ˈtræv.əld/",
+          "zh": "旅遊過（美式拼法）"
+        },
+        "up": {
+          "pos": "副詞",
+          "ipa": "/ʌp/",
+          "zh": "向上；在高處（up there）"
+        },
+        "us": {
+          "pos": "代名詞",
+          "ipa": "/ʌs/",
+          "zh": "我們（受格）"
+        },
+        "use": {
+          "pos": "動詞",
+          "ipa": "/juːz/",
+          "zh": "使用；運用"
+        },
+        "used": {
+          "pos": "動詞",
+          "ipa": "/juːzd/",
+          "zh": "被使用（use 的過去分詞）"
+        },
+        "usually": {
+          "pos": "副詞",
+          "ipa": "/ˈjuː.ʒu.ə.li/",
+          "zh": "通常；一般來說"
+        },
+        "very": {
+          "pos": "副詞",
+          "ipa": "/ˈver.i/",
+          "zh": "非常；很"
+        },
+        "waiting": {
+          "pos": "動詞",
+          "ipa": "/ˈweɪ.tɪŋ/",
+          "zh": "一直在等待（wait 的現在分詞）"
+        },
+        "we": {
+          "pos": "代名詞",
+          "ipa": "/wiː/",
+          "zh": "我們"
+        },
+        "we're": {
+          "pos": "縮寫",
+          "ipa": "/wɪər/",
+          "zh": "我們正在（we are 的縮寫）"
+        },
+        "week": {
+          "pos": "名詞",
+          "ipa": "/wiːk/",
+          "zh": "一週；星期"
+        },
+        "weekend": {
+          "pos": "名詞",
+          "ipa": "/ˌwiːkˈend/",
+          "zh": "週末"
+        },
+        "welcome": {
+          "pos": "感嘆/動",
+          "ipa": "/ˈwel.kəm/",
+          "zh": "歡迎"
+        },
+        "well": {
+          "pos": "感嘆詞",
+          "ipa": "/wel/",
+          "zh": "嗯；這個嘛；那麼"
+        },
+        "went": {
+          "pos": "動詞",
+          "ipa": "/went/",
+          "zh": "去了（go 的過去式）"
+        },
+        "what": {
+          "pos": "疑問/關代",
+          "ipa": "/wɒt/",
+          "zh": "什麼；所……的"
+        },
+        "when": {
+          "pos": "連接詞",
+          "ipa": "/wen/",
+          "zh": "當……的時候"
+        },
+        "where": {
+          "pos": "關係副詞",
+          "ipa": "/weər/",
+          "zh": "在……的地方"
+        },
+        "whether": {
+          "pos": "連接詞",
+          "ipa": "/ˈweð.ər/",
+          "zh": "無論；不管……還是……"
+        },
+        "which": {
+          "pos": "關係代名詞",
+          "ipa": "/wɪtʃ/",
+          "zh": "這（指代前述說法）"
+        },
+        "with": {
+          "pos": "介系詞",
+          "ipa": "/wɪð/",
+          "zh": "與；和……一起"
+        },
+        "without": {
+          "pos": "介系詞",
+          "ipa": "/wɪˈðaʊt/",
+          "zh": "沒有；不需"
+        },
+        "world": {
+          "pos": "名詞",
+          "ipa": "/wɜːld/",
+          "zh": "世界"
+        },
+        "worst": {
+          "pos": "形容詞",
+          "ipa": "/wɜːst/",
+          "zh": "最糟糕的；最差的（bad 的最高級）"
+        },
+        "wouldn't": {
+          "pos": "縮寫",
+          "ipa": "/ˈwʊd.ənt/",
+          "zh": "不會（would not 的縮寫）"
+        },
+        "yes": {
+          "pos": "副詞",
+          "ipa": "/jes/",
+          "zh": "是的；沒錯"
+        },
+        "yesterday": {
+          "pos": "副詞",
+          "ipa": "/ˈjes.tə.deɪ/",
+          "zh": "昨天"
+        },
+        "you": {
+          "pos": "代名詞",
+          "ipa": "/juː/",
+          "zh": "你；你們"
+        },
+        "your": {
+          "pos": "所有格",
+          "ipa": "/jɔːr/",
+          "zh": "你的；你們的"
+        }
+      }
+    },
     {
       "id": "20261130-bbc-tews-give-someone-a-break",
       "createdAt": "2026-12-10T17:58:00-08:00",
