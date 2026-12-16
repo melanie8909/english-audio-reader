@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T05:12:32.953Z",
+  "updatedAt": "2026-12-16T05:13:03.817Z",
   "vocab": [
+    {
+      "word": "that's it",
+      "ipa": "/ðæts ɪt/",
+      "zh": "就到這裡；結束了；就是這樣",
+      "updatedAt": "2026-12-16T05:13:02.882Z"
+    },
     {
       "word": "Exactly",
       "ipa": "/ɪɡˈzækt.li/",
