@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T08:20:16.709Z",
+  "updatedAt": "2026-12-16T08:20:25.961Z",
   "vocab": [
-    {
-      "word": "programme",
-      "ipa": "/ˈprəʊ.ɡræm/",
-      "zh": "節目（英式拼法，美式為 program）",
-      "updatedAt": "2026-12-16T05:13:14.377Z"
-    },
     {
       "word": "that's it",
       "ipa": "/ðæts ɪt/",
@@ -58,6 +52,7 @@
     }
   ],
   "deleted": {
+    "programme": "2026-12-16T08:20:25.050Z",
     "whether": "2026-12-16T08:20:15.735Z",
     "particularl": "2026-12-16T00:51:13.721Z"
   }
