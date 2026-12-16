@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T00:51:10.439Z",
+  "updatedAt": "2026-12-16T00:51:14.668Z",
   "vocab": [
-    {
-      "word": "particularl",
-      "ipa": "",
-      "zh": "特別是",
-      "updatedAt": "2026-12-16T00:51:09.491Z"
-    },
     {
       "word": "criticise",
       "ipa": "/ˈkrɪt.ɪ.saɪz/",
@@ -15,5 +9,7 @@
       "updatedAt": "2026-01-01T00:00:00.000Z"
     }
   ],
-  "deleted": {}
+  "deleted": {
+    "particularl": "2026-12-16T00:51:13.721Z"
+  }
 }
