@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T05:10:36.447Z",
+  "updatedAt": "2026-12-16T05:11:44.446Z",
   "vocab": [
+    {
+      "word": "among",
+      "ipa": "/əˈmʌŋ/",
+      "zh": "在……之中（三者以上）",
+      "updatedAt": "2026-12-16T05:11:43.509Z"
+    },
     {
       "word": "suggests",
       "ipa": "/səˈdʒests/",
