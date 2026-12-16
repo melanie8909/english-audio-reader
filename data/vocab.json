@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T05:11:44.446Z",
+  "updatedAt": "2026-12-16T05:12:07.145Z",
   "vocab": [
+    {
+      "word": "whether",
+      "ipa": "/ˈweð.ər/",
+      "zh": "無論；不管……還是……",
+      "updatedAt": "2026-12-16T05:12:06.217Z"
+    },
     {
       "word": "among",
       "ipa": "/əˈmʌŋ/",
