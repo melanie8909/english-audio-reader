@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T01:30:00-08:00",
+  "updatedAt": "2026-12-16T00:56:54.930Z",
   "episodes": [
     {
       "id": "20261214-bbc-tews-up-there",
@@ -23,14 +23,18 @@
           "highlights": [
             "The English We Speak",
             "so that"
-          ]
+          ],
+          "start": 0,
+          "end": 10.5
         },
         {
           "id": "ep3-line-2",
           "speaker": "Neil",
           "en": "And I'm Neil.",
           "zh": "我是 Neil。",
-          "highlights": []
+          "highlights": [],
+          "start": 10.5,
+          "end": 11.8
         },
         {
           "id": "ep3-line-3",
@@ -39,7 +43,9 @@
           "zh": "你今天看起來好興奮喔！喔，你週末去看電影了，對吧？",
           "highlights": [
             "at the weekend"
-          ]
+          ],
+          "start": 11.8,
+          "end": 17
         },
         {
           "id": "ep3-line-4",
@@ -51,7 +57,9 @@
             "have to say",
             "up there with",
             "top ten"
-          ]
+          ],
+          "start": 17,
+          "end": 28
         },
         {
           "id": "ep3-line-5",
@@ -61,7 +69,9 @@
           "highlights": [
             "up there",
             "one of the best"
-          ]
+          ],
+          "start": 28,
+          "end": 34
         },
         {
           "id": "ep3-line-6",
@@ -73,7 +83,9 @@
             "high level",
             "up there with",
             "one of the best"
-          ]
+          ],
+          "start": 34,
+          "end": 47.4
         },
         {
           "id": "ep3-line-7",
@@ -82,7 +94,9 @@
           "zh": "而且不一定要用在電影上，對吧？",
           "highlights": [
             "doesn't have to"
-          ]
+          ],
+          "start": 47.4,
+          "end": 50.4
         },
         {
           "id": "ep3-line-8",
@@ -92,7 +106,9 @@
           "highlights": [
             "Not at all",
             "a lot"
-          ]
+          ],
+          "start": 50.4,
+          "end": 62
         },
         {
           "id": "ep3-line-9",
@@ -102,7 +118,9 @@
           "highlights": [
             "I see",
             "up there"
-          ]
+          ],
+          "start": 62,
+          "end": 65.5
         },
         {
           "id": "ep3-line-10",
@@ -112,7 +130,9 @@
           "zh": "「這不是我讀過最棒的書，但絕對名列前茅。」",
           "highlights": [
             "up there"
-          ]
+          ],
+          "start": 68.8,
+          "end": 72.8
         },
         {
           "id": "ep3-line-11",
@@ -122,7 +142,9 @@
           "zh": "「我在加勒比海度過的那一週——絕對堪稱我人生中最棒的體驗之一。」",
           "highlights": [
             "up there with"
-          ]
+          ],
+          "start": 72.8,
+          "end": 79
         },
         {
           "id": "ep3-line-12",
@@ -132,7 +154,9 @@
           "zh": "「我超愛那位演員，我覺得他完全排得進我最喜歡的演員之列。」",
           "highlights": [
             "up there with"
-          ]
+          ],
+          "start": 79,
+          "end": 82.8
         },
         {
           "id": "ep3-line-13",
@@ -142,7 +166,9 @@
           "highlights": [
             "up there",
             "compared with"
-          ]
+          ],
+          "start": 86.5,
+          "end": 92.5
         },
         {
           "id": "ep3-line-14",
@@ -153,7 +179,9 @@
             "up there",
             "For example",
             "at the moment"
-          ]
+          ],
+          "start": 92.5,
+          "end": 106.5
         },
         {
           "id": "ep3-line-15",
@@ -164,7 +192,9 @@
             "agree with",
             "up there",
             "down there"
-          ]
+          ],
+          "start": 106.5,
+          "end": 113.8
         },
         {
           "id": "ep3-line-16",
@@ -175,7 +205,9 @@
             "up there with the worst",
             "For example",
             "makes sense"
-          ]
+          ],
+          "start": 113.8,
+          "end": 134
         },
         {
           "id": "ep3-line-17",
@@ -186,14 +218,18 @@
             "up there",
             "among the best",
             "among the worst"
-          ]
+          ],
+          "start": 134,
+          "end": 144.4
         },
         {
           "id": "ep3-line-18",
           "speaker": "Neil",
           "en": "Exactly.",
           "zh": "完全正確。",
-          "highlights": []
+          "highlights": [],
+          "start": 144.4,
+          "end": 145.6
         },
         {
           "id": "ep3-line-19",
@@ -204,14 +240,18 @@
             "up there with",
             "that's it",
             "next time"
-          ]
+          ],
+          "start": 145.6,
+          "end": 157
         },
         {
           "id": "ep3-line-20",
           "speaker": "Neil",
           "en": "Goodbye.",
           "zh": "再見。",
-          "highlights": []
+          "highlights": [],
+          "start": 157,
+          "end": 159
         }
       ],
       "keyExpressions": [
@@ -1337,14 +1377,18 @@
           "highlights": [
             "The English We Speak",
             "so that"
-          ]
+          ],
+          "start": 0,
+          "end": 10.6
         },
         {
           "id": "ep2-line-2",
           "speaker": "Phil",
           "en": "And I'm Phil.",
           "zh": "我是 Phil。",
-          "highlights": []
+          "highlights": [],
+          "start": 10.6,
+          "end": 11.8
         },
         {
           "id": "ep2-line-3",
@@ -1353,7 +1397,9 @@
           "zh": "你看起來有點不太開心耶。",
           "highlights": [
             "a bit"
-          ]
+          ],
+          "start": 11.8,
+          "end": 13.8
         },
         {
           "id": "ep2-line-4",
@@ -1362,7 +1408,9 @@
           "zh": "對啊，我一直試著每週去健身房五次，但我實在做不到，我太累了。",
           "highlights": [
             "go to the gym"
-          ]
+          ],
+          "start": 13.8,
+          "end": 21
         },
         {
           "id": "ep2-line-5",
@@ -1372,7 +1420,9 @@
           "highlights": [
             "too many",
             "give yourself a break"
-          ]
+          ],
+          "start": 21,
+          "end": 25.8
         },
         {
           "id": "ep2-line-6",
@@ -1382,7 +1432,9 @@
           "highlights": [
             "give myself a break",
             "take a break"
-          ]
+          ],
+          "start": 25.8,
+          "end": 30.2
         },
         {
           "id": "ep2-line-7",
@@ -1392,7 +1444,9 @@
           "highlights": [
             "Give yourself a break",
             "hard on yourself"
-          ]
+          ],
+          "start": 30.2,
+          "end": 39.2
         },
         {
           "id": "ep2-line-8",
@@ -1405,7 +1459,9 @@
             "give me a break",
             "all about",
             "being hard on"
-          ]
+          ],
+          "start": 39.2,
+          "end": 46.2
         },
         {
           "id": "ep2-line-9",
@@ -1414,7 +1470,9 @@
           "zh": "我們來聽聽更多使用「give someone a break」這個表達方式的例句吧。",
           "highlights": [
             "give someone a break"
-          ]
+          ],
+          "start": 46.2,
+          "end": 50.4
         },
         {
           "id": "ep2-line-10",
@@ -1426,7 +1484,9 @@
             "stressed about",
             "give themselves a break",
             "takes time"
-          ]
+          ],
+          "start": 53.8,
+          "end": 62.6
         },
         {
           "id": "ep2-line-11",
@@ -1438,7 +1498,9 @@
             "all over",
             "stressed out",
             "give myself a break"
-          ]
+          ],
+          "start": 62.6,
+          "end": 74.6
         },
         {
           "id": "ep2-line-12",
@@ -1450,7 +1512,9 @@
             "give her a break",
             "a bit",
             "at the moment"
-          ]
+          ],
+          "start": 74.6,
+          "end": 80.6
         },
         {
           "id": "ep2-line-13",
@@ -1460,7 +1524,9 @@
           "highlights": [
             "give someone a break",
             "hard on"
-          ]
+          ],
+          "start": 84,
+          "end": 89.6
         },
         {
           "id": "ep2-line-14",
@@ -1470,7 +1536,9 @@
           "highlights": [
             "Of course",
             "time off"
-          ]
+          ],
+          "start": 89.6,
+          "end": 95
         },
         {
           "id": "ep2-line-15",
@@ -1482,14 +1550,18 @@
             "give yourself a break",
             "hard on yourself",
             "See you next time"
-          ]
+          ],
+          "start": 95,
+          "end": 109.6
         },
         {
           "id": "ep2-line-16",
           "speaker": "Phil",
           "en": "Bye!",
           "zh": "掰掰！",
-          "highlights": []
+          "highlights": [],
+          "start": 109.6,
+          "end": 111.5
         }
       ],
       "keyExpressions": [
@@ -2415,21 +2487,27 @@
           "highlights": [
             "The English We Speak",
             "so that"
-          ]
+          ],
+          "start": 0,
+          "end": 10.2
         },
         {
           "id": "line-2",
           "speaker": "Neil",
           "en": "And I'm Neil.",
           "zh": "我是 Neil。",
-          "highlights": []
+          "highlights": [],
+          "start": 10.2,
+          "end": 11.2
         },
         {
           "id": "line-3",
           "speaker": "Feifei",
           "en": "How are you, Neil?",
           "zh": "你好嗎，Neil？",
-          "highlights": []
+          "highlights": [],
+          "start": 11.2,
+          "end": 12.6
         },
         {
           "id": "line-4",
@@ -2439,14 +2517,18 @@
           "highlights": [
             "itching to",
             "for a while now"
-          ]
+          ],
+          "start": 12.6,
+          "end": 25
         },
         {
           "id": "line-5",
           "speaker": "Feifei",
           "en": "Oh, that will be fun! But Neil, isn't your itching uncomfortable?",
           "zh": "喔，那一定很好玩！不過 Neil，你發癢不會覺得不舒服嗎？",
-          "highlights": []
+          "highlights": [],
+          "start": 25,
+          "end": 30.8
         },
         {
           "id": "line-6",
@@ -2456,7 +2538,9 @@
           "highlights": [
             "physical itch",
             "itching to do something"
-          ]
+          ],
+          "start": 30.8,
+          "end": 40.3
         },
         {
           "id": "line-7",
@@ -2466,7 +2550,9 @@
           "highlights": [
             "I see",
             "rather than"
-          ]
+          ],
+          "start": 40.3,
+          "end": 46.2
         },
         {
           "id": "line-8",
@@ -2476,7 +2562,9 @@
           "highlights": [
             "had an itch to",
             "for a while"
-          ]
+          ],
+          "start": 46.2,
+          "end": 53
         },
         {
           "id": "line-9",
@@ -2485,7 +2573,9 @@
           "zh": "好，我們來聽聽更多「itching to do something」的例句。",
           "highlights": [
             "itching to do something"
-          ]
+          ],
+          "start": 53,
+          "end": 57.6
         },
         {
           "id": "line-10",
@@ -2496,7 +2586,9 @@
           "highlights": [
             "itching to",
             "get out of"
-          ]
+          ],
+          "start": 60.8,
+          "end": 65.2
         },
         {
           "id": "line-11",
@@ -2507,7 +2599,9 @@
           "highlights": [
             "itching to",
             "get outside"
-          ]
+          ],
+          "start": 65.2,
+          "end": 69.8
         },
         {
           "id": "line-12",
@@ -2517,7 +2611,9 @@
           "zh": "「我朋友剛生了寶寶，我迫不及待想去看她，並看看小寶寶。」",
           "highlights": [
             "itching to"
-          ]
+          ],
+          "start": 69.8,
+          "end": 74.6
         },
         {
           "id": "line-13",
@@ -2526,7 +2622,9 @@
           "zh": "Neil，關於這個說法，還有什麼其他我們需要知道的嗎？",
           "highlights": [
             "anything else"
-          ]
+          ],
+          "start": 78,
+          "end": 82
         },
         {
           "id": "line-14",
@@ -2537,7 +2635,9 @@
             "just like",
             "scratch a metaphorical itch",
             "scratched my itch"
-          ]
+          ],
+          "start": 82,
+          "end": 97
         },
         {
           "id": "line-15",
@@ -2546,7 +2646,9 @@
           "zh": "啊哈，所以「to scratch an itch」就是去做你非常想做的事（一償宿願／過癮）。",
           "highlights": [
             "to scratch an itch"
-          ]
+          ],
+          "start": 97,
+          "end": 102
         },
         {
           "id": "line-16",
@@ -2560,7 +2662,9 @@
             "at this moment",
             "present simple",
             "have an itch to do something"
-          ]
+          ],
+          "start": 102,
+          "end": 118
         },
         {
           "id": "line-17",
@@ -2572,7 +2676,9 @@
             "right now",
             "present simple",
             "generally true"
-          ]
+          ],
+          "start": 118,
+          "end": 126.8
         },
         {
           "id": "line-18",
@@ -2581,7 +2687,9 @@
           "zh": "完全正確。希望我們的聽眾已經滿足了渴望，學會這個新片語。",
           "highlights": [
             "scratched their itch"
-          ]
+          ],
+          "start": 126.8,
+          "end": 131.6
         },
         {
           "id": "line-19",
@@ -2592,14 +2700,18 @@
             "I hope so too",
             "next time",
             "Bye for now"
-          ]
+          ],
+          "start": 131.6,
+          "end": 137
         },
         {
           "id": "line-20",
           "speaker": "Neil",
           "en": "Goodbye.",
           "zh": "再見。",
-          "highlights": []
+          "highlights": [],
+          "start": 137,
+          "end": 139
         }
       ],
       "keyExpressions": [

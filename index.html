@@ -474,12 +474,88 @@
     /* Transcript Lines */
     .line-card {
       padding: 16px;
-      transition: background-color 0.2s ease, border-color 0.2s ease;
+      transition: background-color 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
     }
 
     .line-card.speaking {
       background: color-mix(in srgb, var(--primary) 8%, var(--surface));
       border-color: color-mix(in srgb, var(--primary) 50%, var(--border));
+    }
+
+    .line-card.audio-active {
+      background: color-mix(in srgb, var(--primary) 13%, var(--surface));
+      border-color: color-mix(in srgb, var(--primary) 60%, var(--border));
+      box-shadow: inset 4px 0 0 0 var(--primary), 0 6px 18px -8px color-mix(in srgb, var(--primary) 30%, transparent);
+    }
+
+    .line-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .time-seek-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 7px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11.5px;
+      line-height: 1.4;
+      transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .time-seek-btn:hover {
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .line-card.audio-active .time-seek-btn {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: var(--primary-fg);
+    }
+
+    .playing-pill {
+      display: none;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--primary);
+      background: color-mix(in srgb, var(--primary) 14%, var(--surface));
+    }
+
+    .line-card.audio-active .playing-pill {
+      display: inline-flex;
+    }
+
+    .audio-follow-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 11.5px;
+      color: var(--muted);
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+    }
+
+    .audio-follow-label input {
+      accent-color: var(--primary);
+      margin: 0;
+      cursor: pointer;
+    }
+
+    .audio-bar.minimized .audio-follow-label {
+      display: none;
     }
 
     .line-row {
@@ -1388,6 +1464,10 @@
         <span id="audio-player-title" class="audio-title">原音音檔</span>
       </div>
       <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
+        <label class="audio-follow-label" title="原音播放時自動捲動到目前段落">
+          <input id="toggle-auto-scroll" type="checkbox" checked />
+          <span>自動跟隨</span>
+        </label>
         <span class="kbd-hint"><kbd>Space</kbd> 播放／暫停</span>
         <button id="btn-audio-minimize" type="button" class="mini-btn" title="收合／展開播放器">收合</button>
       </div>
@@ -1423,6 +1503,8 @@
       rate: 1.0,
       autoSpeak: false,
       showZh: true,
+      autoScrollAudio: true,
+      activeAudioLineId: null,
       isPlayingAll: false,
       playAllIndex: -1,
       currentPopoverItem: null,
@@ -1456,6 +1538,7 @@
       btnAudioToggle: document.getElementById('btn-audio-toggle'),
       iconAudioToggle: document.getElementById('icon-audio-toggle'),
       btnAudioMinimize: document.getElementById('btn-audio-minimize'),
+      toggleAutoScroll: document.getElementById('toggle-auto-scroll'),
       episodeAudio: document.getElementById('episode-audio'),
       transcriptList: document.getElementById('transcript-list'),
       keyExpressionsSection: document.getElementById('key-expressions-section'),
@@ -2331,12 +2414,106 @@
       }
     }
 
+    function formatTimestamp(sec) {
+      if (typeof sec !== 'number' || Number.isNaN(sec) || sec < 0) return '';
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
+
+    function clearAudioHighlight() {
+      if (state.activeAudioLineId) {
+        const prev = document.getElementById(state.activeAudioLineId);
+        if (prev) prev.classList.remove('audio-active');
+        state.activeAudioLineId = null;
+      }
+      document.querySelectorAll('.line-card.audio-active').forEach(n => n.classList.remove('audio-active'));
+    }
+
+    function findActiveAudioLineId(currentTime) {
+      const ep = getActiveEpisode();
+      const lines = ep?.transcript || [];
+      if (!lines.length || Number.isNaN(currentTime)) return null;
+
+      const hasExplicit = lines.some(l => typeof l.start === 'number' && typeof l.end === 'number');
+      if (hasExplicit) {
+        for (const line of lines) {
+          if (typeof line.start === 'number' && typeof line.end === 'number') {
+            if (currentTime >= line.start && currentTime < line.end) {
+              return line.id;
+            }
+          }
+        }
+        return null;
+      }
+
+      // Proportional fallback for imported episodes without explicit timestamps
+      const dur = el.episodeAudio?.duration;
+      if (!dur || !Number.isFinite(dur) || dur <= 0) return null;
+      const weights = lines.map(l => Math.max(12, (l.en || '').length));
+      const total = weights.reduce((a, b) => a + b, 0);
+      let acc = 0;
+      for (let i = 0; i < lines.length; i++) {
+        const start = (acc / total) * dur;
+        acc += weights[i];
+        const end = (acc / total) * dur;
+        if (currentTime >= start && (currentTime < end || i === lines.length - 1)) {
+          return lines[i].id;
+        }
+      }
+      return null;
+    }
+
+    function syncAudioHighlight(forceScroll = false) {
+      if (!el.episodeAudio || !el.episodeAudio.getAttribute('src')) return;
+      if (el.episodeAudio.ended) {
+        clearAudioHighlight();
+        return;
+      }
+      const nextId = findActiveAudioLineId(el.episodeAudio.currentTime);
+      if (nextId === state.activeAudioLineId) return;
+
+      if (state.activeAudioLineId) {
+        document.getElementById(state.activeAudioLineId)?.classList.remove('audio-active');
+      }
+      state.activeAudioLineId = nextId;
+
+      if (nextId) {
+        const card = document.getElementById(nextId);
+        if (card) {
+          card.classList.add('audio-active');
+          const shouldScroll = (forceScroll || state.autoScrollAudio) && state.mode === 'transcript' && !el.episodeAudio.paused;
+          if (shouldScroll) {
+            card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        }
+      }
+    }
+
+    function seekOriginalAudioTo(seconds) {
+      if (!el.episodeAudio || !el.episodeAudio.getAttribute('src')) return;
+      if (typeof seconds !== 'number' || Number.isNaN(seconds)) return;
+      stopSpeaking();
+      const applySeekAndPlay = () => {
+        try { el.episodeAudio.currentTime = Math.max(0, seconds + 0.02); } catch (_) {}
+        el.episodeAudio.play().catch(() => {});
+        syncAudioHighlight(false);
+      };
+      if (el.episodeAudio.readyState >= 1) {
+        applySeekAndPlay();
+      } else {
+        el.episodeAudio.addEventListener('loadedmetadata', applySeekAndPlay, { once: true });
+        el.episodeAudio.load();
+      }
+    }
+
     function renderAudioPlayer() {
       const ep = getActiveEpisode();
       if (ep?.audioUrl) {
         const currentSrc = el.episodeAudio.getAttribute('src');
         if (currentSrc !== ep.audioUrl) {
           el.episodeAudio.pause();
+          clearAudioHighlight();
           el.episodeAudio.setAttribute('src', ep.audioUrl);
         }
         el.audioPlayerTitle.textContent = `原音 · ${ep.title || '音檔'}`;
@@ -2345,6 +2522,7 @@
         updateAudioToggleUI();
       } else {
         el.episodeAudio.pause();
+        clearAudioHighlight();
         el.episodeAudio.removeAttribute('src');
         el.audioPlayerCard.classList.add('hidden');
         document.body.classList.remove('has-floating-audio');
@@ -2376,6 +2554,7 @@
         return;
       }
 
+      const hasAudio = Boolean(ep?.audioUrl);
       const speakersSeen = [];
       el.transcriptList.innerHTML = lines.map(item => {
         if (item.speaker && !item.isExample && !speakersSeen.includes(item.speaker)) {
@@ -2392,15 +2571,29 @@
           ? `<span class="${badgeClass}">${escapeHtml(item.speaker)}</span>`
           : '';
 
+        const timeHtml = (hasAudio && typeof item.start === 'number')
+          ? `<button type="button" class="time-seek-btn" data-seek-line="${item.start}" title="從 ${formatTimestamp(item.start)} 播放原音" aria-label="從 ${formatTimestamp(item.start)} 播放原音">▶ ${formatTimestamp(item.start)}</button>`
+          : '';
+
+        const playingPill = hasAudio
+          ? `<span class="playing-pill"><span class="wave" style="height: 10px;"><span class="wave-bar" style="height: 10px;"></span><span class="wave-bar" style="height: 10px;"></span><span class="wave-bar" style="height: 10px;"></span></span>原音播放中</span>`
+          : '';
+
+        const metaRow = (speakerHtml || timeHtml || playingPill)
+          ? `<div class="line-meta-row">${speakerHtml}${timeHtml}${playingPill}</div>`
+          : '';
+
+        const activeClass = state.activeAudioLineId === item.id ? ' audio-active' : '';
+
         return `
-          <article id="${escapeHtml(item.id)}" class="card line-card">
+          <article id="${escapeHtml(item.id)}" class="card line-card${activeClass}">
             <div class="line-row">
               <div class="line-body">
-                ${speakerHtml}
+                ${metaRow}
                 <p class="readable-text">${formatEnglishWithHighlights(item.en, item.highlights)}</p>
                 <p class="zh-line ${state.showZh ? '' : 'hidden'}">${escapeHtml(item.zh)}</p>
               </div>
-              <button type="button" class="icon-btn" data-speak-line="${escapeHtml(item.id)}" title="朗讀這一句" aria-label="朗讀這一句">
+              <button type="button" class="icon-btn" data-speak-line="${escapeHtml(item.id)}" title="TTS 朗讀這一句" aria-label="TTS 朗讀這一句">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5zM15.54 8.46a5 5 0 010 7.07"/>
                 </svg>
@@ -2831,6 +3024,14 @@
         return;
       }
 
+      const seekBtn = event.target.closest('[data-seek-line]');
+      if (seekBtn) {
+        const sec = parseFloat(seekBtn.getAttribute('data-seek-line'));
+        if (!Number.isNaN(sec)) seekOriginalAudioTo(sec);
+        seekBtn.blur();
+        return;
+      }
+
       const speakLineBtn = event.target.closest('[data-speak-line]');
       if (speakLineBtn) {
         stopSpeaking();
@@ -2937,12 +3138,23 @@
       el.btnAudioMinimize.blur();
     });
 
+    el.toggleAutoScroll.addEventListener('change', (e) => {
+      state.autoScrollAudio = e.target.checked;
+      e.target.blur();
+    });
+
     el.episodeAudio.addEventListener('play', () => {
       stopSpeaking();
       updateAudioToggleUI();
+      syncAudioHighlight(false);
     });
+    el.episodeAudio.addEventListener('timeupdate', () => syncAudioHighlight(false));
+    el.episodeAudio.addEventListener('seeked', () => syncAudioHighlight(false));
     el.episodeAudio.addEventListener('pause', updateAudioToggleUI);
-    el.episodeAudio.addEventListener('ended', updateAudioToggleUI);
+    el.episodeAudio.addEventListener('ended', () => {
+      updateAudioToggleUI();
+      clearAudioHighlight();
+    });
 
     el.btnTheme.addEventListener('click', () => {
       const current = document.documentElement.getAttribute('data-theme') || 'light';
