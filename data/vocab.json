@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T05:12:07.145Z",
+  "updatedAt": "2026-12-16T05:12:32.953Z",
   "vocab": [
+    {
+      "word": "Exactly",
+      "ipa": "/ɪɡˈzækt.li/",
+      "zh": "完全正確；正是如此",
+      "updatedAt": "2026-12-16T05:12:32.077Z"
+    },
     {
       "word": "whether",
       "ipa": "/ˈweð.ər/",
