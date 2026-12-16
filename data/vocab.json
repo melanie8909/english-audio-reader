@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T00:51:14.668Z",
+  "updatedAt": "2026-12-16T00:51:20.853Z",
   "vocab": [
+    {
+      "word": "particularly",
+      "ipa": "/pəˈtɪk.jə.lə.li/",
+      "zh": "特別地；尤其",
+      "updatedAt": "2026-12-16T00:51:19.913Z"
+    },
     {
       "word": "criticise",
       "ipa": "/ˈkrɪt.ɪ.saɪz/",
