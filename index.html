@@ -315,20 +315,125 @@
       font-weight: 600;
     }
 
-    /* Audio Player Bar */
+    /* Floating Audio Player Dock */
+    body.has-floating-audio .container {
+      padding-bottom: 128px;
+    }
+
+    body.has-floating-audio #toast {
+      bottom: 100px;
+    }
+
     .audio-bar {
+      position: fixed;
+      left: 50%;
+      bottom: 16px;
+      transform: translateX(-50%);
+      width: min(780px, calc(100vw - 24px));
+      z-index: 45;
       display: flex;
-      flex-wrap: wrap;
+      flex-direction: column;
+      gap: 8px;
+      padding: 11px 14px;
+      background: color-mix(in srgb, var(--surface) 94%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-xl);
+      transition: width 0.2s ease, transform 0.2s ease, right 0.2s ease;
+    }
+
+    .audio-bar-top {
+      display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      padding: 12px 16px;
+    }
+
+    .audio-bar-info {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .audio-play-btn {
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      border: none;
+      background: var(--primary);
+      color: var(--primary-fg);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: opacity 0.15s ease, transform 0.12s ease;
+    }
+
+    .audio-play-btn:hover {
+      opacity: 0.9;
+    }
+
+    .audio-play-btn:active {
+      transform: scale(0.95);
+    }
+
+    .audio-title {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--fg);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .kbd-hint {
+      display: none;
+      align-items: center;
+      gap: 4px;
+      font-size: 11.5px;
+      color: var(--muted);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 640px) {
+      .kbd-hint {
+        display: inline-flex;
+      }
+    }
+
+    .kbd-hint kbd {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      padding: 1px 6px;
+      border-radius: 5px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--fg);
     }
 
     .audio-bar audio {
-      flex: 1;
-      min-width: 220px;
+      width: 100%;
       height: 36px;
+      display: block;
+    }
+
+    .audio-bar.minimized {
+      left: auto;
+      right: 16px;
+      transform: none;
+      width: auto;
+      max-width: calc(100vw - 32px);
+      padding: 8px 12px;
+    }
+
+    .audio-bar.minimized audio,
+    .audio-bar.minimized .kbd-hint {
+      display: none;
     }
 
     /* Main Grid */
@@ -1065,12 +1170,6 @@
       <main class="stack">
         <!-- Panel 1: Active Episode Transcript -->
         <section id="panel-transcript" aria-labelledby="tab-transcript" class="stack">
-          <!-- Optional Original Audio Player -->
-          <div id="audio-player-card" class="card audio-bar hidden">
-            <div style="font-size: 12px; font-weight: 500; color: var(--muted); white-space: nowrap;">原音音檔</div>
-            <audio id="episode-audio" controls preload="none"></audio>
-          </div>
-
           <div id="transcript-list" class="stack"></div>
 
           <!-- Key Expressions Summary -->
@@ -1277,6 +1376,25 @@
     </div>
   </div>
 
+  <!-- Floating Original Audio Player Dock -->
+  <div id="audio-player-card" class="audio-bar hidden" role="region" aria-label="原音音檔播放器">
+    <div class="audio-bar-top">
+      <div class="audio-bar-info">
+        <button id="btn-audio-toggle" type="button" class="audio-play-btn" title="播放／暫停原音（空白鍵）" aria-label="播放原音">
+          <svg id="icon-audio-toggle" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </button>
+        <span id="audio-player-title" class="audio-title">原音音檔</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
+        <span class="kbd-hint"><kbd>Space</kbd> 播放／暫停</span>
+        <button id="btn-audio-minimize" type="button" class="mini-btn" title="收合／展開播放器">收合</button>
+      </div>
+    </div>
+    <audio id="episode-audio" controls preload="metadata"></audio>
+  </div>
+
   <!-- Toast -->
   <div id="toast" role="status" aria-live="polite"></div>
 
@@ -1334,6 +1452,10 @@
       panelLibrary: document.getElementById('panel-library'),
       panelCustom: document.getElementById('panel-custom'),
       audioPlayerCard: document.getElementById('audio-player-card'),
+      audioPlayerTitle: document.getElementById('audio-player-title'),
+      btnAudioToggle: document.getElementById('btn-audio-toggle'),
+      iconAudioToggle: document.getElementById('icon-audio-toggle'),
+      btnAudioMinimize: document.getElementById('btn-audio-minimize'),
       episodeAudio: document.getElementById('episode-audio'),
       transcriptList: document.getElementById('transcript-list'),
       keyExpressionsSection: document.getElementById('key-expressions-section'),
@@ -1962,6 +2084,9 @@
         stopSpeaking();
         return;
       }
+      if (el.episodeAudio && !el.episodeAudio.paused) {
+        el.episodeAudio.pause();
+      }
       if (state.mode === 'library') switchMode('transcript');
 
       const active = getActiveEpisode();
@@ -2185,14 +2310,45 @@
       updateVoiceBadge();
     }
 
+    function updateAudioToggleUI() {
+      const playing = el.episodeAudio && !el.episodeAudio.paused && !el.episodeAudio.ended;
+      el.btnAudioToggle.setAttribute('aria-label', playing ? '暫停原音' : '播放原音');
+      el.iconAudioToggle.innerHTML = playing
+        ? '<rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/>'
+        : '<path d="M8 5v14l11-7z"/>';
+    }
+
+    function toggleOriginalAudio() {
+      if (!el.episodeAudio || !el.episodeAudio.getAttribute('src')) return;
+      if (el.audioPlayerCard.classList.contains('hidden')) return;
+      if (el.episodeAudio.paused || el.episodeAudio.ended) {
+        stopSpeaking();
+        el.episodeAudio.play().catch(() => {
+          showToast('無法播放音檔，請點擊播放器上的播放按鈕');
+        });
+      } else {
+        el.episodeAudio.pause();
+      }
+    }
+
     function renderAudioPlayer() {
       const ep = getActiveEpisode();
       if (ep?.audioUrl) {
-        el.episodeAudio.src = ep.audioUrl;
+        const currentSrc = el.episodeAudio.getAttribute('src');
+        if (currentSrc !== ep.audioUrl) {
+          el.episodeAudio.pause();
+          el.episodeAudio.setAttribute('src', ep.audioUrl);
+        }
+        el.audioPlayerTitle.textContent = `原音 · ${ep.title || '音檔'}`;
         el.audioPlayerCard.classList.remove('hidden');
+        document.body.classList.add('has-floating-audio');
+        updateAudioToggleUI();
       } else {
+        el.episodeAudio.pause();
         el.episodeAudio.removeAttribute('src');
         el.audioPlayerCard.classList.add('hidden');
+        document.body.classList.remove('has-floating-audio');
+        updateAudioToggleUI();
       }
     }
 
@@ -2756,8 +2912,37 @@
       if (event.key === 'Escape') {
         hidePopover();
         closeSyncModal();
+        return;
+      }
+
+      if (event.code === 'Space' || event.key === ' ') {
+        if (event.ctrlKey || event.metaKey || event.altKey) return;
+        if (!el.syncModal.classList.contains('hidden')) return;
+        if (event.target && event.target.closest('input, textarea, select, [contenteditable="true"]')) return;
+        if (el.audioPlayerCard.classList.contains('hidden') || !el.episodeAudio.getAttribute('src')) return;
+
+        event.preventDefault();
+        toggleOriginalAudio();
       }
     });
+
+    el.btnAudioToggle.addEventListener('click', () => {
+      toggleOriginalAudio();
+      el.btnAudioToggle.blur();
+    });
+
+    el.btnAudioMinimize.addEventListener('click', () => {
+      const minimized = el.audioPlayerCard.classList.toggle('minimized');
+      el.btnAudioMinimize.textContent = minimized ? '展開' : '收合';
+      el.btnAudioMinimize.blur();
+    });
+
+    el.episodeAudio.addEventListener('play', () => {
+      stopSpeaking();
+      updateAudioToggleUI();
+    });
+    el.episodeAudio.addEventListener('pause', updateAudioToggleUI);
+    el.episodeAudio.addEventListener('ended', updateAudioToggleUI);
 
     el.btnTheme.addEventListener('click', () => {
       const current = document.documentElement.getAttribute('data-theme') || 'light';
