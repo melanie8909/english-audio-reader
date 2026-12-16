@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T00:51:33.433Z",
+  "updatedAt": "2026-12-16T05:07:39.850Z",
   "vocab": [
+    {
+      "word": "definitely",
+      "ipa": "/ˈdef.ɪ.nət.li/",
+      "zh": "絕對；肯定；無疑地",
+      "updatedAt": "2026-12-16T05:07:38.898Z"
+    },
     {
       "word": "impressive",
       "ipa": "/ɪmˈpres.ɪv/",
